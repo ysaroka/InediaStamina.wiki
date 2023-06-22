@@ -165,6 +165,8 @@ Some admin commands to make it easier to test mod on your server.
 * \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
 * \setplayerss \<playerName\> \<valuePercent\> - set sleep stamina for the specified player to \<valuePercent\>
 
+All commands work only for admin. Admin SteamID is set in config file, parameter _adminSteamId_. Server restart is required.
+
 # Configuration file
 
 You can change all the above parameters, including adding your own stimulants, in the configuration file (file will be created after first player joins on the server):
