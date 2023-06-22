@@ -114,6 +114,29 @@ Example:
         }
     ]
 
+# Comfortable places
+
+This is places where general stamina or sleep is restored faster (or slower, configurable).
+
+Places are configured in the configuration file, parameter _ComfortablePlaces_.
+
+By default - only two tents are set, large and medium:
+
+    "Comfortable Places": [
+        {
+            "ItemClass": "MediumTentClutterCutter",
+            "StaminaSleepMultiplier": 2.0,
+            "StaminaGeneralMultiplier": 1.0
+        },
+        {
+            "ItemClass": "LargeTentClutterCutter",
+            "StaminaSleepMultiplier": 2.0,
+            "StaminaGeneralMultiplier": 1.0
+        }
+    ]
+
+Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
+
 # Disabling the mechanics of general stamina or sleep separately
 
 You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
