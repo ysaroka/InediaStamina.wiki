@@ -149,6 +149,14 @@ Therefore, in case of disabling the functionality of the general stamina - lack 
 * Affects the speed of movement depending on the critical or low level of sleep
 * Adds a chance to lose consciousness when the level of sleep is below the critical
 
+# Admin commands
+
+Some admin commands to make it easier to test mod on your server.
+* \setgs <valuePercent> - set current player general stamina to <valuePercent>
+* \setss <valuePercent> - set current player sleep stamina to <valuePercent>
+* \setplayergs <playerName> <valuePercent> - set general stamina for the specified player to <valuePercent>
+* \setplayerss <playerName> <valuePercent> - set sleep stamina for the specified player to <valuePercent>
+
 # Configuration file
 
 You can change all the above parameters, including adding your own stimulants, in the configuration file (file will be created after first player joins on the server):
