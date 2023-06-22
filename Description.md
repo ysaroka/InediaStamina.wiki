@@ -1,7 +1,9 @@
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
 The purpose of the modification is to make the character's stamina close to real life.
+
 The vanilla stamina mechanic allows the character to run continuously for hundreds of kilometers without consequences, with the character sprinting most of the way.
+
 In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
 
 Character stamina is now divided into 3 types:
