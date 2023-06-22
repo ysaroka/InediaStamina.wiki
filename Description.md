@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
