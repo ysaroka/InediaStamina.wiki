@@ -88,24 +88,29 @@ If the sleep level is below 50%, then the character begins to receive a debuff t
 
 Naturally, the character will start to yawn when the sleep level decreases.
 
-[h1]Stimulants[/h1]
+# Stimulants
+
 There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
+
 The default is:
-    Nota Cola: +20% general Stamina, +10% sleep
-    Pipsi Cola: +20% general stamina, +10% sleep
+* Nota Cola: +20% general Stamina, +10% sleep
+* Pipsi Cola: +20% general stamina, +10% sleep
 
-[h1]Disabling the mechanics of general stamina or sleep separately[/h1]
-You can do this in the config file, [b]StaminaGeneralOptions.IsActive => 0[/b] to disable the general stamina functionality, [b]StaminaSleepOptions.IsActive => 0[/b] to disable the sleep feature.
+# Disabling the mechanics of general stamina or sleep separately
 
-[h1]Configuration file[/h1]
+You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
+
+# Configuration file
+
 You can change all the above parameters, including adding your own stimulants, in the configuration file (file will be created after first player joins on the server):
-%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json
+`%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
+
 If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
-%DayZserverDir%/profiles/crash_*.log
+_%DayZserverDir%/profiles/crash_*.log_
 
 Email for communication and reporting bugs:
 inedia49@gmail.com
 
-[h1]You can use this mod on your server, but repack and re-uploading is not allowed.[/h1]
+# You can use this mod on your server, but repack and re-uploading is not allowed.
 
-Copyright [url=https://steamcommunity.com/id/johnkind/]johnkind[/url]. This item is not authorized for posting on Steam, except under the Steam account [url=https://steamcommunity.com/id/johnkind/]johnkind[/url].
+Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
