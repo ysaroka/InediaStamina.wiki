@@ -99,6 +99,7 @@ The default is:
 * Pipsi Cola: +20% general stamina, +10% sleep
 
 Example:
+
     "StaminaStimulants": [
         {
 
