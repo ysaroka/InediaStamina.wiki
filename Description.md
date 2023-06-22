@@ -1,5 +1,7 @@
 # Introduction
 
+Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
+
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
 The purpose of the modification is to make the character's stamina close to real life.
@@ -177,6 +179,10 @@ You can change all the above parameters, including adding your own stimulants, c
 
 If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
 _%DayZserverDir%/profiles/crash_\*.log_
+
+# Special versions for other modifications
+
+* Mod correctly working with Syberia Project: [InediaStaminaSyberia](https://steamcommunity.com/sharedfiles/filedetails/?id=2992179239)
 
 # Reporting bugs
 
