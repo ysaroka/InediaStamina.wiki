@@ -29,18 +29,24 @@ The following moves restore general stamina (per second):
 \* Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
 
 Climbing, jumping consumes total stamina: -1% per attempt, light melee attack: -0.5%, heavy melle attack: -3%.
+
 Stone mining and logging consume total stamina: -3% per attempt.
 
-    The effect of epinephrine reduces the consumption of general stamina during any of the above actions.
+The effect of epinephrine reduces the consumption of general stamina during any of the above actions.
 
-    Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
-    For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
-    But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg - 5 km, 25 kg - 4 km, 30 kg - 3 km, 40 kg - 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
-    The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
-    When general stamina falls below 20%, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness.
-    When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out.
+Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
-[h1]Sleep stamina (blue bar)[/h1]
+For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
+
+But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg - 5 km, 25 kg - 4 km, 30 kg - 3 km, 40 kg - 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
+
+The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
+
+When general stamina falls below 20%, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness.
+
+When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out.
+
+### Sleep stamina (blue bar)
     Sleep mechanics - not much different from other modifications of this type, but there are some differences and a relationship with general stamina.
 
     To go to sleep - you need to lie down through the in-game menu (button "." => "Poses" => "Lie down") and wait 10 seconds until the character falls asleep, or does not fall asleep, about which a corresponding message with the reason will be displayed.
