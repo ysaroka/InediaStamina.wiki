@@ -166,9 +166,12 @@ You can change all the above parameters, including adding your own stimulants, i
 If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
 _%DayZserverDir%/profiles/crash_*.log_
 
-# You can use this mod on your server, but repack and re-uploading is not allowed.
+# Reporting bugs
 
-Email for communication and reporting bugs:
-[inedia49@gmail.com](mailto:inedia49@gmail.com)
+You can do it [here](https://github.com/ysaroka/InediaStamina/issues) by creating a ticket.
+
+Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
+
+# You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
