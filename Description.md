@@ -160,10 +160,10 @@ Therefore, in case of disabling the functionality of the general stamina - lack 
 # Admin commands
 
 Some admin commands to make it easier to test mod on your server.
-* \setgs <valuePercent> - set current player general stamina to <valuePercent>
-* \setss <valuePercent> - set current player sleep stamina to <valuePercent>
-* \setplayergs <playerName> <valuePercent> - set general stamina for the specified player to <valuePercent>
-* \setplayerss <playerName> <valuePercent> - set sleep stamina for the specified player to <valuePercent>
+* \setgs \<valuePercent\> - set current player general stamina to \<valuePercent\>
+* \setss \<valuePercent\> - set current player sleep stamina to \<valuePercent\>
+* \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
+* \setplayerss \<playerName\> \<valuePercent\> - set sleep stamina for the specified player to \<valuePercent\>
 
 # Configuration file
 
