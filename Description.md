@@ -92,9 +92,27 @@ Naturally, the character will start to yawn when the sleep level decreases.
 
 There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
 
+Stimulants are configured in the configuration fileб parameter _StaminaStimulants_.
+
 The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
 * Pipsi Cola: +20% general stamina, +10% sleep
+
+Example:
+`
+    "StaminaStimulants": [
+        {
+            "ItemClass": "SodaCan_Cola",
+            "StaminaGeneralIncreasePercent": 20.0,
+            "StaminaSleepIncreasePercent": 10.0
+        },
+        {
+            "ItemClass": "SodaCan_Pipsi",
+            "StaminaGeneralIncreasePercent": 20.0,
+            "StaminaSleepIncreasePercent": 10.0
+        }
+    ]
+`
 
 # Disabling the mechanics of general stamina or sleep separately
 
