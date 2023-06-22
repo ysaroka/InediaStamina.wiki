@@ -37,7 +37,7 @@ You can change _InediaStaminaGeneralOptions.WalkingWeightDebuffBorderKg_ paramet
 
 If player load weight in kg exceeds this border, then when walking, the general stamina will decrease, and if the general stamina level is critical, continuing to move will eventually lead to loss of consciousness.
 
-Climbing, jumping consumes total stamina: \-1% per attempt, light melee attack: \-0.5%, heavy melee attack: \-3%.
+Climbing, jumping consumes total stamina: \-1% per attempt, light melee attack: \-0.5%, heavy melee attack: \-1.5%.
 
 Stone mining and logging consume total stamina: \-3% per attempt.
 
