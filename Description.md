@@ -169,7 +169,6 @@ _%DayZserverDir%/profiles/crash_*.log_
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Email for communication and reporting bugs:
-
 [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
