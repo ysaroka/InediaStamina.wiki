@@ -45,7 +45,10 @@ Naturally, the current loading weight of the character affects the rate of consu
 
 For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
 
-But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg \- 5 km, 25 kg \- 4 km, 30 kg \- 3 km, 40 kg \- 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
+But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg \- 5 km, 25 kg \- 4 km, 30 kg \- 3 km, 40 kg \- 1.5 km.
+
+A plot of jogging distance versus character's current load weight:
+![JogDistance-CurrentWeight](https://github.com/ysaroka/InediaStamina/blob/main/JogDistance-CurrentWeight.jpg)
 
 The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
 
@@ -193,7 +196,3 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
-
-
-![GeneralStaminaMultiplier-SleepStatePercent](https://github.com/ysaroka/InediaStamina/blob/main/GeneralStaminaMultiplier-SleepStatePercent.jpg)
-![JogDistance-CurrentWeight](https://github.com/ysaroka/InediaStamina/blob/main/JogDistance-CurrentWeight.jpg)
