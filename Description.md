@@ -98,7 +98,7 @@ The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
 * Pipsi Cola: +20% general stamina, +10% sleep
 
-Example:`
+Example:
     "StaminaStimulants": [
         {
 
@@ -112,7 +112,6 @@ Example:`
             "StaminaSleepIncreasePercent": 10.0
         }
     ]
-`
 
 # Disabling the mechanics of general stamina or sleep separately
 
