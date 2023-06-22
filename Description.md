@@ -21,9 +21,9 @@ With the default settings, the following moves will always consume general stami
 * Crouch Run: \-0.15%
 
 The following moves restore general stamina (per second):
-* Walking: \+0.3% *
-* Crouched Walk: \+0.15% *
-* Crawling: \+0.15% *
+* Walking: \+0.3% \*
+* Crouched Walk: \+0.15% \*
+* Crawling: \+0.15% \*
 * No movement: \+0.3%
 * Sitting and lying poses via menu: \+0.5%
 
@@ -168,7 +168,7 @@ You can change all the above parameters, including adding your own stimulants, i
 `%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
 
 If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
-_%DayZserverDir%/profiles/crash_*.log_
+_%DayZserverDir%/profiles/crash_\*.log_
 
 # Reporting bugs
 
