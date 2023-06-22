@@ -15,13 +15,13 @@ With the default settings, the following moves will always consume general stami
 * Jogging: -0.05%
 * Crouch Run: -0.15%
 
-    The following moves restore general stamina (per second):
-        Walking: +0.3% *
-        Crouched Walk: +0.15% *
-        Crawling: +0.15% *
-            * Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
-        No movement: +0.3%
-        Sitting and lying poses via menu: +0.5%
+The following moves restore general stamina (per second):
+* Walking: +0.3% *
+* Crouched Walk: +0.15% *
+* Crawling: +0.15% *
+* No movement: +0.3%
+* Sitting and lying poses via menu: +0.5%
+** Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
 
     Jumping over obstacles, hitting, jumping consumes total stamina: -0.5% per attempt.
     Stone mining and logging consume total stamina: -3% per attempt.
