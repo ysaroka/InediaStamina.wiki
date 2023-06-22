@@ -153,7 +153,7 @@ Multiplier - is the value by which the current regeneration value will be multip
 
 You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
 
-If the sleep stamina functionality is disabled, the SleepinessModifier for the general stamina will always be "1".
+If the sleep stamina functionality is disabled, the sleepiness multiplier for the general stamina will always be "1".
 
 If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
 
