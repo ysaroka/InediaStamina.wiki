@@ -98,8 +98,8 @@ The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
 * Pipsi Cola: +20% general stamina, +10% sleep
 
-Example:
-`"StaminaStimulants": [
+Example:`
+    "StaminaStimulants": [
         {
 
             "ItemClass": "SodaCan_Cola",
