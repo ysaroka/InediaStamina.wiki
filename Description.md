@@ -176,7 +176,7 @@ _%DayZserverDir%/profiles/crash_\*.log_
 
 # Reporting bugs
 
-You can do it [here](https://github.com/ysaroka/InediaStamina/issues) by creating a ticket.
+You can do it [here](https://github.com/ysaroka/InediaStamina/issues) by creating a issue.
 
 Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
