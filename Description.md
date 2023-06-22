@@ -16,7 +16,7 @@ It's the stamina we know as the game's vanilla stamina that has remained unchang
 
 Spent slowly, slowly restored.
 With the default settings, the following moves will always consume general stamina (per second): 
-* Sprinting: -0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
+* Sprinting: \-0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
 * Jogging: -0.05%
 * Crouch Run: -0.15%
 
@@ -39,7 +39,7 @@ Naturally, the current loading weight of the character affects the rate of consu
 
 For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
 
-But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg - 5 km, 25 kg - 4 km, 30 kg - 3 km, 40 kg - 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
+But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg \- 5 km, 25 kg \- 4 km, 30 kg \- 3 km, 40 kg \- 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
 
 The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
 
@@ -58,27 +58,27 @@ Sleep is consumed continuously while the character is awake.
 The cost depends on the type of movement the character has, as well as other actions they perform, such as fighting, jumping, chopping wood, or mining stone.
 
 There are a number of conditions that reduce the maximum amount of sleep a character can get while sleeping:
-* Sleeping outdoors: -20%
-* Sleep in a litle cold (heat comfort <-0.1, heat comfort will be discussed below): -20%
-* Sleep in a little heat (temperature indicator yellow, heat comfort >+0.2): -20%
-* Daytime sleep: -20%
-* Sleeping in wet clothes: -20%
+* Sleeping outdoors: \-20%
+* Sleep in a litle cold (heat comfort <-0.1, heat comfort will be discussed below): \-20%
+* Sleep in a little heat (temperature indicator yellow, heat comfort > \+0.2): \-20%
+* Daytime sleep: \-20%
+* Sleeping in wet clothes: \-20%
 
 That is, for example, if the character's current sleep level is 90%, then he will refuse to sleep during the day, but if the current sleep level is 70%, he will sleep during the day, but only up to 80% and if there are no other conditions that prevent him from doing this.
 
 There are also several types of conditions that fix the level of maximum sleep at 10% and do not allow you to get more sleep regardless of other conditions:
-* Sleep in extreme cold (temperature indicator blue, heat comfort <-0.3)
-* Sleeping in intense heat (temperature indicator red, heat comfort >+0.5)
+* Sleep in extreme cold (temperature indicator blue, heat comfort < \-0.3)
+* Sleeping in intense heat (temperature indicator red, heat comfort > \+0.5)
 
 A few words about the character's heat comfort level. This is a vanilla indicator of the character in the game, the changes of which we can partially track by the thermometer icon.
 
-It varies from -0.9 to 0.9 depending on how warm or cold the character feels.
+It varies from \-0.9 to \+0.9 depending on how warm or cold the character feels.
 
 With default server settings, this corresponds to:
-* <= -0.5% - very cold, temperature icon blue
-* <= -0.3 - cold, cyan temperature icon
-* >= +0.2 - hot, temperature icon yellow
-* >= +0.5 - very hot, temperature icon is red
+* <= \-0.5% - very cold, temperature icon blue
+* <= \-0.3 - cold, cyan temperature icon
+* >= \+0.2 - hot, temperature icon yellow
+* >= \+0.5 - very hot, temperature icon is red
 
 Bonfires do not affect the sleep of the character in any way, only the level of thermal comfort, i.e. if the character is dressed and warm and comfortable, then he can sleep well without a fire, but on cold nights it will not be easy to achieve a thermal comfort level above "-0.1", so it is unlikely to do without a bonfire.
 
