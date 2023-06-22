@@ -17,21 +17,21 @@ It's the stamina we know as the game's vanilla stamina that has remained unchang
 Spent slowly, slowly restored.
 With the default settings, the following moves will always consume general stamina (per second): 
 * Sprinting: \-0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
-* Jogging: -0.05%
-* Crouch Run: -0.15%
+* Jogging: \-0.05%
+* Crouch Run: \-0.15%
 
 The following moves restore general stamina (per second):
-* Walking: +0.3% *
-* Crouched Walk: +0.15% *
-* Crawling: +0.15% *
-* No movement: +0.3%
-* Sitting and lying poses via menu: +0.5%
+* Walking: \+0.3% *
+* Crouched Walk: \+0.15% *
+* Crawling: \+0.15% *
+* No movement: \+0.3%
+* Sitting and lying poses via menu: \+0.5%
 
 \* Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
 
-Climbing, jumping consumes total stamina: -1% per attempt, light melee attack: -0.5%, heavy melle attack: -3%.
+Climbing, jumping consumes total stamina: \-1% per attempt, light melee attack: \-0.5%, heavy melee attack: \-3%.
 
-Stone mining and logging consume total stamina: -3% per attempt.
+Stone mining and logging consume total stamina: \-3% per attempt.
 
 The effect of epinephrine reduces the consumption of general stamina during any of the above actions.
 
