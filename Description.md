@@ -33,8 +33,6 @@ Climbing, jumping consumes total stamina: \-1% per attempt, light melee attack: 
 
 Stone mining and logging consume total stamina: \-3% per attempt.
 
-The effect of epinephrine reduces the consumption of general stamina during any of the above actions.
-
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
 For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
@@ -87,6 +85,12 @@ Lack of sleep will never kill a character or render him unconscious, however, it
 If the sleep level is below 50%, then the character begins to receive a debuff to the speed of regeneration of general stamina (only regeneration, does not affect the speed of consumption). A graph of the ratio of sleepiness coefficient and the current percentage of sleep can be viewed in the images attached to the mod. In a nutshell - a strong drop in the rate of regeneration of general stamina begins somewhere below 15% sleep, at 5% sleep - the restoration of general stamina is completely disabled, about which a warning is issued in the game. Thus, sleep deprivation may not kill you, but it will create big problems with movement, especially over long distances.
 
 Naturally, the character will start to yawn when the sleep level decreases.
+
+# Epinephrine
+
+Epinephrine slows down rate of consumption of general stamina.
+
+You can change multiplier in configuration file, parameter _StaminaGeneralOptions.EpinephrineMultiplier_. Default is 0.2. This means that when consuming general stamina while running \-0.15% per second, under the effect of epinephrine it will decrease to \-0.15 \* 0.2 = -0.03%
 
 # Stimulants
 
