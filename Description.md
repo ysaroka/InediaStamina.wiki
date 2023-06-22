@@ -6,6 +6,8 @@ The vanilla stamina mechanic allows the character to run continuously for hundre
 
 In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
 
+---
+
 Character stamina is now divided into 3 types:
 ### Special stamina, or anaerobic stamina (white bar)
 It's the stamina we know as the game's vanilla stamina that has remained unchanged.
