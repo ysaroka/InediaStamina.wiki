@@ -182,7 +182,7 @@ _%DayZserverDir%/profiles/crash_\*.log_
 
 # Special versions for other modifications
 
-* Mod correctly working with Syberia Project: [InediaStaminaSyberia](https://steamcommunity.com/sharedfiles/filedetails/?id=2992179239)
+* Modification that correctly working with Syberia Project: [InediaStaminaSyberia](https://steamcommunity.com/sharedfiles/filedetails/?id=2992179239)
 
 # Reporting bugs
 
