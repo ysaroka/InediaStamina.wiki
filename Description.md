@@ -101,7 +101,9 @@ The default is:
 Example:
 `
     "StaminaStimulants": [
+
         {
+
             "ItemClass": "SodaCan_Cola",
             "StaminaGeneralIncreasePercent": 20.0,
             "StaminaSleepIncreasePercent": 10.0
