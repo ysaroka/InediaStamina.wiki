@@ -75,10 +75,10 @@ A few words about the character's heat comfort level. This is a vanilla indicato
 It varies from \-0.9 to \+0.9 depending on how warm or cold the character feels.
 
 With default server settings, this corresponds to:
-* <= \-0.5% - very cold, temperature icon blue
-* <= \-0.3 - cold, cyan temperature icon
-* >= \+0.2 - hot, temperature icon yellow
-* >= \+0.5 - very hot, temperature icon is red
+* \<= \-0.5% - very cold, temperature icon blue
+* \<= \-0.3 - cold, cyan temperature icon
+* \>= \+0.2 - hot, temperature icon yellow
+* \>= \+0.5 - very hot, temperature icon is red
 
 Bonfires do not affect the sleep of the character in any way, only the level of thermal comfort, i.e. if the character is dressed and warm and comfortable, then he can sleep well without a fire, but on cold nights it will not be easy to achieve a thermal comfort level above "-0.1", so it is unlikely to do without a bonfire.
 
