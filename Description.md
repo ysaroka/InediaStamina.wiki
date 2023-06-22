@@ -23,7 +23,7 @@ The following moves restore general stamina (per second):
 * Sitting and lying poses via menu: +0.5%
 \* Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
 
-    Jumping over obstacles, hitting, jumping consumes total stamina: -0.5% per attempt.
+Jumping over obstacles, hitting, jumping consumes total stamina: -0.5% per attempt.
     Stone mining and logging consume total stamina: -3% per attempt.
 
     The effect of epinephrine reduces the consumption of general stamina during any of the above actions.
