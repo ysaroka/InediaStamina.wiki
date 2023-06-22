@@ -10,10 +10,10 @@ Character stamina is now divided into 3 types:
 
 ### General stamina, or aerobic stamina (orange bar)
     Spent slowly, slowly restored.
-    With the default settings, the following moves will always consume general stamina (per second):
-        Sprinting: -0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
-        Jogging: -0.05%
-        Crouch Run: -0.15%
+    With the default settings, the following moves will always consume general stamina (per second): 
+        * Sprinting: -0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
+        * Jogging: -0.05%
+        * Crouch Run: -0.15%
 
     The following moves restore general stamina (per second):
         Walking: +0.3% *
