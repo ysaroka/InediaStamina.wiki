@@ -193,3 +193,6 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
+
+
+![xxx](https://github.com/ysaroka/InediaStamina/blob/1d0ff20219693befaa18fce73c15a965bde5be9a/GeneralStaminaMultiplier-SleepStatePercent.jpg)
