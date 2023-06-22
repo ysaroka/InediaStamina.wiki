@@ -186,7 +186,7 @@ You can change all the above parameters, including adding your own stimulants, c
 `%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
 
 If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
-`%DayZserverDir%/profiles/crash\_\*.log`
+`%DayZserverDir%/profiles/crash_\*.log`
 
 # Special versions for other modifications
 
