@@ -8,7 +8,7 @@ Character stamina is now divided into 3 types:
 ### Special stamina, or anaerobic stamina (white bar)
 It's the stamina we know as the game's vanilla stamina that has remained unchanged.
 
-[h1]General stamina, or aerobic stamina (orange bar)[/h1]
+### General stamina, or aerobic stamina (orange bar)
     Spent slowly, slowly restored.
     With the default settings, the following moves will always consume general stamina (per second):
         Sprinting: -0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
