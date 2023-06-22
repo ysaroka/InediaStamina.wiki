@@ -6,7 +6,7 @@ In the new modified mechanics, sprinting is a valuable resource that must be use
 
 Character stamina is now divided into 3 types:
 ### Special stamina, or anaerobic stamina (white bar)
-    It's the stamina we know as the game's vanilla stamina that has remained unchanged.
+        It's the stamina we know as the game's vanilla stamina that has remained unchanged.
 
 ### General stamina, or aerobic stamina (orange bar)
     Spent slowly, slowly restored.
