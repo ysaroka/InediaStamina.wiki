@@ -118,6 +118,14 @@ Example:
 
 You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
 
+If the sleep stamina functionality is disabled, the SleepinessModifier for the general stamina will always be "1".
+
+If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+* Affects the speed of movement depending on the critical or low level of sleep
+* Adds a chance to lose consciousness when the level of sleep is below the critical
+
 # Configuration file
 
 You can change all the above parameters, including adding your own stimulants, in the configuration file (file will be created after first player joins on the server):
