@@ -104,7 +104,7 @@ You can change multiplier in configuration file, parameter _StaminaGeneralOption
 
 There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
 
-Stimulants are configured in the configuration fileб parameter _StaminaStimulants_.
+Stimulants are configured in the configuration file, parameter _StaminaStimulants_.
 
 The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
