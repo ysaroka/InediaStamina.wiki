@@ -1,1 +1,94 @@
-Welcome to the InediaStamina wiki!
+The modification adds general (aerobic) stamina and sleep mechanics to the game.
+
+The purpose of the modification is to make the character's stamina close to real life.
+The vanilla stamina mechanic allows the character to run continuously for hundreds of kilometers without consequences, with the character sprinting most of the way.
+In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
+
+Character stamina is now divided into 3 types:
+
+# Special stamina, or anaerobic stamina (white bar)
+It's the stamina we know as the game's vanilla stamina that has remained unchanged.
+
+[h1]General stamina, or aerobic stamina (orange bar)[/h1]
+    Spent slowly, slowly restored.
+    With the default settings, the following moves will always consume general stamina (per second):
+        Sprinting: -0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
+        Jogging: -0.05%
+        Crouch Run: -0.15%
+
+    The following moves restore general stamina (per second):
+        Walking: +0.3% *
+        Crouched Walk: +0.15% *
+        Crawling: +0.15% *
+            * Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
+        No movement: +0.3%
+        Sitting and lying poses via menu: +0.5%
+
+    Jumping over obstacles, hitting, jumping consumes total stamina: -0.5% per attempt.
+    Stone mining and logging consume total stamina: -3% per attempt.
+
+    The effect of epinephrine reduces the consumption of general stamina during any of the above actions.
+
+    Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
+    For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
+    But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg - 5 km, 25 kg - 4 km, 30 kg - 3 km, 40 kg - 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
+    The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
+    When general stamina falls below 20%, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness.
+    When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out.
+
+[h1]Sleep stamina (blue bar)[/h1]
+    Sleep mechanics - not much different from other modifications of this type, but there are some differences and a relationship with general stamina.
+
+    To go to sleep - you need to lie down through the in-game menu (button "." => "Poses" => "Lie down") and wait 10 seconds until the character falls asleep, or does not fall asleep, about which a corresponding message with the reason will be displayed.
+
+    Sleep is consumed continuously while the character is awake.
+    The cost depends on the type of movement the character has, as well as other actions they perform, such as fighting, jumping, chopping wood, or mining stone.
+
+    There are a number of conditions that reduce the maximum amount of sleep a character can get while sleeping:
+        Sleeping outdoors: -20%
+        Sleep in a litle cold (heat comfort <-0.1, heat comfort will be discussed below): -20%
+        Sleep in a little heat (temperature indicator yellow, heat comfort >+0.2): -20%
+        Daytime sleep: -20%
+        Sleeping in wet clothes: -20%
+
+    That is, for example, if the character's current sleep level is 90%, then he will refuse to sleep during the day, but if the current sleep level is 70%, he will sleep during the day, but only up to 80% and if there are no other conditions that prevent him from doing this.
+
+    There are also several types of conditions that fix the level of maximum sleep at 10% and do not allow you to get more sleep regardless of other conditions:
+        Sleep in extreme cold (temperature indicator blue, heat comfort <-0.3)
+        Sleeping in intense heat (temperature indicator red, heat comfort >+0.5)
+
+    A few words about the character's heat comfort level. This is a vanilla indicator of the character in the game, the changes of which we can partially track by the thermometer icon.
+    It varies from -0.9 to 0.9 depending on how warm or cold the character feels.
+    With default server settings, this corresponds to:
+        <=-0.5% - very cold, temperature icon blue
+        <=-0.3 - cold, cyan temperature icon
+        >=+0.2 - hot, temperature icon yellow
+        >=+0.5 - very hot, temperature icon is red
+
+    Bonfires do not affect the sleep of the character in any way, only the level of thermal comfort, i.e. if the character is dressed and warm and comfortable, then he can sleep well without a fire, but on cold nights it will not be easy to achieve a thermal comfort level above "-0.1", so it is unlikely to do without a bonfire.
+
+    Lack of sleep will never kill a character or render him unconscious, however, it imposes certain debuffs:
+        If the sleep level is below 50%, then the character begins to receive a debuff to the speed of regeneration of general stamina (only regeneration, does not affect the speed of consumption). A graph of the ratio of sleepiness coefficient and the current percentage of sleep can be viewed in the images attached to the mod. In a nutshell - a strong drop in the rate of regeneration of general stamina begins somewhere below 15% sleep, at 5% sleep - the restoration of general stamina is completely disabled, about which a warning is issued in the game. Thus, sleep deprivation may not kill you, but it will create big problems with movement, especially over long distances.
+        Naturally, the character will start to yawn when the sleep level decreases.
+
+[h1]Stimulants[/h1]
+There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
+The default is:
+    Nota Cola: +20% general Stamina, +10% sleep
+    Pipsi Cola: +20% general stamina, +10% sleep
+
+[h1]Disabling the mechanics of general stamina or sleep separately[/h1]
+You can do this in the config file, [b]StaminaGeneralOptions.IsActive => 0[/b] to disable the general stamina functionality, [b]StaminaSleepOptions.IsActive => 0[/b] to disable the sleep feature.
+
+[h1]Configuration file[/h1]
+You can change all the above parameters, including adding your own stimulants, in the configuration file (file will be created after first player joins on the server):
+%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json
+If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
+%DayZserverDir%/profiles/crash_*.log
+
+Email for communication and reporting bugs:
+inedia49@gmail.com
+
+[h1]You can use this mod on your server, but repack and re-uploading is not allowed.[/h1]
+
+Copyright [url=https://steamcommunity.com/id/johnkind/]johnkind[/url]. This item is not authorized for posting on Steam, except under the Steam account [url=https://steamcommunity.com/id/johnkind/]johnkind[/url].
