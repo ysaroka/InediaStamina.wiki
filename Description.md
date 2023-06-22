@@ -27,7 +27,11 @@ The following moves restore general stamina (per second):
 * No movement: \+0.3%
 * Sitting and lying poses via menu: \+0.5%
 
-\* Walking, crawling or crouching - only if weight does not exceed 50 kg, otherwise it is reduced
+\* Walking, crawling or crouching - only if weight does not exceed 50 kg (by default), otherwise it is reduced
+
+You can change _InediaStaminaGeneralOptions.WalkingWeightDebuffBorderKg_ parameter in config.
+
+If player load weight in kg exceeds this border, then when walking, the general stamina will decrease, and if the general stamina level is critical, continuing to move will eventually lead to loss of consciousness.
 
 Climbing, jumping consumes total stamina: \-1% per attempt, light melee attack: \-0.5%, heavy melee attack: \-3%.
 
