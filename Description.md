@@ -96,7 +96,7 @@ Lack of sleep will never kill a character or render him unconscious, however, it
 If the sleep level is below 50%, then the character begins to receive a debuff to the speed of regeneration of general stamina (only regeneration, does not affect the speed of consumption).
 
 A graph of general stamina multiplier versus current sleep state in percent:
-![GeneralStaminaMultiplier-SleepStatePercent](https://github.com/ysaroka/InediaStamina/blob/main/GeneralStaminaMultiplier-SleepStatePercent.jpg)
+![GeneralStaminaRecoveryMultiplier-SleepStatePercent](https://github.com/ysaroka/InediaStamina/blob/main/GeneralStaminaRecoveryMultiplier-SleepStatePercent.jpg)
 
 In a nutshell - a strong drop in the rate of regeneration of general stamina begins somewhere below 15% sleep, at 5% sleep - the restoration of general stamina is completely disabled, about which a warning is issued in the game. Thus, sleep deprivation may not kill you, but it will create big problems with movement, especially over long distances.
 
