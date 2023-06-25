@@ -104,9 +104,21 @@ Naturally, the character will start to yawn when the sleep level decreases.
 
 # Epinephrine
 
-Epinephrine slows down rate of consumption of general stamina.
+Epinephrine slows down rate of consumption of general stamina and sleep stamina.
 
-You can change multiplier in configuration file, parameter _StaminaGeneralOptions.EpinephrineMultiplier_. Default is 0.2. This means that when consuming general stamina while running \-0.15% per second, under the effect of epinephrine it will decrease to \-0.15 \* 0.2 = -0.03%
+You can change multipliers in configuration file, parameters _StaminaGeneralOptions.EpinephrineMultiplier_ and _StaminaSleepOptions.EpinephrineMultiplier_. Default is 0.2. This means that when consuming general stamina while running \-0.15% per second, under the effect of epinephrine it will decrease to \-0.15 \* 0.2 = -0.03%
+
+# Morphine
+
+Morphine increase rate of consumption of sleep stamina and does not affect general stamina.
+
+You can change multipliers in configuration file, parameters _StaminaSleepOptions.MorphineMultiplier_ and _StaminaGeneralOptions.MorphineMultiplier_. For sleep default is 50. This means that when consuming sleep stamina while running \-0.005% per second, under the effect of morphine it will increase to \-0.005 \* 50 = -0.25%
+
+# Heat
+
+When player heat comfort level is above 0.2 (temperature icon is yellow), the general stamina consumption increases.
+
+You can change multiplier in configuration file, parameter _StaminaGeneralOptions.HeatMultiplier_. It defaults to 2. This means that when consuming general stamina while running \-0.15% per second, under the heat-effect it will increase to \-0.15 \* 2 = -0.3%
 
 # Stimulants
 
