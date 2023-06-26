@@ -146,6 +146,12 @@ Example:
         }
     ]
 
+The _StaminaStimulants.\*IncreasePercent_ parameters can take both positive and negative values, so the impact effects can be flexibly configured.
+
+You also need to remember that for pills percentage is set for the stack, for vanilla pills - the stack is 12.
+
+That is, if you need one tablet to reduce sleep by **5%**, you need to set _StaminaStimulants.StaminaSleepIncreasePercent_ = **-60%** (i.e. \-5% \* 12)
+
 # Comfortable places
 
 This is places where general stamina or sleep is restored faster (or slower, configurable).
