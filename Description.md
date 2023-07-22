@@ -1,6 +1,6 @@
 # Introduction
 
-Modification page in steam workshop: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173" target="_blank">InediaStamina</a>
+Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
@@ -45,7 +45,7 @@ Planks mining consume general stamina: \-15% per attempt when mining from wooden
 
 Building consume general stamina: \-3% per attempt (assembly and disassembly).
 
-Slope of terrain also affects the consumption of general stamina. Increase consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decrease consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down, <a href="https://www.youtube.com/watch?v=snjy6ojRAfc" target="_blank">clearly shown in the video</a>.
+Slope of terrain also affects the consumption of general stamina. Increase consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decrease consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down, [clearly shown in the video](https://www.youtube.com/watch?v=snjy6ojRAfc).
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
