@@ -1,5 +1,7 @@
 # Introduction
 
+test <a href="http://example.com/" target="_blank">example</a>
+
 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
