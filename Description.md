@@ -2,6 +2,8 @@
 
 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
+Video with description of the modification: [youtube](https://www.youtube.com/watch?v=0BnwKqong8A)
+
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
 The purpose of the modification is to make the character's stamina close to real life.
@@ -225,3 +227,99 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
+
+-----------------------------------------------------------
+    Steam description InediaStamina
+-----------------------------------------------------------
+This mod has version for Syberia Project: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2992179239]InediaStaminaSyberia[/url]
+
+Don't report bugs in the comments, I won't be able to read it because I didn't find the ability to subscribe to comments in steam.
+To report bugs - see section "Suggestions and reporting bugs".
+
+[h1]Introduction[/h1]
+    The modification adds general (aerobic) stamina and sleep mechanics to the game.
+
+    The purpose of the modification is to make the character's stamina close to real life.
+    The vanilla stamina mechanic allows the character to run continuously for hundreds of kilometers without consequences, with the character sprinting most of the way.
+    In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
+
+    Description in steam has limitations, so a very detailed description of the mod can be found on wiki page in github:
+    [url=https://github.com/ysaroka/InediaStamina/wiki/Description]InediaStamina Wiki[/url]
+
+[h1]New types of stamina[/h1]
+    Character stamina is now divided into 3 types:
+
+[h1]Special stamina, or anaerobic stamina (white bar)[/h1]
+    It's the stamina we know as the game's vanilla stamina that has remained unchanged.
+
+[h1]General stamina, or aerobic stamina (orange bar)[/h1]
+    Spent slowly, slowly restored.
+    The rate of consumption depends on the player current loading weight, sleep state, and other factors.
+
+    Current character loading weight affects the rate of consumption of general stamina.
+    For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
+
+    But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg - 5 km, 25 kg - 4 km, 30 kg - 3 km, 40 kg - 1.5 km. A plot of jogging distance versus character's current load weight can be seen in the attached images to the mod.
+
+    Slope of terrain also affects the consumption of general stamina.
+
+[h1]Sleep stamina (blue bar)[/h1]
+    Sleep mechanics - not much different from other modifications of this type, but there are some differences and a relationship with general stamina.
+    Sleep is consumed continuously while the character is awake.
+    To go to sleep - you need to lie down through the in-game menu (button "." => "Poses" => "Lie down") and wait 10 seconds until the character falls asleep, or does not fall asleep, about which a corresponding message with the reason will be displayed.
+
+    Lack of sleep will never kill a character or render him unconscious, however, it imposes certain debuffs:
+        If the sleep level is below 50%, then the character begins to receive a debuff to the speed of regeneration of general stamina (only regeneration, does not affect the speed of consumption). A graph of the ratio of sleepiness coefficient and the current percentage of sleep can be viewed in the images attached to the mod. In a nutshell - a strong drop in the rate of regeneration of general stamina begins somewhere below 15% sleep, at 5% sleep - the restoration of general stamina is completely disabled, about which a warning is issued in the game. Thus, sleep deprivation may not kill you, but it will create big problems with movement, especially over long distances.
+    Naturally, the character will start to yawn when the sleep level decreases.
+
+    There are a number of conditions that reduce the maximum amount of sleep a character can get while sleeping:
+        - Sleeping outdoors: -20%
+        - Sleep in a litle cold: -20%
+        - Sleep in a little heat: -20%
+        - Daytime sleep: -20%
+        - Sleeping in wet clothes: -20%
+
+[h1]Stimulants[/h1]
+There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
+Stimulants are configured in the configuration file, parameter [b]StaminaStimulants[/b].
+The default is:
+- Nota Cola: +20% general Stamina, +10% sleep
+- Pipsi Cola: +20% general stamina, +10% sleep
+
+[h1]Comfortable places[/h1]
+This is places where general stamina or sleep is restored faster (or slower, configurable).
+Places are configured in the configuration file, parameter [b]ComfortablePlaces[/b].
+
+[h1]Disabling the mechanics of general stamina or sleep separately[/h1]
+You can do this in the config file, [b]StaminaGeneralOptions.IsActive => 0[/b] to disable the general stamina functionality, [b]StaminaSleepOptions.IsActive => 0[/b] to disable the sleep feature.
+
+If the sleep stamina functionality is disabled, the sleepiness multiplier for the general stamina will always be "1".
+
+If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+- Affects the speed of movement depending on the critical or low level of sleep
+- Adds a chance to lose consciousness when the level of sleep is below the critical
+
+[h1]Admin commands[/h1]
+Some admin commands to make it easier to test mod on your server.
+- \setgs <valuePercent> - set current player general stamina to <valuePercent>
+- \setss <valuePercent> - set current player sleep stamina to <valuePercent>
+- \setplayergs <playerName> <valuePercent> - set general stamina for the specified player to <valuePercent>
+- \setplayerss <playerName> <valuePercent> - set sleep stamina for the specified player to <valuePercent>
+
+All commands work only for admin. Admin SteamID is set in config file, parameter [b]adminSteamId[/b]. Server restart is required.
+
+[h1]Configuration file[/h1]
+You can change all the above parameters, including adding your own stimulants, comfortable places etc. in the configuration file (file will be created [b]after first player joins[/b] on the server):
+[b]%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json[/b]
+If for some reason the server ignores the parameters from the configuration file - check the server crash reports, there may be errors in the json file:
+%DayZserverDir%/profiles/crash_*.log
+
+[h1]Suggestions and reporting bugs[/h1]
+You can do it [url=https://github.com/ysaroka/InediaStamina/issues]here[/url] by creating a issue.
+Or report to e-mail: inedia49@gmail.com
+
+[h1]You can use this mod on your server, but repack and re-uploading is not allowed.[/h1]
+
+Copyright [url=https://steamcommunity.com/id/johnkind/]johnkind[/url]. This item is not authorized for posting on Steam, except under the Steam account [url=https://steamcommunity.com/id/johnkind/]johnkind[/url].
