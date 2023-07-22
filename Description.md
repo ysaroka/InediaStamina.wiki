@@ -236,6 +236,12 @@ You can do it [here](https://github.com/ysaroka/InediaStamina/issues) by creatin
 
 Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
+# Support the author
+
+[boosty.to](https://boosty.to/johnkind/donate)
+
+![support the author](https://github.com/ysaroka/InediaStamina/blob/main/johnkind-donate.png)
+
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
