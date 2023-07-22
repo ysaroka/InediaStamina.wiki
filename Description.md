@@ -45,7 +45,7 @@ Planks mining consume general stamina: \-15% per attempt when mining from wooden
 
 Building consume general stamina: \-3% per attempt (assembly and disassembly).
 
-Slope of terrain also affects the consumption of general stamina. increase on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decrease on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down.
+Slope of terrain also affects the consumption of general stamina. Increase consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decrease consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down.
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
