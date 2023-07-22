@@ -19,7 +19,7 @@ It's the stamina we know as the game's vanilla stamina that has remained unchang
 ### General stamina, or aerobic stamina (orange bar)
 
 Spent slowly, slowly restored.
-With the default settings, the following moves will always consume general stamina (per second): 
+With the default settings, the following moves will always consume general stamina (per second):
 * Sprinting: \-0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
 * Jogging: \-0.05%
 * Crouch Run: \-0.15%
@@ -37,9 +37,11 @@ You can change _InediaStaminaGeneralOptions.WalkingWeightDebuffBorderKg_ paramet
 
 If player load weight in kg exceeds this border, then when walking, the general stamina will decrease, and if the general stamina level is critical, continuing to move will eventually lead to loss of consciousness.
 
-Climbing, jumping consumes total stamina: \-1% per attempt, light melee attack: \-0.5%, heavy melee attack: \-1.5%.
+Climbing, jumping consumes general stamina: \-1% per attempt, light melee attack: \-0.5%, heavy melee attack: \-1.5%.
 
-Stone mining and logging consume total stamina: \-3% per attempt.
+Stone mining and logging consume general stamina: \-3% per attempt for hard work (wooden logs, large stones) and (\-3% * 0.3) per attempt for light work (firelogs, small stones).
+
+Planks mining consume general stamina: \-15% per attempt when mining from wooden log and \-3% per attempt when mining from pile of wooden planks.
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
