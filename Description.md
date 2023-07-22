@@ -43,6 +43,10 @@ Stone mining and logging consume general stamina: \-3% per attempt for hard work
 
 Planks mining consume general stamina: \-15% per attempt when mining from wooden log and \-3% per attempt when mining from pile of wooden planks.
 
+Building consume general stamina: \-3% per attempt (assembly and disassembly).
+
+Slope of terrain also affects the consumption of general stamina. increase on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decrease on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down.
+
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
 For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
