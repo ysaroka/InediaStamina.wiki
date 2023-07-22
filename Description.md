@@ -240,7 +240,7 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
 [boosty.to](https://boosty.to/johnkind/donate)
 
-![support the author](https://github.com/ysaroka/InediaStamina/blob/main/johnkind-donate.png)
+[![support the author](https://github.com/ysaroka/InediaStamina/blob/main/johnkind-donate.png)](https://boosty.to/johnkind/donate)
 
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
