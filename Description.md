@@ -64,7 +64,7 @@ Slope of terrain also affects the consumption of general stamina. Increases cons
 
 Type of surface (road, grass, forest, etc.) also affects consumption of general stamina.
 
-Multipliers are set in the configuration file, by default:
+Multipliers for each type of surface are set in configuration file, by default:
 
     InediaStaminaGeneralOptions.SurfaceRoadMultiplier = 0.9;
     InediaStaminaGeneralOptions.SurfaceGrassMultiplier = 1;
