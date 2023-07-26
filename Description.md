@@ -15,6 +15,7 @@ In the new modified mechanics, sprinting is a valuable resource that must be use
 Short list of what consumes or affects rate of consumption of general stamina:
 * Character movement type;
 * Slope of terrain;
+* Type of surface (road, grass, forest, etc.);
 * Character load weight;
 * Climbing, jumping, rolling;
 * Stone, planks mining, logging;
@@ -60,6 +61,18 @@ Planks mining consume general stamina: \-15% per attempt when mining from wooden
 Building consume general stamina: \-3% per attempt (assembly and disassembly).
 
 Slope of terrain also affects the consumption of general stamina. Increases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decreases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down. [Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
+
+Type of surface (road, grass, forest, etc.) also affects consumption of general stamina.
+
+Multipliers are set in the configuration file, by default:
+
+    InediaStaminaGeneralOptions.SurfaceRoadMultiplier = 0.9;
+    InediaStaminaGeneralOptions.SurfaceGrassMultiplier = 1;
+    InediaStaminaGeneralOptions.SurfaceGrassTallMultiplier = 1.1;
+    InediaStaminaGeneralOptions.SurfaceForestMultiplier = 1.1;
+    InediaStaminaGeneralOptions.SurfaceStoneMultiplier = 1;
+    InediaStaminaGeneralOptions.SurfaceSandMultiplier = 1.5;
+    InediaStaminaGeneralOptions.SurfaceWaterMultiplier = 2;
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
