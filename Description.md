@@ -62,7 +62,7 @@ Building consume general stamina: \-3% per attempt (assembly and disassembly).
 
 Slope of terrain also affects the consumption of general stamina. Increases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decreases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down. [Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
 
-Type of surface (road, grass, forest, etc.) also affects consumption of general stamina. Multipliers for each type of surface are set in configuration file, by default:
+Type of surface (road, grass, forest, etc.) affects consumption of general stamina. Multipliers for each type of surface are set in configuration file, by default:
 
     InediaStaminaGeneralOptions.SurfaceRoadMultiplier = 0.9;
     InediaStaminaGeneralOptions.SurfaceGrassMultiplier = 1;
