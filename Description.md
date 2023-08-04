@@ -217,8 +217,8 @@ For example, increase the consumption of general stamina by 2 times if sweater a
     "Clothes": [
         {
             "ItemClass": "Sweater_Gray",
-            "StaminaSleepMultiplier": 2.0,
-            "StaminaGeneralMultiplier": 1.0
+            "StaminaGeneralMultiplier": 2.0,
+            "StaminaSleepMultiplier": 1.0
         }
     ]
 
