@@ -17,6 +17,7 @@ Short list of what consumes or affects rate of consumption of general stamina:
 * Slope of terrain;
 * Type of surface (road, grass, forest, etc.);
 * Character load weight;
+* Character clothing;
 * Climbing, jumping, rolling;
 * Stone, planks mining, logging;
 * Building;
@@ -165,7 +166,6 @@ Example:
 
     "StaminaStimulants": [
         {
-
             "ItemClass": "SodaCan_Cola",
             "StaminaGeneralIncreasePercent": 20.0,
             "StaminaSleepIncreasePercent": 10.0
@@ -191,20 +191,36 @@ Places are configured in the configuration file, parameter _ComfortablePlaces_.
 
 By default - only two tents are set, large and medium:
 
-    "Comfortable Places": [
+    "ComfortablePlaces": [
         {
             "ItemClass": "MediumTentClutterCutter",
-            "StaminaSleepMultiplier": 2.0,
-            "StaminaGeneralMultiplier": 1.0
+            "StaminaGeneralMultiplier": 1.0,
+            "StaminaSleepMultiplier": 2.0
         },
         {
             "ItemClass": "LargeTentClutterCutter",
-            "StaminaSleepMultiplier": 2.0,
-            "StaminaGeneralMultiplier": 1.0
+            "StaminaGeneralMultiplier": 1.0,
+            "StaminaSleepMultiplier": 2.0
         }
     ]
 
 Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
+
+# Clothing
+
+You can set stamina consumption multipliers depending on the clothes the character is wearing.
+
+Clothes are configured in configuration file, parameter _Clothes_.
+
+For example, increase the consumption of general stamina by 2 times if sweater are worn:
+
+    "Clothes": [
+        {
+            "ItemClass": "Sweater_Gray",
+            "StaminaSleepMultiplier": 2.0,
+            "StaminaGeneralMultiplier": 1.0
+        }
+    ]
 
 # Disabling the mechanics of general stamina or sleep separately
 
