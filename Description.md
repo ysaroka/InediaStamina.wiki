@@ -2,6 +2,8 @@
 
 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
+Discord: [Discord](https://discord.gg/fNaaG2r8)
+
 Video with description of the modification: [YouTube](https://www.youtube.com/watch?v=0BnwKqong8A)
 
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
