@@ -251,7 +251,12 @@ All commands work only for admin. Admin SteamID is set in config file, parameter
 You can change all the above parameters, including adding your own stimulants, comfortable places etc. in the configuration file (file will be created after first player joins on the server):
 `%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
 
-If for some reason server ignores the parameters from the configuration file - check the server crash reports, there may be errors in json files:
+If there is an parse error in the configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
+
+If for some reason server ignores parameters from configuration file - check content of the config file using : [JSON validator](https://jsonlint.com/).
+Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
+
+Or you can check the server crash reports, there may be errors in json files:
 `%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
 
 # Special versions for other modifications
