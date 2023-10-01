@@ -6,6 +6,8 @@ Video with description of the modification: [YouTube](https://www.youtube.com/wa
 
 Discord link: [Discord](https://discord.gg/y2kF9PjPts)
 
+FAQ: [Frequently Asked Questions](/faq)
+
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
 The purpose of the modification is to make the character's stamina close to real life.
