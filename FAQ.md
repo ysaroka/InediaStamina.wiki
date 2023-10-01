@@ -8,7 +8,7 @@ If for some reason server ignores parameters from configuration file - check con
 
 Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
 
-You can also check crash reports, there may be errors in json files:
+You can also check server crash reports, there may be errors in json files:
 
 `%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
 
