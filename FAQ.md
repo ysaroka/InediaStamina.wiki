@@ -4,7 +4,7 @@ If there is an parse error in configuration file, the server will ignore all par
 
 If for some reason server ignores parameters from configuration file - check content of the config file using:
 
-[JSON validator](https://jsonlint.com): https://jsonlint.com
+JSON validator: https://jsonlint.com
 
 Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
 
