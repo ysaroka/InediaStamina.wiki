@@ -31,4 +31,4 @@ To wipe, you need to delete the directory:
 
 `%DayZserverDir%\mpmissions\map.name\storage_1`
 
-Naturally, the wipe must be done on test server, as this will destroy all players data.
+Naturally, the wipe must be done on test server, as this will **destroy all players data**.
