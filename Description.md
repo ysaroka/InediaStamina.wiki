@@ -6,7 +6,7 @@ Video with description of the modification: [YouTube](https://www.youtube.com/wa
 
 Discord link: [Discord](https://discord.gg/y2kF9PjPts)
 
-FAQ: [Frequently Asked Questions](FAQ)
+Frequently Asked Questions: [FAQ](FAQ)
 
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
