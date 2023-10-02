@@ -84,6 +84,7 @@ For example, a character with a current loading weight of 0 kg, having spent 90%
 But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg \- 5 km, 25 kg \- 4 km, 30 kg \- 3 km, 40 kg \- 1.5 km.
 
 A plot of jogging distance versus character's current load weight:
+### weight multiplier chart
 ![JogDistance-CurrentWeight](https://github.com/ysaroka/InediaStamina/blob/main/JogDistance-CurrentWeight.jpg)
 
 The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
