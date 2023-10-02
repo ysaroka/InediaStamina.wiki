@@ -1,5 +1,7 @@
 # Introduction
 
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
 Video with description of the modification: [YouTube](https://www.youtube.com/watch?v=0BnwKqong8A)
