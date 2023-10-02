@@ -675,7 +675,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondnomovementpercent)
+[StaminaGeneralOptions.CostPerSecondNoMovementPercent](#staminageneraloptionscostpersecondnomovementpercent)
 
 ***
 
@@ -683,7 +683,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondnormalwalkingpercent)
+[StaminaGeneralOptions.CostPerSecondNormalWalkingPercent](#staminageneraloptionscostpersecondnormalwalkingpercent)
 
 ***
 
@@ -691,7 +691,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondcrouchwalkingpercent)
+[StaminaGeneralOptions.CostPerSecondCrouchWalkingPercent](#staminageneraloptionscostpersecondcrouchwalkingpercent)
 
 ***
 
@@ -699,7 +699,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondpronewalkingpercent)
+[StaminaGeneralOptions.CostPerSecondProneWalkingPercent](#staminageneraloptionscostpersecondpronewalkingpercent)
 
 ***
 
@@ -707,7 +707,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondjogpercent)
+[StaminaGeneralOptions.CostPerSecondJogPercent](#staminageneraloptionscostpersecondjogpercent)
 
 ***
 
@@ -715,7 +715,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondcrouchsprintpercent)
+[StaminaGeneralOptions.CostPerSecondCrouchSprintPercent](#staminageneraloptionscostpersecondcrouchsprintpercent)
 
 ***
 
@@ -723,7 +723,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondsprintpercent)
+[StaminaGeneralOptions.CostPerSecondSprintPercent](#staminageneraloptionscostpersecondsprintpercent)
 
 ***
 
@@ -731,7 +731,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperrollpercent)
+[StaminaGeneralOptions.CostPerRollPercent](#staminageneraloptionscostperrollpercent)
 
 ***
 
@@ -739,7 +739,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperjumppercent)
+[StaminaGeneralOptions.CostPerJumpPercent](#staminageneraloptionscostperjumppercent)
 
 ***
 
@@ -747,7 +747,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperclimbpercent)
+[StaminaGeneralOptions.CostPerClimbPercent](#staminageneraloptionscostperclimbpercent)
 
 ***
 
@@ -755,7 +755,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpermeleeattackpercent)
+[StaminaGeneralOptions.CostPerMeleeAttackPercent](#staminageneraloptionscostpermeleeattackpercent)
 
 ***
 
@@ -763,7 +763,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperminepercent)
+[StaminaGeneralOptions.CostPerMinePercent](#staminageneraloptionscostperminepercent)
 
 ***
 
@@ -771,7 +771,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpermineplanksfrompileofwoodenplankspercent)
+[StaminaGeneralOptions.CostPerMinePlanksFromPileOfWoodenPlanksPercent](#staminageneraloptionscostpermineplanksfrompileofwoodenplankspercent)
 
 ***
 
@@ -779,7 +779,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpermineplanksfromwoodenlogpercent)
+[StaminaGeneralOptions.CostPerMinePlanksFromWoodenLogPercent](#staminageneraloptionscostpermineplanksfromwoodenlogpercent)
 
 ***
 
@@ -787,7 +787,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperbuildpercent)
+[StaminaGeneralOptions.CostPerBuildPercent](#staminageneraloptionscostperbuildpercent)
 
 ***
 
@@ -795,7 +795,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionsepinephrinemultiplier)
+[StaminaGeneralOptions.EpinephrineMultiplier](#staminageneraloptionsepinephrinemultiplier)
 
 ***
 
@@ -803,7 +803,7 @@ This parameter is similar to the same parameter for general stamina:
 
 This parameter is similar to the same parameter for general stamina:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionsmorphinemultiplier)
+[StaminaGeneralOptions.MorphineMultiplier](#staminageneraloptionsmorphinemultiplier)
 
 ***
 
