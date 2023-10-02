@@ -577,49 +577,86 @@ Accepts percentage values from 0 to 100.
 
 ### StaminaSleepOptions.ReductionOfMaximumSleepWhenDaytimePercent
 
-XXX
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep during the daytime.
+
+Default is 20%. This means that if a character tries to fall asleep during the daytime, he will not be able to get more than (100% - 20%) = 80% of sleep.
+
+Accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.ReductionOfMaximumSleepWhenOutdoorsPercent
 
-XXX
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep outside.
+
+The default is 20%. This means that if a character tries to sleep outside, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.ReductionOfMaximumSleepWhenWetPercent
 
-XXX
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep in wet clothes.
+
+The default is 20%. This means that if a character tries to sleep in wet clothes, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.ReductionOfMaximumSleepWhenColdPercent
 
-XXX
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep when he is cold.
+
+The default is 20%. This means that if a character tries to sleep when he is cold, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.ReductionOfMaximumSleepWhenHotPercent
 
-XXX
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep when he is hot.
+
+The default is 20%. This means that if a character tries to sleep when he is hot, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.DelayBeforeSleepSeconds
 
-XXX
+After character lies down, he tries to fall asleep not immediately, but after "StaminaSleepOptions.DelayBeforeSleepSeconds" seconds.
+
+Accepts float values from 0 to infinity.
 
 ***
 
 ### StaminaSleepOptions.DelayBeforeNextSleepTryInLyingDownSeconds
 
-XXX
+When character has had enough sleep, he wakes up.
+
+This parameter determines the delay in seconds after which the character will try to go back to sleep if he continues to lie down without getting up.
+
+Accepts float values from 0 to infinity.
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondSleepPercent
 
-XXX
+This parameter is similar to the same parameter for general endurance:
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondrestpercent)
 
 ***
 
