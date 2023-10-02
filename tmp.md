@@ -656,6 +656,7 @@ Accepts float values from 0 to infinity.
 ### StaminaSleepOptions.CostPerSecondSleepPercent
 
 This parameter is similar to the same parameter for general endurance:
+
 [StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondrestpercent)
 
 ***
