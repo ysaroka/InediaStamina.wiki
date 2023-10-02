@@ -195,9 +195,9 @@ General stamina cost as percentage per second while player is resting ("." => "P
 
 Characters load weight does not affect these costs.
 
-The value can take negative values. If the value is greater than zero, endurance will be gradually restored, otherwise it will gradually decrease.
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Accepts percentage values from -100 to 100.
+Accepts percentage values from 0 to 100.
 
 ***
 
@@ -655,21 +655,27 @@ Accepts float values from 0 to infinity.
 
 ### StaminaSleepOptions.CostPerSecondSleepPercent
 
-This parameter is similar to the same parameter for general endurance:
+Sleep stamina cost as percentage per second while player is sleeping ("." => "Poses" => "Lie down").
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondrestpercent)
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondRestPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondrestpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondNoMovementPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminasleepoptionscostpersecondnomovementpercent)
 
 ***
 
