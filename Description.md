@@ -909,6 +909,8 @@ The "ItemClass" parameter cannot accept base classes, only an exact name of the 
 
 You can set stamina consumption multipliers depending on the clothes the character is wearing.
 
+This works for any clothing, including shoes.
+
 For example, increase the consumption of general stamina by 2 times if sweater are worn:
 
     "Clothes": [
