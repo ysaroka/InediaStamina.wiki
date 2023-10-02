@@ -31,7 +31,7 @@ To wipe, you need to delete the directory:
 
 `%DayZserverDir%\mpmissions\map.name\storage_1`
 
-Naturally, to test compatibility, the wipe must be done on test server, since this will **DESTROY ALL PLAYER DATA**.
+Naturally, to test compatibility, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
 
 ### Can I disable the general stamina or sleep mechanics separately?
 
