@@ -665,7 +665,7 @@ Accepts percentage values from 0 to 100.
 
 ### StaminaSleepOptions.CostPerSecondRestPercent
 
-This parameter is similar to the same parameter for general stamina:
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
 [StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondrestpercent)
 
@@ -673,7 +673,7 @@ This parameter is similar to the same parameter for general stamina:
 
 ### StaminaSleepOptions.CostPerSecondNoMovementPercent
 
-This parameter is similar to the same parameter for general stamina:
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
 [StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondnomovementpercent)
 
@@ -681,169 +681,175 @@ This parameter is similar to the same parameter for general stamina:
 
 ### StaminaSleepOptions.CostPerSecondNormalWalkingPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondnormalwalkingpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondCrouchWalkingPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondcrouchwalkingpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondProneWalkingPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondpronewalkingpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondJogPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondjogpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondCrouchSprintPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondcrouchsprintpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerSecondSprintPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondsprintpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerRollPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperrollpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerJumpPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperjumppercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerClimbPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperclimbpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerMeleeAttackPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpermeleeattackpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerMinePercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperminepercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerMinePlanksFromPileOfWoodenPlanksPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpermineplanksfrompileofwoodenplankspercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerMinePlanksFromWoodenLogPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpermineplanksfromwoodenlogpercent)
 
 ***
 
 ### StaminaSleepOptions.CostPerBuildPercent
 
-XXX
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostperbuildpercent)
 
 ***
 
 ### StaminaSleepOptions.EpinephrineMultiplier
 
-XXX
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionsepinephrinemultiplier)
 
 ***
 
 ### StaminaSleepOptions.MorphineMultiplier
 
-XXX
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionsmorphinemultiplier)
 
 ***
 
 ### StaminaSleepOptions.CriticalThresholdPercent
 
-XXX
+If the character's sleep percentage is less than this value, their general stamina stops recovering.
+
+But if functionality of general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+
+* Affects the speed of movement depending on the critical or low level of sleep (_StaminaSleepOptions.LowThresholdPercent_)
+* Adds a chance to lose consciousness when the level of sleep is below the critical (_StaminaSleepOptions.CriticalThresholdPercent_)
+
+Parameter accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.LowThresholdPercent
 
-XXX
+If character's sleep percentage is less than this value, then he begins to yawn.
+
+But if functionality of general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+
+* Affects the speed of movement depending on the critical or low level of sleep (_StaminaSleepOptions.LowThresholdPercent_)
+* Adds a chance to lose consciousness when the level of sleep is below the critical (_StaminaSleepOptions.CriticalThresholdPercent_)
+
+Parameter accepts percentage values from 0 to 100.
 
 ***
 
 ### StaminaSleepOptions.SleepinessThresholdPercent
 
-XXX
+This parameter only makes sense if general stamina functionality is enabled.
+
+If the character's current sleep level falls below this value, sleep deprivation starts to decrease general stamina recovery.
+
+The decrease occurs until the level of "StaminaSleepOptions.CriticalThresholdPercent", after which general stamina stops recovering at all.
 
 ***
 
 ### StaminaStimulants
 
-XXX
-
-***
-
-### ComfortablePlaces
-
-XXX
-
-***
-
-### Clothes
-
-XXX
-
-***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# How does character's load weight affect stamina consumption?
-
-Percentage of stamina consumed is simply multiplied by the character's load weight multiplier.
-
-For example, if during a certain movement the character's stamina per second consumption value specified in config is -0.15%, and the character's load weight multiplier is 1.7, then the character will spend: -0.15% * 1.7 = -0.255% stamina per second
-
-Player's weight multiplier is determined by the formula:
-
-`1 + (CURRENT_WEIGHT_KG/25)^3`
-
-Where "CURRENT_WEIGHT_KG" is the character's current load weight, and ^3 means to third power.
-
-
-
-# Stimulants
-
 There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
-
-Stimulants are configured in the configuration file, parameter _StaminaStimulants_.
 
 The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
@@ -870,11 +876,13 @@ You also need to remember that for pills percentage is set for the stack, for va
 
 That is, if you need one tablet to reduce sleep by **5%**, you need to set _StaminaStimulants.StaminaSleepIncreasePercent_ = **-60%** (i.e. \-5% \* 12)
 
-# Comfortable places
+The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+***
+
+### ComfortablePlaces
 
 This is places where general stamina or sleep is restored faster (or slower, configurable).
-
-Places are configured in the configuration file, parameter _ComfortablePlaces_.
 
 By default - only two tents are set, large and medium:
 
@@ -893,11 +901,13 @@ By default - only two tents are set, large and medium:
 
 Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
 
-# Clothing
+The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+***
+
+### Clothes
 
 You can set stamina consumption multipliers depending on the clothes the character is wearing.
-
-Clothes are configured in configuration file, parameter _Clothes_.
 
 For example, increase the consumption of general stamina by 2 times if sweater are worn:
 
@@ -908,6 +918,22 @@ For example, increase the consumption of general stamina by 2 times if sweater a
             "StaminaSleepMultiplier": 1.0
         }
     ]
+
+The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+***
+
+# How does character's load weight affect stamina consumption?
+
+Percentage of stamina consumed is simply multiplied by the character's load weight multiplier.
+
+For example, if during a certain movement the character's stamina per second consumption value specified in config is -0.15%, and the character's load weight multiplier is 1.7, then the character will spend: -0.15% * 1.7 = -0.255% stamina per second
+
+Player's weight multiplier is determined by the formula:
+
+`1 + (CURRENT_WEIGHT_KG/25)^3`
+
+Where "CURRENT_WEIGHT_KG" is the character's current load weight, and ^3 means to third power.
 
 # Special versions for other modifications
 
