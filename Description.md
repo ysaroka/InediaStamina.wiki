@@ -226,6 +226,18 @@ For example, increase the consumption of general stamina by 2 times if sweater a
         }
     ]
 
+# How does character's load weight affect stamina consumption?
+
+Percentage of stamina consumed is simply multiplied by the character's load weight multiplier.
+
+For example, if during a certain movement the character's stamina per second consumption value specified in config is -0.15%, and the character's load weight multiplier is 1.7, then the character will spend: -0.15% * 1.7 = -0.255% stamina per second
+
+Player's weight multiplier is determined by the formula:
+
+`1 + (CURRENT_WEIGHT_KG/25)^3`
+
+Where "CURRENT_WEIGHT_KG" is the character's current load weight, and ^3 means to third power.
+
 # Disabling the mechanics of general stamina or sleep separately
 
 You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
