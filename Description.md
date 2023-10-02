@@ -138,29 +138,718 @@ In a nutshell - a strong drop in the rate of regeneration of general stamina beg
 
 Naturally, the character will start to yawn when the sleep level decreases.
 
-# Epinephrine
+# Configuration file
+
+The configuration file is available here (created after server starts):
+`%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
+
+If there is an parse error in the configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
+
+If for some reason server ignores parameters from configuration file - check content of the config file using : [JSON validator](https://jsonlint.com/).
+Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
+
+Or you can check the server crash reports, there may be errors in json files:
+`%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
+
+# Configuration options
+
+***
+
+### adminSteamId
+
+Specify your Steam ID in order to gain access to following commands.
+
+Only one administrator can be specified. The commands were added only to test functionality during setup, nothing more.
+
+Commands:
+* \setgs \<valuePercent\> - set current player general stamina to \<valuePercent\>
+* \setss \<valuePercent\> - set current player sleep stamina to \<valuePercent\>
+* \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
+* \setplayerss \<playerName\> \<valuePercent\> - set sleep stamina for the specified player to \<valuePercent\>
+
+***
+
+### StaminaGeneralOptions.IsActive
+
+Using this parameter, you can completely disable all functionality of general stamina, including the visual display of orange bar.
+
+If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+* Affects the speed of movement depending on the critical or low level of sleep
+* Adds a chance to lose consciousness when the level of sleep is below the critical
+
+***
+
+### StaminaGeneralOptions.RespawnValuePercent
+
+Initial value of general stamina with which players will respawn.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondRestPercent
+
+General stamina cost as percentage per second while player is resting ("." => "Poses" => "Sit crossed/Sti straight/Lie back").
+
+Characters load weight does not affect these costs.
+
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondNoMovementPercent
+
+General stamina cost as percentage per second while player is not moving.
+
+Characters load weight does not affect these costs.
+
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondNormalWalkingPercent
+
+General stamina cost as percentage per second while player is walking (not crouching).
+
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter "StaminaGeneralOptions.WalkingWeightDebuffBorderKg").
+
+If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondCrouchWalkingPercent
+
+General stamina cost as percentage per second while player is crouch walking.
+
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter "StaminaGeneralOptions.WalkingWeightDebuffBorderKg").
+
+If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondProneWalkingPercent
+
+General stamina cost as percentage per second while player moves prone.
+
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter "StaminaGeneralOptions.WalkingWeightDebuffBorderKg").
+
+If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondJogPercent
+
+General stamina cost as percentage per second while player is jogging.
+
+Value below zero means that stamina will gradually deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondCrouchSprintPercent
+
+General stamina cost as percentage per second while player is crouch sprinting.
+
+Value below zero means that stamina will gradually deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerSecondSprintPercent
+
+General stamina cost as percentage per second while player is sprinting.
+
+Value below zero means that stamina will gradually deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerRollPercent
+
+Cost of stamina as percentage, which will be spent at time after player performs roll action.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerJumpPercent
+
+Cost of stamina as percentage, which will be spent at time after player performs jump action.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerClimbPercent
+
+Cost of stamina as percentage, which will be spent at time after player performs climb action.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerMeleeAttackPercent
+
+Cost of stamina as percentage, which will be spent at time after player hits with melee attack.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerMinePercent
+
+Cost of stamina as percentage, which will be spent at time after player mines resources.
+
+Currently this is action of extracting wood with an axe and action of extracting stone.
+
+Each of these actions has a light action and a hard action. Light - mining of firewood or small stones, heavy - mining of logs and large stones.
+
+Light action consumes only 30% of "StaminaGeneralOptions.CostPerMinePercent".
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerMinePlanksFromPileOfWoodenPlanksPercent
+
+Cost of stamina as percentage, which will be spent at time after player makes planks from pile of wooden planks.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerMinePlanksFromWoodenLogPercent
+
+Cost of stamina as percentage, which will be spent at time after player makes planks from wooden log.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CostPerBuildPercent
+
+Cost of stamina as percentage, which will be spent at time after player performs any building action.
+
+Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
+
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.WalkingWeightDebuffBorderKg
+
+When character walks, crawls, or crouches, his stamina is restored, but recovery rate depends on character's current load weight.
+
+The closer character's current weight is to "StaminaGeneralOptions.WalkingWeightDebuffBorderKg" parameter, the less stamina is restored.
+
+If the character's load weight is more than "StaminaGeneralOptions.WalkingWeightDebuffBorderKg" kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+
+Parameter accepts values (Kg) from 0 to infinity.
+
+***
+
+### StaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent
+
+Slope of terrain also affects the consumption of general stamina.
+
+Increases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent" percent per one degree up and decreases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent" percent per one degree down.
+
+Consumption cannot be increased by more than 400% up and decreased by more than 50% down.
+
+[Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent
+
+Slope of terrain also affects the consumption of general stamina.
+
+Increases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent" percent per one degree up and decreases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent" percent per one degree down.
+
+Consumption cannot be increased by more than 400% up and decreased by more than 50% down.
+
+[Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.SurfaceRoadMultiplier
+### StaminaGeneralOptions.SurfaceGrassMultiplier
+### StaminaGeneralOptions.SurfaceGrassTallMultiplier
+### StaminaGeneralOptions.SurfaceForestMultiplier
+### StaminaGeneralOptions.SurfaceStoneMultiplier
+### StaminaGeneralOptions.SurfaceSandMultiplier
+### StaminaGeneralOptions.SurfaceWaterMultiplier
+
+Type of surface (road, grass, forest, etc.) affects consumption of general stamina.
+
+Using these parameters, you can set multiplier for any surface type.
+
+This means, for example, that if the default stamina consumption is -0.15%, then with the multiplier "StaminaGeneralOptions.SurfaceRoadMultiplier = 0.9" - the stamina consumption when moving along the road will be equal to: -0.15% * 0.9 = -0.135%
+
+That is, it will be easier for the character to run along the road. But if you set the multiplier greater than "1", it will be more difficult.
+
+Parameter accepts float values from 0 to infinity.
+
+***
+
+### StaminaGeneralOptions.EpinephrineMultiplier
 
 Epinephrine slows down rate of consumption of general stamina and sleep stamina.
 
-You can change multipliers in configuration file, parameters _StaminaGeneralOptions.EpinephrineMultiplier_ and _StaminaSleepOptions.EpinephrineMultiplier_. Default is 0.2. This means that when consuming general stamina while running \-0.15% per second, under the effect of epinephrine it will decrease to \-0.15 \* 0.2 = -0.03%
+With this parameter you can change multiplier of effect of epinephrine on stamina consumption.
 
-# Morphine
+Default multiplier is 0.2.
 
-Morphine increase rate of consumption of sleep stamina and does not affect general stamina.
+This means that when consuming general stamina while running -0.15% per second, under the effect of epinephrine it will decrease to -0.15 * 0.2 = -0.03%
 
-You can change multipliers in configuration file, parameters _StaminaSleepOptions.MorphineMultiplier_ and _StaminaGeneralOptions.MorphineMultiplier_. For sleep default is 50. This means that when consuming sleep stamina while running \-0.005% per second, under the effect of morphine it will increase to \-0.005 \* 50 = -0.25%
+Parameter accepts float values from 0 to infinity.
 
-# Heat
+***
+
+### StaminaGeneralOptions.MorphineMultiplier
+
+Morphine by default increase rate of consumption of sleep stamina and does not affect general stamina.
+
+With this parameter you can change multiplier of effect of morphine on stamina consumption.
+
+Default multiplier for sleep stamina is 50, and for general stamina is "1" (does not affect).
+
+This means that when consuming sleep stamina while running -0.005%% per second, under effect of morphine it will increase to -0.005 * 50 = -0.25%
+
+Parameter accepts float values from 0 to infinity.
+
+***
+
+### StaminaGeneralOptions.HeatMultiplier
 
 When player heat comfort level is above 0.2 (temperature icon is yellow), the general stamina consumption increases.
 
-You can change multiplier in configuration file, parameter _StaminaGeneralOptions.HeatMultiplier_. It defaults to 2. This means that when consuming general stamina while running \-0.15% per second, under the heat-effect it will increase to \-0.15 \* 2 = -0.3%
+With this option you can change this multiplier.
 
-# Stimulants
+By default it is "2".
+
+This means that when consuming general stamina while running -0.15% per second, under the heat-effect it will increase to -0.15 * 2 = -0.3%
+
+Parameter accepts float values from 0 to infinity.
+
+***
+
+### StaminaGeneralOptions.ShockPerSecondJogCritical
+
+Percentage reduction in character's shock per second when the character is jogging and his general stamina value is less than critical "StaminaGeneralOptions.CriticalThresholdPercent".
+
+Value below zero means that shock will deplete. It is not recommended to set this value above zero.
+
+In vanilla mechanics, the maximum shock value of character in good condition is 100%. When the shock drops to 25%, the character loses consciousness.
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.ShockPerSecondSprintCritical
+
+Percentage reduction in character's shock per second when the character is sprinting and his general stamina value is less than critical "StaminaGeneralOptions.CriticalThresholdPercent".
+
+Value below zero means that shock will deplete. It is not recommended to set this value above zero.
+
+In vanilla mechanics, the maximum shock value of character in good condition is 100%. When the shock drops to 25%, the character loses consciousness.
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.ShockPerSecondJogLow
+
+Percentage reduction in character's shock per second when the character is jogging and his general stamina value is less than low "StaminaGeneralOptions.LowThresholdPercent".
+
+Value below zero means that shock will deplete. It is not recommended to set this value above zero.
+
+In vanilla mechanics, the maximum shock value of character in good condition is 100%. When the shock drops to 25%, the character loses consciousness.
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.ShockPerSecondSprintLow
+
+Percentage reduction in character's shock per second when the character is sprinting and his general stamina value is less than low "StaminaGeneralOptions.LowThresholdPercent".
+
+Value below zero means that shock will deplete. It is not recommended to set this value above zero.
+
+In vanilla mechanics, the maximum shock value of character in good condition is 100%. When the shock drops to 25%, the character loses consciousness.
+
+Parameter accepts percentage values from -100 to 0.
+
+***
+
+### StaminaGeneralOptions.CriticalThresholdPercent
+
+Value of general stamina as percentage, after which the character begins to receive various strong debuffs (strong speed slowdown, shock debuffs for various types of movement).
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.LowThresholdPercent
+
+Value of general stamina as percentage, after which the character begins to receive various weak debuffs (low speed slowdown, shock debuffs for various types of movement).
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.IsActive
+
+Using this parameter, you can completely disable all functionality of sleep stamina, including the visual display of blue bar.
+
+If the sleep stamina functionality is disabled, the sleepiness multiplier for the general stamina will always be "1".
+
+***
+
+### StaminaSleepOptions.RespawnValuePercent
+
+Initial value of sleep stamina with which players will respawn.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.ReductionOfMaximumSleepWhenDaytimePercent
+
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep during the daytime.
+
+Default is 20%. This means that if a character tries to fall asleep during the daytime, he will not be able to get more than (100% - 20%) = 80% of sleep.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.ReductionOfMaximumSleepWhenOutdoorsPercent
+
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep outside.
+
+The default is 20%. This means that if a character tries to sleep outside, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.ReductionOfMaximumSleepWhenWetPercent
+
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep in wet clothes.
+
+The default is 20%. This means that if a character tries to sleep in wet clothes, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.ReductionOfMaximumSleepWhenColdPercent
+
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep when he is cold.
+
+The default is 20%. This means that if a character tries to sleep when he is cold, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.ReductionOfMaximumSleepWhenHotPercent
+
+Maximum character sleep level is 100%
+
+Using this parameter, you can set the maximum sleep level to be reduced by a certain percentage if the character tries to sleep when he is hot.
+
+The default is 20%. This means that if a character tries to sleep when he is hot, they will not be able to get more than (100% - 20%) = 80% sleep.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.DelayBeforeSleepSeconds
+
+After character lies down, he tries to fall asleep not immediately, but after "StaminaSleepOptions.DelayBeforeSleepSeconds" seconds.
+
+Accepts float values from 0 to infinity.
+
+***
+
+### StaminaSleepOptions.DelayBeforeNextSleepTryInLyingDownSeconds
+
+When character has had enough sleep, he wakes up.
+
+This parameter determines the delay in seconds after which the character will try to go back to sleep if he continues to lie down without getting up.
+
+Accepts float values from 0 to infinity.
+
+***
+
+### StaminaSleepOptions.CostPerSecondSleepPercent
+
+Sleep stamina cost as percentage per second while player is sleeping ("." => "Poses" => "Lie down").
+
+Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
+
+Accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.CostPerSecondRestPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondrestpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondNoMovementPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondNoMovementPercent](#staminageneraloptionscostpersecondnomovementpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondNormalWalkingPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondNormalWalkingPercent](#staminageneraloptionscostpersecondnormalwalkingpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondCrouchWalkingPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondCrouchWalkingPercent](#staminageneraloptionscostpersecondcrouchwalkingpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondProneWalkingPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondProneWalkingPercent](#staminageneraloptionscostpersecondpronewalkingpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondJogPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondJogPercent](#staminageneraloptionscostpersecondjogpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondCrouchSprintPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondCrouchSprintPercent](#staminageneraloptionscostpersecondcrouchsprintpercent)
+
+***
+
+### StaminaSleepOptions.CostPerSecondSprintPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerSecondSprintPercent](#staminageneraloptionscostpersecondsprintpercent)
+
+***
+
+### StaminaSleepOptions.CostPerRollPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerRollPercent](#staminageneraloptionscostperrollpercent)
+
+***
+
+### StaminaSleepOptions.CostPerJumpPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerJumpPercent](#staminageneraloptionscostperjumppercent)
+
+***
+
+### StaminaSleepOptions.CostPerClimbPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerClimbPercent](#staminageneraloptionscostperclimbpercent)
+
+***
+
+### StaminaSleepOptions.CostPerMeleeAttackPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerMeleeAttackPercent](#staminageneraloptionscostpermeleeattackpercent)
+
+***
+
+### StaminaSleepOptions.CostPerMinePercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerMinePercent](#staminageneraloptionscostperminepercent)
+
+***
+
+### StaminaSleepOptions.CostPerMinePlanksFromPileOfWoodenPlanksPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerMinePlanksFromPileOfWoodenPlanksPercent](#staminageneraloptionscostpermineplanksfrompileofwoodenplankspercent)
+
+***
+
+### StaminaSleepOptions.CostPerMinePlanksFromWoodenLogPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerMinePlanksFromWoodenLogPercent](#staminageneraloptionscostpermineplanksfromwoodenlogpercent)
+
+***
+
+### StaminaSleepOptions.CostPerBuildPercent
+
+This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
+
+[StaminaGeneralOptions.CostPerBuildPercent](#staminageneraloptionscostperbuildpercent)
+
+***
+
+### StaminaSleepOptions.EpinephrineMultiplier
+
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.EpinephrineMultiplier](#staminageneraloptionsepinephrinemultiplier)
+
+***
+
+### StaminaSleepOptions.MorphineMultiplier
+
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.MorphineMultiplier](#staminageneraloptionsmorphinemultiplier)
+
+***
+
+### StaminaSleepOptions.CriticalThresholdPercent
+
+If the character's sleep percentage is less than this value, their general stamina stops recovering.
+
+But if functionality of general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+
+* Affects the speed of movement depending on the critical or low level of sleep (_StaminaSleepOptions.LowThresholdPercent_, _StaminaSleepOptions.CriticalThresholdPercent_)
+* Adds a chance to lose consciousness when the level of sleep is below the critical (_StaminaSleepOptions.CriticalThresholdPercent_)
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.LowThresholdPercent
+
+If character's sleep percentage is less than this value, then he begins to yawn.
+
+But if functionality of general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
+
+Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
+
+* Affects the speed of movement depending on the critical or low level of sleep (_StaminaSleepOptions.LowThresholdPercent_, _StaminaSleepOptions.CriticalThresholdPercent_)
+* Adds a chance to lose consciousness when the level of sleep is below the critical (_StaminaSleepOptions.CriticalThresholdPercent_)
+
+Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaSleepOptions.SleepinessThresholdPercent
+
+This parameter only makes sense if general stamina functionality is enabled.
+
+If the character's current sleep level falls below this value, sleep deprivation starts to decrease general stamina recovery.
+
+The decrease occurs until the level of "StaminaSleepOptions.CriticalThresholdPercent", after which general stamina stops recovering at all.
+
+***
+
+### StaminaStimulants
 
 There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
-
-Stimulants are configured in the configuration file, parameter _StaminaStimulants_.
 
 The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
@@ -187,11 +876,13 @@ You also need to remember that for pills percentage is set for the stack, for va
 
 That is, if you need one tablet to reduce sleep by **5%**, you need to set _StaminaStimulants.StaminaSleepIncreasePercent_ = **-60%** (i.e. \-5% \* 12)
 
-# Comfortable places
+The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+***
+
+### ComfortablePlaces
 
 This is places where general stamina or sleep is restored faster (or slower, configurable).
-
-Places are configured in the configuration file, parameter _ComfortablePlaces_.
 
 By default - only two tents are set, large and medium:
 
@@ -210,11 +901,13 @@ By default - only two tents are set, large and medium:
 
 Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
 
-# Clothing
+The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+***
+
+### Clothes
 
 You can set stamina consumption multipliers depending on the clothes the character is wearing.
-
-Clothes are configured in configuration file, parameter _Clothes_.
 
 For example, increase the consumption of general stamina by 2 times if sweater are worn:
 
@@ -225,6 +918,10 @@ For example, increase the consumption of general stamina by 2 times if sweater a
             "StaminaSleepMultiplier": 1.0
         }
     ]
+
+The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+***
 
 # How does character's load weight affect stamina consumption?
 
@@ -237,41 +934,6 @@ Player's weight multiplier is determined by the formula:
 `1 + (CURRENT_WEIGHT_KG/25)^3`
 
 Where "CURRENT_WEIGHT_KG" is the character's current load weight, and ^3 means to third power.
-
-# Disabling the mechanics of general stamina or sleep separately
-
-You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
-
-If the sleep stamina functionality is disabled, the sleepiness multiplier for the general stamina will always be "1".
-
-If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
-
-Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
-* Affects the speed of movement depending on the critical or low level of sleep
-* Adds a chance to lose consciousness when the level of sleep is below the critical
-
-# Admin commands
-
-Some admin commands to make it easier to test mod on your server.
-* \setgs \<valuePercent\> - set current player general stamina to \<valuePercent\>
-* \setss \<valuePercent\> - set current player sleep stamina to \<valuePercent\>
-* \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
-* \setplayerss \<playerName\> \<valuePercent\> - set sleep stamina for the specified player to \<valuePercent\>
-
-All commands work only for admin. Admin SteamID is set in config file, parameter _adminSteamId_. Server restart is required.
-
-# Configuration file
-
-You can change all the above parameters, including adding your own stimulants, comfortable places etc. in the configuration file (file will be created after server starts):
-`%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
-
-If there is an parse error in the configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
-
-If for some reason server ignores parameters from configuration file - check content of the config file using : [JSON validator](https://jsonlint.com/).
-Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
-
-Or you can check the server crash reports, there may be errors in json files:
-`%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
 
 # Special versions for other modifications
 
