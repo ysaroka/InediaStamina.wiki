@@ -675,7 +675,7 @@ This parameter is similar to the same parameter for general stamina:
 
 This parameter is similar to the same parameter for general stamina:
 
-[StaminaGeneralOptions.CostPerSecondRestPercent](#staminasleepoptionscostpersecondnomovementpercent)
+[StaminaGeneralOptions.CostPerSecondRestPercent](#staminageneraloptionscostpersecondnomovementpercent)
 
 ***
 
