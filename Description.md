@@ -28,6 +28,8 @@ Short list of what consumes or affects rate of consumption of general stamina:
 * Character is hot;
 * Character sleep level;
 
+# Information for those who suffer
+
 With this modification, you will have to completely rethink your playing style, you need to experience the modification before making any conclusions.
 
 For example, how often do you run with a load of 50 kg in real life? It used to be a common thing in this game - now you will have to keep track of your load weight.
