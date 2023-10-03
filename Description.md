@@ -44,7 +44,9 @@ If you like to move with large load weight - use walking (double LEFT CTRL), if 
 
 And always remember: knowing certain rules - everything will be fine. These are rules from real life.
 
-Now in more detail...
+***
+
+Now more details about the modification...
 
 # New types of stamina
 Character stamina is now divided into 3 types:
