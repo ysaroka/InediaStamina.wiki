@@ -33,6 +33,10 @@ To wipe, you need to delete the directory:
 
 Naturally, to test compatibility, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
 
+### Where can I view the default configuration file?
+
+If you've changed a parameter and want to revert it back without deleting the current configuration file, you can check the current configuration file with default values [here](Default-configuration-file). It gets updated after each modification update.
+
 ### Can I disable the general stamina or sleep mechanics separately?
 
 You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
