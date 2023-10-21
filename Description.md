@@ -58,7 +58,7 @@ It's the stamina we know as the game's vanilla stamina that has remained unchang
 
 Spent slowly, slowly restored.
 With the default settings, the following moves will always consume general stamina (per second):
-* Sprinting: \-0.7% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
+* Sprinting: \-0.5% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
 * Jogging: \-0.05%
 * Crouch Run: \-0.15%
 
