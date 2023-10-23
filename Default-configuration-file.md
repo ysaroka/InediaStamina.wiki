@@ -1,6 +1,5 @@
 # InediaStaminaConfig.json
-
-{
+    {
         "adminSteamId": "",
         "StaminaGeneralOptions": {
             "IsActive": 1,
