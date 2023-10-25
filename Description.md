@@ -896,6 +896,8 @@ That is, if you need one tablet to reduce sleep by **5%**, you need to set _Stam
 
 The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
 
+Class name is case-sensitive.
+
 ***
 
 ### ComfortablePlaces
@@ -921,6 +923,8 @@ Multiplier - is the value by which the current regeneration value will be multip
 
 The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
 
+Class name is case-sensitive.
+
 ***
 
 ### Clothes
@@ -940,6 +944,8 @@ For example, increase the consumption of general stamina by 2 times if sweater a
     ]
 
 The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+
+Class name is case-sensitive.
 
 ***
 
