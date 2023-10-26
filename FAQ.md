@@ -1,3 +1,10 @@
+* [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
+* [I have a conflict with other mods](#i-have-a-conflict-with-other-mods)
+* [Where can I view the default configuration file?](#where-can-i-view-the-default-configuration-file)
+* [Can I disable the general stamina or sleep mechanics separately?](#can-i-disable-the-general-stamina-or-sleep-mechanics-separately)
+
+***
+
 ### I set some parameters in configuration file, but server ignores them
 
 If there is an parse error in configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
