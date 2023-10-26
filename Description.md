@@ -975,6 +975,8 @@ Before reporting a bug, it is very important to read this:
 * [I set some parameters in configuration file, but server ignores them](FAQ#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 * [I have a conflict with other mods](FAQ#i-have-a-conflict-with-other-mods)
 
+When writing a report, please mention that you have read these points in the FAQ, otherwise you will be asked to review them.
+
 # Support the author
 
 [boosty.to](https://boosty.to/johnkind/donate)
