@@ -36,9 +36,11 @@ For example, how often do you run with a load of 50 kg in real life? It used to 
 
 Make sure the character doesn't get too hot, as in this state general stamina is depleted twice as fast.
 
-Avoid sprinting, as sprinting consumes 15 times more stamina than jogging!
+Avoid sprinting, as sprinting consumes 10 times more stamina than jogging!
 
 There is also no need to run uphill, as the slope of terrain greatly affects stamina consumption. It is better to walk uphill. How often in real life do you run uphill with loading weight of 50 kg?
+
+Remember that running through the forest or tall grass is 10% more challenging for the character, while running on water or sand is twice as difficult, whereas running on a road is 10% easier for them.
 
 If you like to move with large load weight - use walking (double LEFT CTRL), if the load weight is less than 50 kg, when walking, general stamina is not spent, but only restored, but even with weight of more than 50 kg, it is not spent much.
 
