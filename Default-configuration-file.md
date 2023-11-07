@@ -1,6 +1,7 @@
 # InediaStaminaConfig.json
     {
         "adminSteamId": "",
+        "ShowStaminaWidgetInVehicle": 1,
         "StaminaGeneralOptions": {
             "IsActive": 1,
             "RespawnValuePercent": 100.0,
@@ -103,5 +104,7 @@
                 "StaminaGeneralMultiplier": 1.0,
                 "StaminaSleepMultiplier": 1.0
             }
-        ]
+        ],
+        "InediaStamina_ConfigClass": "InediaStamina_Config",
+        "InediaStamina_ConfigVariable": "m_InediaStamina_AthleticActiveMindstate"
     }
