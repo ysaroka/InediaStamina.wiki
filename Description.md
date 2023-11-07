@@ -191,6 +191,14 @@ Commands:
 
 ***
 
+### ShowStaminaWidgetInVehicle
+
+If this parameter is active ("1"), the player will see the stamina widget while sitting in the driver's seat of a vehicle.
+
+If the parameter is not active ("0"), the vanilla mechanics will apply, meaning the stamina widget will hide when the player sits in the driver's seat of the car.
+
+***
+
 ### StaminaGeneralOptions.IsActive
 
 Using this parameter, you can completely disable all functionality of general stamina, including the visual display of orange bar.
