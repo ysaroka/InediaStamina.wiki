@@ -2,11 +2,13 @@
 
 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
-Video with description of the modification: [YouTube](https://www.youtube.com/watch?v=0BnwKqong8A)
-
 Discord link: [Discord](https://discord.gg/y2kF9PjPts)
 
 Frequently Asked Questions: [FAQ](FAQ)
+
+Videos showcasing the description and features of the modification:
+* [@InediaStamina - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=0BnwKqong8A)
+* [@InediaStamina - Effect of terrain slope on general stamina consumption](https://www.youtube.com/watch?v=snjy6ojRAfc)
 
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
