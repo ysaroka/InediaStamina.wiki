@@ -71,7 +71,7 @@ The following moves restore general stamina (per second):
 * Crouched Walk: \+0.15% \*
 * Crawling: \+0.15% \*
 * No movement: \+0.3%
-* Sitting and lying poses via menu: \+0.5%
+* Sitting and lying poses via menu or if the character is sitting in a vehicle: \+0.5%
 
 \* Walking, crawling or crouching - only if weight does not exceed 50 kg (by default), otherwise it is reduced
 
@@ -112,7 +112,7 @@ The weight of the character's load does not affect the rate of recovery of gener
 
 When general stamina falls below 20%, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness.
 
-When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out.
+When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. If the character's load weight exceeds "StaminaGeneralOptions.MovementRestrictionWeightLimitKg" (default 100 kg) at this general stamina value, the character will not be able to move.
 
 ### Sleep stamina (blue bar)
 
@@ -430,6 +430,14 @@ When character walks, crawls, or crouches, his stamina is restored, but recovery
 The closer character's current weight is to "StaminaGeneralOptions.WalkingWeightDebuffBorderKg" parameter, the less stamina is restored.
 
 If the character's load weight is more than "StaminaGeneralOptions.WalkingWeightDebuffBorderKg" kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+
+Parameter accepts values (Kg) from 0 to infinity.
+
+***
+
+### StaminaGeneralOptions.MovementRestrictionWeightLimitKg
+
+With this parmeter you can set the load weight of the character, when reaching which he will not be able to move at a critical value of general stamina.
 
 Parameter accepts values (Kg) from 0 to infinity.
 
