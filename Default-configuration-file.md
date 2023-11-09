@@ -22,6 +22,7 @@
             "CostPerMinePlanksFromWoodenLogPercent": -15.0,
             "CostPerBuildPercent": -3.0,
             "WalkingWeightDebuffBorderKg": 50.0,
+            "MovementRestrictionWeightLimitKg": 100.0,
             "OneDegreeOfSlopeUpMultiplierPercent": 10.0,
             "OneDegreeOfSlopeDownMultiplierPercent": 5.0,
             "SurfaceRoadMultiplier": 0.8999999761581421,
