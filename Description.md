@@ -813,7 +813,7 @@ This parameter is similar to the same parameter for general stamina, but range o
 
 This parameter is similar to the same parameter for general stamina, but range of accepted values may differ:
 
-[StaminaGeneralOptions.CostPerPushCarApplyForcePercent](#XXX)
+[StaminaGeneralOptions.CostPerPushCarApplyForcePercent](#staminageneraloptionscostperpushcarapplyforcepercent)
 
 ***
 
