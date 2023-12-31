@@ -993,6 +993,8 @@ Class name is case-sensitive.
 
 Using this parameter, you can specify the vehicles for which overall endurance will be consumed during movement. Typically, this is used for vehicles powered by the character's muscular strength, such as a bicycle.
 
+When moving on such a vehicle, the same multipliers apply as for jogging (surface slope, surface type, weight, and so on).
+
 For example, here's how we can add all bicycles from the "DayZ-Bicycle" extension:
 
     "HumanPoweredVehicles": [
