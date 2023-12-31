@@ -995,6 +995,8 @@ Using this parameter, you can specify the vehicles for which overall endurance w
 
 When moving on such a vehicle, the same multipliers apply as for jogging (surface slope, surface type, weight, and so on).
 
+If the general stamina value falls below a critical level, the vehicle will start to decelerate, and continuing movement may result in the character losing consciousness, similar to the effects of running.
+
 For example, here's how we can add all bicycles from the "DayZ-Bicycle" extension:
 
     "HumanPoweredVehicles": [
