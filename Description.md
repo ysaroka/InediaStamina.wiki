@@ -1005,7 +1005,7 @@ For example, here's how we can add all bicycles from the "DayZ-Bicycle" extensio
         }
     ]
 
-The parameters "StaminaGeneralCostPerSecondPercent" and "StaminaGeneralCostPerSecondAccelerationPercent" specify the general stamina consumption in percentage per second when the player applies force for normal movement and for sprinting (with the Shift key pressed), respectively.
+The parameters "StaminaGeneralCostPerSecondPercent" and "StaminaGeneralCostPerSecondAccelerationPercent" specify the general stamina consumption in percentage per second when the player applies force for normal movement and for acceleration (with the Shift key pressed), respectively.
 
 The "ItemClass" parameter can take either the exact name of the vehicle class or the name of the base class from which it inherits.
 
