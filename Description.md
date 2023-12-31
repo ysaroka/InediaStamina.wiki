@@ -987,6 +987,8 @@ The "ItemClass" parameter cannot accept base classes, only an exact name of the 
 
 Class name is case-sensitive.
 
+***
+
 ### HumanPoweredVehicles
 
 Using this parameter, you can specify the vehicles for which overall endurance will be consumed during movement. Typically, this is used for vehicles powered by the character's muscular strength, such as a bicycle.
