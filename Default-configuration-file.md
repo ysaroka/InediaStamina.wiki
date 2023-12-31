@@ -17,6 +17,7 @@
             "CostPerJumpPercent": -1.0,
             "CostPerClimbPercent": -1.0,
             "CostPerMeleeAttackPercent": -0.5,
+            "CostPerPushCarApplyForcePercent": -0.05000000074505806,
             "CostPerMinePercent": -3.0,
             "CostPerMinePlanksFromPileOfWoodenPlanksPercent": -3.0,
             "CostPerMinePlanksFromWoodenLogPercent": -15.0,
@@ -65,6 +66,7 @@
             "CostPerJumpPercent": -0.009999999776482582,
             "CostPerClimbPercent": -0.009999999776482582,
             "CostPerMeleeAttackPercent": -0.009999999776482582,
+            "CostPerPushCarApplyForcePercent": -0.0010000000474974514,
             "CostPerMinePercent": -0.009999999776482582,
             "CostPerMinePlanksFromPileOfWoodenPlanksPercent": -0.009999999776482582,
             "CostPerMinePlanksFromWoodenLogPercent": -0.05000000074505806,
@@ -101,9 +103,16 @@
         ],
         "Clothes": [
             {
-                "ItemClass": "RadarCap_Black",
+                "ItemClass": "RadarCap_ColorBase",
                 "StaminaGeneralMultiplier": 1.0,
                 "StaminaSleepMultiplier": 1.0
+            }
+        ],
+        "HumanPoweredVehicles": [
+            {
+                "ItemClass": "Bicycle_Base",
+                "StaminaGeneralCostPerSecondPercent": -0.10000000149011612,
+                "StaminaGeneralCostPerSecondAccelerationPercent": -0.5
             }
         ],
         "InediaStamina_ConfigClass": "InediaStamina_Config",
