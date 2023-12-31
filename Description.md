@@ -987,6 +987,26 @@ The "ItemClass" parameter cannot accept base classes, only an exact name of the 
 
 Class name is case-sensitive.
 
+### HumanPoweredVehicles
+
+Using this parameter, you can specify the vehicles for which overall endurance will be consumed during movement. Typically, this is used for vehicles powered by the character's muscular strength, such as a bicycle.
+
+For example, here's how we can add all bicycles from the "DayZ-Bicycle" extension:
+
+    "HumanPoweredVehicles": [
+        {
+            "ItemClass": "Bicycle_Base",
+            "StaminaGeneralCostPerSecondPercent": -0.1,
+            "StaminaGeneralCostPerSecondAccelerationPercent": -0.5
+        }
+    ]
+
+The parameters "StaminaGeneralCostPerSecondPercent" and "StaminaGeneralCostPerSecondAccelerationPercent" specify the general stamina consumption in percentage per second when the player applies force for normal movement and for sprinting (with the Shift key pressed), respectively.
+
+The "ItemClass" parameter can take either the exact name of the vehicle class or the name of the base class from which it inherits.
+
+Class name is case-sensitive.
+
 ***
 
 # How does character's load weight affect stamina consumption?
