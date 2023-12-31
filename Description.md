@@ -934,7 +934,7 @@ You also need to remember that for pills percentage is set for the stack, for va
 
 That is, if you need one tablet to reduce sleep by **5%**, you need to set _StaminaStimulants.StaminaSleepIncreasePercent_ = **-60%** (i.e. \-5% \* 12)
 
-The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+The "ItemClass" parameter can take either the exact name of the stimulant class or the name of the base class from which it inherits.
 
 Class name is case-sensitive.
 
@@ -961,7 +961,7 @@ By default - only two tents are set, large and medium:
 
 Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
 
-The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+The "ItemClass" parameter can take either the exact name of the comfortable place class or the name of the base class from which it inherits.
 
 Class name is case-sensitive.
 
@@ -977,13 +977,13 @@ For example, increase the consumption of general stamina by 2 times if sweater a
 
     "Clothes": [
         {
-            "ItemClass": "Sweater_Gray",
+            "ItemClass": "Sweater_ColorBase",
             "StaminaGeneralMultiplier": 2.0,
             "StaminaSleepMultiplier": 1.0
         }
     ]
 
-The "ItemClass" parameter cannot accept base classes, only an exact name of the item class.
+The "ItemClass" parameter can take either the exact name of the cloth class or the name of the base class from which it inherits.
 
 Class name is case-sensitive.
 
