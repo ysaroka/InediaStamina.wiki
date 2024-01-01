@@ -936,7 +936,7 @@ That is, if you need one tablet to reduce sleep by **5%**, you need to set _Stam
 
 The "ItemClass" parameter can take either the exact name of the stimulant class or the name of the base class from which it inherits.
 
-Class name is case-sensitive.
+Class name is not case-sensitive.
 
 ***
 
@@ -963,7 +963,7 @@ Multiplier - is the value by which the current regeneration value will be multip
 
 The "ItemClass" parameter can take either the exact name of the comfortable place class or the name of the base class from which it inherits.
 
-Class name is case-sensitive.
+Class name is not case-sensitive.
 
 ***
 
@@ -985,7 +985,7 @@ For example, increase the consumption of general stamina by 2 times if sweater a
 
 The "ItemClass" parameter can take either the exact name of the cloth class or the name of the base class from which it inherits.
 
-Class name is case-sensitive.
+Class name is not case-sensitive.
 
 ***
 
@@ -1011,7 +1011,7 @@ The parameters "StaminaGeneralCostPerSecondPercent" and "StaminaGeneralCostPerSe
 
 The "ItemClass" parameter can take either the exact name of the vehicle class or the name of the base class from which it inherits.
 
-Class name is case-sensitive.
+Class name is not case-sensitive.
 
 ***
 
