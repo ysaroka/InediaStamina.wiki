@@ -1037,7 +1037,7 @@ Where "CURRENT_WEIGHT_KG" is the character's current load weight, and ^3 means t
 
 Before reporting a bug, it is very important to read this:
 * [I set some parameters in configuration file, but server ignores them](FAQ#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
-* [I have a conflict with other mods](FAQ#i-have-a-conflict-with-other-mods)
+* [Problems after installation/Server FPS drop](FAQ#problems-after-installationserver-fps-drop)
 
 When writing a report, please mention that you have read these points in the FAQ, otherwise you will be asked to review them.
 
