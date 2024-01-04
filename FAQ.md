@@ -1,5 +1,5 @@
 * [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
-* [I have a conflict with other mods](#i-have-a-conflict-with-other-mods)
+* [Problems after installation/Server FPS drop](#problems-after-installationserver-fps-drop)
 * [Where can I view the default configuration file?](#where-can-i-view-the-default-configuration-file)
 * [Can I disable the general stamina or sleep mechanics separately?](#can-i-disable-the-general-stamina-or-sleep-mechanics-separately)
 
@@ -19,26 +19,25 @@ You can also check server crash reports, there may be errors in json files:
 
 `%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
 
-### I have a conflict with other mods
+### Problems after installation/Server FPS drop
 
-Usually, after installing new mods, admins wipe the server, because the game gets access to context variables on a sequential basis. When installing new mods, the sequence is broken and mods may either break or behave strangely.
+Usually, after installing new mods or game updates, admins wipe the server, because the game gets access to context variables on a sequential basis. When installing new mods, the sequence is broken and mods may either break or behave strangely.
+
+I have also observed that variables marked for synchronization between the client and the server change their values randomly.
+
+I don't know why this happens, perhaps due to some caching by the engine of these variables, or maybe for some other reason. But this is the architecture of the game, and nothing can be done about it. Naturally, due to such random changes after installing a mod, something may break, something may start working slowly, and conflicts may arise.
+
+At the moment, one thing is clear - server wiping after installing a new mod solves all these potential problems.
 
 If you don't wipe server, then it's lottery. If you're lucky, nothing will break.
 
-You need to test compatibility after wiping the server. And if the problem is reproduced after the wipe, then you can claim that the problem is exists.
-
-Why can’t we say anything about incompatibility without making server wipe?
-
-Because in the game all mods use the same context with context variables. And access to them occurs according to the principle of sequence. Accordingly, if a new mod is added or an old one is removed, the sequence is broken. One mod starts using the variables of another - it's absolute randomness, everything will break, or certain functions will break, or nothing will break.
-This is architecture of the game, nothing can be done about it.
-
-Server wipe clears the context variables, after which each mod creates new ones in correct sequence without conflicts.
+So, if you have encountered any issue, asserting its existence can only be done if you wiped the server after installing the mod and subsequently did not install any other mods without wiping.
 
 To wipe, you need to delete the directory:
 
 `%DayZserverDir%\mpmissions\map.name\storage_1`
 
-Naturally, to test compatibility, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
+Naturally, for testing and issue identification, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
 
 ### Where can I view the default configuration file?
 
