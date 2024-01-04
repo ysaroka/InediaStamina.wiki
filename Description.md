@@ -173,6 +173,8 @@ Just copy contents of the file, paste it into text area and click "Validate JSON
 Or you can check the server crash reports, there may be errors in json files:
 `%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
 
+You don't need to update the configuration after the modification update. If certain parameters are not present, default values will be used. You should only add new parameters if you want to change the default value if it doesn't suit your needs. You can always check the default parameters [here](Default-configuration-file). This file is updated after each modification update.
+
 # Configuration options
 
 ***
