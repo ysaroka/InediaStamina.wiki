@@ -1032,6 +1032,8 @@ For example, here's how you can add a mobile home and a custom tent for a truck:
 
 In this case, if the player tries to sleep inside a mobile home or under the custom truck tent specified in the configuration, they will not receive a debuff to the maximum sleep, i.e., it will be considered that they are sleeping indoors.
 
+By default, all objects derived from "House," "TentBase," or "BaseBuildingBase" are considered homes. If your object inherits from any of these classes, no additional action is required, such an object will be treated as a home by default.
+
 You can specify not only the exact class name but also the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
