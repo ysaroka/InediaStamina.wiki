@@ -1021,7 +1021,7 @@ Class name is not case-sensitive.
 
 ** NOT IMPLEMENTED YET **
 
-Using this parameter, objects can be added, under which players will not receive debuff to maximum sleep, meaning that the player will be considered as sleeping inside a house rather than outdoors.
+By using this parameter, you can add objects under which players will not receive debuff to maximum sleep, meaning that the player will be considered as sleeping inside house rather than outdoors.
 
 For example, here's how you can add a mobile home and a custom tent for a truck:
 
