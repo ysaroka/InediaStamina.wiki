@@ -115,6 +115,7 @@
                 "StaminaGeneralCostPerSecondAccelerationPercent": -0.5
             }
         ],
+        "Houses": [],
         "InediaStamina_ConfigClass": "InediaStamina_Config",
         "InediaStamina_ConfigVariable": "m_InediaStamina_AthleticActiveMindstate"
     }
