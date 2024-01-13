@@ -1017,6 +1017,27 @@ Class name is not case-sensitive.
 
 ***
 
+### Houses
+
+** NOT IMPLEMENTED YET **
+
+Using this parameter, objects can be added, under which players will not receive debuff to maximum sleep, meaning that the player will be considered as sleeping inside a house rather than outdoors.
+
+For example, here's how you can add a mobile home and a custom tent for a truck:
+
+    "Houses": [
+        "MotorHome",
+        "CustomTentClassName"
+    ]
+
+In this case, if the player tries to sleep inside a mobile home or under the custom truck tent specified in the configuration, they will not receive a debuff to the maximum sleep, i.e., it will be considered that they are sleeping indoors.
+
+You can specify not only the exact class name but also the name of the base class from which it inherits.
+
+Class name is not case-sensitive.
+
+***
+
 # How does character's load weight affect stamina consumption?
 
 Percentage of stamina consumed is simply multiplied by the character's load weight multiplier.
