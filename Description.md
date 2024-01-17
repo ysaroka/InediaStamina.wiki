@@ -112,7 +112,7 @@ The weight of the character's load does not affect the rate of recovery of gener
 
 When general stamina falls below 20%, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness.
 
-When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. If the character's load weight exceeds "StaminaGeneralOptions.MovementRestrictionWeightLimitKg" (default 100 kg) at this general stamina value, the character will not be able to move.
+When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. If the character's load weight exceeds _StaminaGeneralOptions.MovementRestrictionWeightLimitKg_ (default 100 kg) at this general stamina value, the character will not be able to move.
 
 ### Sleep stamina (blue bar)
 
@@ -251,9 +251,9 @@ General stamina cost as percentage per second while player is walking (not crouc
 
 Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter "StaminaGeneralOptions.WalkingWeightDebuffBorderKg").
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_).
 
-If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -265,9 +265,9 @@ General stamina cost as percentage per second while player is crouch walking.
 
 Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter "StaminaGeneralOptions.WalkingWeightDebuffBorderKg").
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_).
 
-If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -279,9 +279,9 @@ General stamina cost as percentage per second while player moves prone.
 
 Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter "StaminaGeneralOptions.WalkingWeightDebuffBorderKg").
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_).
 
-If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -391,7 +391,7 @@ Currently this is action of extracting wood with an axe and action of extracting
 
 Each of these actions has a light action and a hard action. Light - mining of firewood or small stones, heavy - mining of logs and large stones.
 
-Light action consumes only 30% of "StaminaGeneralOptions.CostPerMinePercent".
+Light action consumes only 30% of _StaminaGeneralOptions.CostPerMinePercent_.
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
@@ -441,9 +441,9 @@ Parameter accepts percentage values from -100 to 0.
 
 When character walks, crawls, or crouches, his stamina is restored, but recovery rate depends on character's current load weight.
 
-The closer character's current weight is to "StaminaGeneralOptions.WalkingWeightDebuffBorderKg" parameter, the less stamina is restored.
+The closer character's current weight is to _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ parameter, the less stamina is restored.
 
-If the character's load weight is more than "StaminaGeneralOptions.WalkingWeightDebuffBorderKg" kg, then stamina begins to decrease at rate of "StaminaGeneralOptions.CostPerSecondJogPercent / 7" per second.
+If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
 
 Parameter accepts values (Kg) from 0 to infinity.
 
@@ -497,7 +497,7 @@ Type of surface (road, grass, forest, etc.) affects consumption of general stami
 
 Using these parameters, you can set multiplier for any surface type.
 
-This means, for example, that if the default stamina consumption is -0.15%, then with the multiplier "StaminaGeneralOptions.SurfaceRoadMultiplier = 0.9" - the stamina consumption when moving along the road will be equal to: -0.15% * 0.9 = -0.135%
+This means, for example, that if the default stamina consumption is -0.15%, then with the multiplier _StaminaGeneralOptions.SurfaceRoadMultiplier_ = 0.9 - the stamina consumption when moving along the road will be equal to: -0.15% * 0.9 = -0.135%
 
 That is, it will be easier for the character to run along the road. But if you set the multiplier greater than "1", it will be more difficult.
 
@@ -549,7 +549,7 @@ Parameter accepts float values from 0 to infinity.
 
 ### StaminaGeneralOptions.ShockPerSecondJogCritical
 
-Percentage reduction in character's shock per second when the character is jogging and his general stamina value is less than critical "StaminaGeneralOptions.CriticalThresholdPercent".
+Percentage reduction in character's shock per second when the character is jogging and his general stamina value is less than critical _StaminaGeneralOptions.CriticalThresholdPercent_.
 
 Value below zero means that shock will deplete. It is not recommended to set this value above zero.
 
@@ -561,7 +561,7 @@ Parameter accepts percentage values from -100 to 0.
 
 ### StaminaGeneralOptions.ShockPerSecondSprintCritical
 
-Percentage reduction in character's shock per second when the character is sprinting and his general stamina value is less than critical "StaminaGeneralOptions.CriticalThresholdPercent".
+Percentage reduction in character's shock per second when the character is sprinting and his general stamina value is less than critical _StaminaGeneralOptions.CriticalThresholdPercent_.
 
 Value below zero means that shock will deplete. It is not recommended to set this value above zero.
 
@@ -573,7 +573,7 @@ Parameter accepts percentage values from -100 to 0.
 
 ### StaminaGeneralOptions.ShockPerSecondJogLow
 
-Percentage reduction in character's shock per second when the character is jogging and his general stamina value is less than low "StaminaGeneralOptions.LowThresholdPercent".
+Percentage reduction in character's shock per second when the character is jogging and his general stamina value is less than low _StaminaGeneralOptions.LowThresholdPercent_.
 
 Value below zero means that shock will deplete. It is not recommended to set this value above zero.
 
@@ -585,7 +585,7 @@ Parameter accepts percentage values from -100 to 0.
 
 ### StaminaGeneralOptions.ShockPerSecondSprintLow
 
-Percentage reduction in character's shock per second when the character is sprinting and his general stamina value is less than low "StaminaGeneralOptions.LowThresholdPercent".
+Percentage reduction in character's shock per second when the character is sprinting and his general stamina value is less than low _StaminaGeneralOptions.LowThresholdPercent_.
 
 Value below zero means that shock will deplete. It is not recommended to set this value above zero.
 
@@ -689,7 +689,7 @@ Accepts percentage values from 0 to 100.
 
 ### StaminaSleepOptions.DelayBeforeSleepSeconds
 
-After character lies down, he tries to fall asleep not immediately, but after "StaminaSleepOptions.DelayBeforeSleepSeconds" seconds.
+After character lies down, he tries to fall asleep not immediately, but after _StaminaSleepOptions.DelayBeforeSleepSeconds_ seconds.
 
 Accepts float values from 0 to infinity.
 
@@ -903,7 +903,7 @@ This parameter only makes sense if general stamina functionality is enabled.
 
 If the character's current sleep level falls below this value, sleep deprivation starts to decrease general stamina recovery.
 
-The decrease occurs until the level of "StaminaSleepOptions.CriticalThresholdPercent", after which general stamina stops recovering at all.
+The decrease occurs until the level of _StaminaSleepOptions.CriticalThresholdPercent_, after which general stamina stops recovering at all.
 
 ***
 
@@ -936,7 +936,7 @@ You also need to remember that for pills percentage is set for the stack, for va
 
 That is, if you need one tablet to reduce sleep by **5%**, you need to set _StaminaStimulants.StaminaSleepIncreasePercent_ = **-60%** (i.e. \-5% \* 12)
 
-The "ItemClass" parameter can take either the exact name of the stimulant class or the name of the base class from which it inherits.
+The _ItemClass_ parameter can take either the exact name of the stimulant class or the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
 
@@ -963,7 +963,7 @@ By default - only two tents are set, large and medium:
 
 Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
 
-The "ItemClass" parameter can take either the exact name of the comfortable place class or the name of the base class from which it inherits.
+The _ItemClass_ parameter can take either the exact name of the comfortable place class or the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
 
@@ -985,7 +985,7 @@ For example, increase the consumption of general stamina by 2 times if sweater a
         }
     ]
 
-The "ItemClass" parameter can take either the exact name of the cloth class or the name of the base class from which it inherits.
+The _ItemClass_ parameter can take either the exact name of the cloth class or the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
 
@@ -1011,15 +1011,13 @@ For example, here's how we can add all bicycles from the "DayZ-Bicycle" extensio
 
 The parameters "StaminaGeneralCostPerSecondPercent" and "StaminaGeneralCostPerSecondAccelerationPercent" specify the general stamina consumption in percentage per second when the player applies force for normal movement and for acceleration (with the Shift key pressed), respectively.
 
-The "ItemClass" parameter can take either the exact name of the vehicle class or the name of the base class from which it inherits.
+The _ItemClass_ parameter can take either the exact name of the vehicle class or the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
 
 ***
 
 ### Houses
-
-** NOT IMPLEMENTED YET **
 
 By using this parameter, you can add objects under which players will not receive debuff to maximum sleep, meaning that the player will be considered as sleeping inside house rather than outdoors.
 
