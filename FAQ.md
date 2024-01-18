@@ -15,9 +15,9 @@ JSON validator: https://jsonlint.com
 
 Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
 
-You can also check server crash reports, there may be errors in json files:
+Also be sure to check the server crash report, as the online validator cannot detect parameter type mismatch errors:
 
-`%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
+`%DayZserverDir%/profiles/crash_*.log`
 
 ### Problems after installation/Server FPS drop
 
