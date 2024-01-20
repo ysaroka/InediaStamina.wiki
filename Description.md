@@ -170,8 +170,8 @@ If there is an parse error in the configuration file, the server will ignore all
 If for some reason server ignores parameters from configuration file - check content of the config file using : [JSON validator](https://jsonlint.com/).
 Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
 
-Or you can check the server crash reports, there may be errors in json files:
-`%DayZserverDir%/profiles/crash_*.log` or `%DayZserverDir%/profiles/script_*.log`
+Also be sure to check the server crash report, as the online validator cannot detect parameter type mismatch errors:
+`%DayZserverDir%/profiles/crash_*.log`
 
 You don't need to update the configuration after the modification update. If certain parameters are not present, default values will be used. You should only add new parameters if you want to change the default value if it doesn't suit your needs. You can always check the default parameters [here](Default-configuration-file). This file is updated after each modification update.
 
