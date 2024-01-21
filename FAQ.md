@@ -19,6 +19,8 @@ Also be sure to check the server crash report, as the online validator cannot de
 
 `%DayZserverDir%/profiles/crash_*.log`
 
+***
+
 ### Problems after installation/Server FPS drop
 
 Usually, after installing new mods or game updates, admins wipe the server, because the game gets access to context variables on a sequential basis. When installing new mods, the sequence is broken and mods may either break or behave strangely.
@@ -39,9 +41,13 @@ To wipe, you need to delete the directory:
 
 Naturally, for testing and issue identification, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
 
+***
+
 ### Where can I view the default configuration file?
 
 If you've changed a parameter and want to revert it back without deleting the current configuration file, you can check the current configuration file with default values [here](Default-configuration-file). It gets updated after each modification update.
+
+***
 
 ### Can I disable the general stamina or sleep mechanics separately?
 
@@ -54,3 +60,5 @@ If the functionality of the general stamina is disabled, the lack of sleep loses
 Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
 * Affects the speed of movement depending on the critical or low level of sleep
 * Adds a chance to lose consciousness when the level of sleep is below the critical
+
+***
