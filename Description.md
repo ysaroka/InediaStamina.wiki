@@ -30,7 +30,7 @@ Short list of what consumes or affects rate of consumption of general stamina:
 * Character is hot;
 * Character sleep level;
 
-# 😢 Information for those who suffer
+# Information for those who suffer
 
 With this modification, you will have to completely rethink your playing style, you need to experience the modification before making any conclusions.
 
