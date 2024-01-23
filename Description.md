@@ -1,15 +1,5 @@
 # Introduction
 
-🎮 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
-
-💬 Discord link: [Discord](https://discord.gg/y2kF9PjPts)
-
-❓ Frequently Asked Questions: [FAQ](FAQ)
-
-Videos showcasing the description and features of the modification:
-* 🎬 [@InediaStamina - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=0BnwKqong8A)
-* 🎬 [@InediaStamina - Effect of terrain slope on general stamina consumption](https://www.youtube.com/watch?v=snjy6ojRAfc)
-
 The modification adds general (aerobic) stamina and sleep mechanics to the game.
 
 The purpose of the modification is to make the character's stamina close to real life.
@@ -17,6 +7,18 @@ The purpose of the modification is to make the character's stamina close to real
 The vanilla stamina mechanic allows the character to run continuously for hundreds of kilometers without consequences, with the character sprinting most of the way.
 
 In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
+
+[⚠️⚠️⚠️ Before installation, be sure to read this ⚠️⚠️⚠️](FAQ#problems-after-installationserver-fps-drop)
+
+🎮 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
+
+❓ Frequently Asked Questions: [FAQ](FAQ)
+
+💬 Discord link: [Discord](https://discord.gg/y2kF9PjPts)
+
+Videos showcasing the description and features of the modification:
+* 🎬 [@InediaStamina - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=0BnwKqong8A)
+* 🎬 [@InediaStamina - Effect of terrain slope on general stamina consumption](https://www.youtube.com/watch?v=snjy6ojRAfc)
 
 Short list of what consumes or affects rate of consumption of general stamina:
 * Character movement type;
