@@ -1076,6 +1076,6 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
 [![support the author](https://github.com/ysaroka/InediaStamina/blob/main/johnkind-donate.png)](https://boosty.to/johnkind/donate)
 
-# You can use this mod on your server, but repack and re-uploading is not allowed.
+# You can use this mod on your server, but repack and re-uploading is not allowed. In case of violation, DMCA complaint will be filed without prior notice.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
