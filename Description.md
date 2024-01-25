@@ -8,7 +8,7 @@ The vanilla stamina mechanic allows the character to run continuously for hundre
 
 In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
 
-⚠️⚠️⚠️ Before installation, be sure to read this(FAQ#problems-after-installationserver-fps-drop) FAQ item ⚠️⚠️⚠️
+⚠️⚠️⚠️ Before installation, be sure to read [this](FAQ#problems-after-installationserver-fps-drop) FAQ item ⚠️⚠️⚠️
 
 🎮 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 
