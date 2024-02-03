@@ -597,6 +597,34 @@ Parameter accepts percentage values from -100 to 0.
 
 ***
 
+### StaminaGeneralOptions.TremorLevelAtCritical
+
+The level of tremor (hand shaking) that a player experiences when their general stamina drops below a critical value (_StaminaGeneralOptions.CriticalThresholdPercent_).
+
+I do not recommend setting this value above "1", as in this case, it will be nearly impossible for the player to hit the target when shooting.
+
+Remember that this value is cumulative with a similar one for sleep, which may create certain issues during shooting.
+
+Set this value to "0" if you need to disable tremor.
+
+Parameter accepts float values from 0 to infinity.
+
+***
+
+### StaminaGeneralOptions.TremorLevelAtLow
+
+The level of tremor (hand shaking) that a player experiences when their general stamina drops below a low value (_StaminaGeneralOptions.LowThresholdPercent_).
+
+I do not recommend setting this value above "1", as in this case, it will be nearly impossible for the player to hit the target when shooting.
+
+Remember that this value is cumulative with a similar one for sleep, which may create certain issues during shooting.
+
+Set this value to "0" if you need to disable tremor.
+
+Parameter accepts float values from 0 to infinity.
+
+***
+
 ### StaminaGeneralOptions.CriticalThresholdPercent
 
 Value of general stamina as percentage, after which the character begins to receive various strong debuffs (strong speed slowdown, shock debuffs for various types of movement).
@@ -869,6 +897,22 @@ This parameter is similar to the same parameter for general stamina:
 
 ***
 
+### StaminaSleepOptions.TremorLevelAtCritical
+
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.TremorLevelAtCritical](#staminageneraloptionstremorlevelatcritical)
+
+***
+
+### StaminaSleepOptions.TremorLevelAtLow
+
+This parameter is similar to the same parameter for general stamina:
+
+[StaminaGeneralOptions.TremorLevelAtLow](#staminageneraloptionstremorlevelatlow)
+
+***
+
 ### StaminaSleepOptions.CriticalThresholdPercent
 
 If the character's sleep percentage is less than this value, their general stamina stops recovering.
@@ -1032,7 +1076,7 @@ For example, here's how you can add a mobile home and a custom tent for a truck:
 
 In this case, if the player tries to sleep inside a mobile home or under the custom truck tent specified in the configuration, they will not receive a debuff to the maximum sleep, i.e., it will be considered that they are sleeping indoors.
 
-By default, all objects derived from "House," "TentBase," or "BaseBuildingBase" are considered houses. If your object inherits from any of these classes, no additional action is required, such an object will be treated as a house by default.
+By default, all objects derived from "House", "TentBase", or "BaseBuildingBase" are considered houses. If your object inherits from any of these classes, no additional action is required, such an object will be treated as a house by default.
 
 You can specify not only the exact class name but also the name of the base class from which it inherits.
 

@@ -40,6 +40,8 @@
             "ShockPerSecondSprintCritical": -4.0,
             "ShockPerSecondJogLow": 0.0,
             "ShockPerSecondSprintLow": -2.0,
+            "TremorLevelAtCritical": 1.0,
+            "TremorLevelAtLow": 0.30000001192092898,
             "CriticalThresholdPercent": 5.0,
             "LowThresholdPercent": 20.0
         },
@@ -73,6 +75,8 @@
             "CostPerBuildPercent": -0.009999999776482582,
             "EpinephrineMultiplier": 0.20000000298023225,
             "MorphineMultiplier": 50.0,
+            "TremorLevelAtCritical": 0.0,
+            "TremorLevelAtLow": 0.0,
             "CriticalThresholdPercent": 5.0,
             "LowThresholdPercent": 20.0,
             "SleepinessThresholdPercent": 50.0
