@@ -1,6 +1,8 @@
 * [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 * [Problems after installation/Server FPS drop](#problems-after-installationserver-fps-drop)
 * [Where can I view the default configuration file?](#where-can-i-view-the-default-configuration-file)
+* [How to make the impact of weight on stamina consumption more casual or hardcore?](#how-to-make-the-impact-of-weight-on-stamina-consumption-more-casual-or-hardcore)
+* [How does character's load weight affect stamina consumption?](#how-does-characters-load-weight-affect-stamina-consumption)
 * [Can I disable the general stamina or sleep mechanics separately?](#can-i-disable-the-general-stamina-or-sleep-mechanics-separately)
 
 ***
@@ -49,6 +51,32 @@ If you've changed a parameter and want to revert it back without deleting the cu
 
 ***
 
+### How to make the impact of weight on stamina consumption more casual or hardcore?
+
+This can be achieved with just one parameter, [StaminaGeneralOptions.WeightOverloadThresholdKg](Description#staminageneraloptionsweightoverloadthresholdkg).
+
+For more details on the influence of the character's load weight on general stamina consumption, as well as the direct impact of this parameter, you can read [here](#how-does-characters-load-weight-affect-stamina-consumption).
+
+***
+
+### How does character's load weight affect stamina consumption?
+
+Percentage of stamina consumed is simply multiplied by the character's load weight multiplier.
+
+For example, if during a certain movement the character's stamina per second consumption value specified in config is -0.15%, and the character's load weight multiplier is 1.7, then the character will spend: -0.15% * 1.7 = -0.255% stamina per second
+
+Player's weight multiplier is determined by the formula:
+
+`1 + (CURRENT_WEIGHT_KG/OVERLOAD_THRESHOLD)^3`
+
+Where **CURRENT_WEIGHT_KG** is the character's current load weight, and ^3 means to third power.
+
+As for **OVERLOAD_THRESHOLD**, it is a cornerstone in influencing the impact of weight on the consumption of general stamina. This is the player's weight overload threshold in kilograms, after which the player will start experiencing certain difficulties, i.e., stamina consumption will rapidly and exponentially increase. In simpler terms, the higher the value of this parameter, the easier it will be for the character to run with excess weight. Or the higher the value of the parameter - the more casual the mechanics of how the load weight affects stamina, the lower - the more hardcore it is. The default value is "25" kg and it is the closest to real life in terms of its impact.
+
+This parameter can be adjusted in the configuration through the option [StaminaGeneralOptions.WeightOverloadThresholdKg](Description#staminageneraloptionsweightoverloadthresholdkg). If you don't want to bother with adjusting a multitude of parameters in the configuration to decrease or increase the difficulty of this mod, this parameter is what you need. By default, its value is set to "25" kg.
+
+***
+
 ### Can I disable the general stamina or sleep mechanics separately?
 
 You can do this in the config file, _StaminaGeneralOptions.IsActive => 0_ to disable the general stamina functionality, _StaminaSleepOptions.IsActive => 0_ to disable the sleep feature.
@@ -58,7 +86,7 @@ If the sleep stamina functionality is disabled, the sleepiness multiplier for th
 If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
 
 Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
-* Affects the speed of movement depending on the critical or low level of sleep
-* Adds a chance to lose consciousness when the level of sleep is below the critical
+* Affects the speed of movement depending on the critical or low level of sleep (parameter _StaminaSleepOptions.MovementSpeedReductionWhenLessLowIsActive_ will be forcibly enabled);
+* Adds a chance to lose consciousness when the level of sleep is below the critical (parameter _StaminaSleepOptions.LossOfConsciousnessWhenLessCriticalIsActive_ will be forcibly enabled);
 
 ***

@@ -50,6 +50,8 @@ If you like to move with large load weight - use walking (double LEFT CTRL), if 
 
 And always remember: knowing certain rules - everything will be fine. These are rules from real life.
 
+If, however, players on your server are more casual or, conversely, more hardcore, you can influence the degree of impact of the character's load weight on general stamina consumption with just one parameter. For more details, refer to [this FAQ section](FAQ#how-to-make-the-impact-of-weight-on-stamina-consumption-more-casual-or-hardcore).
+
 ***
 
 Now more details about the modification...
@@ -181,13 +183,9 @@ You don't need to update the configuration after the modification update. If cer
 
 ***
 
-### adminSteamId
+### AdminsSteamIds
 
-Specify your Steam ID in order to gain access to following commands.
-
-Only one administrator can be specified. The commands were added only to test functionality during setup, nothing more.
-
-Commands:
+With this parameter, you can specify the SteamIDs of administrators for whom the following commands will be available:
 * \setgs \<valuePercent\> - set current player general stamina to \<valuePercent\>
 * \setss \<valuePercent\> - set current player sleep stamina to \<valuePercent\>
 * \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
@@ -205,13 +203,15 @@ If the parameter is not active ("0"), the vanilla mechanics will apply, meaning 
 
 ### StaminaGeneralOptions.IsActive
 
+The parameter takes a boolean value, "0" or "1".
+
 Using this parameter, you can completely disable all functionality of general stamina, including the visual display of orange bar.
 
 If the functionality of the general stamina is disabled, the lack of sleep loses its meaning, since before that the lack of sleep lowered the regeneration rate of the general stamina.
 
 Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
-* Affects the speed of movement depending on the critical or low level of sleep
-* Adds a chance to lose consciousness when the level of sleep is below the critical
+* Affects the speed of movement depending on the critical or low level of sleep (parameter _StaminaSleepOptions.MovementSpeedReductionWhenLessLowIsActive_ will be forcibly enabled);
+* Adds a chance to lose consciousness when the level of sleep is below the critical (parameter _StaminaSleepOptions.LossOfConsciousnessWhenLessCriticalIsActive_ will be forcibly enabled);
 
 ***
 
@@ -223,9 +223,25 @@ Accepts percentage values from 0 to 100.
 
 ***
 
+### StaminaGeneralOptions.WeightOverloadThresholdKg
+
+This parameter is a cornerstone in influencing the impact of weight on the consumption of general stamina.
+
+This is the player's weight overload threshold in kilograms, after which the player will start experiencing certain difficulties, i.e., stamina consumption will rapidly and exponentially increase. In simpler terms, the higher the value of this parameter, the easier it will be for the character to run with excess weight. Or the higher the value of the parameter - the more casual the mechanics of how the load weight affects stamina, the lower - the more hardcore it is.
+
+If you don't want to bother with adjusting a multitude of parameters in the configuration to decrease or increase the difficulty of this mod, this parameter is what you need.
+
+The default value is "25" kg and it is the closest to real life in terms of its impact.
+
+You can read more about how this parameter works and the weight system in general [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
+
+Parameter accepts float values from >0 to infinity.
+
+***
+
 ### StaminaGeneralOptions.CostPerSecondRestPercent
 
-General stamina cost as percentage per second while player is resting ("." => "Poses" => "Sit crossed/Sti straight/Lie back").
+General stamina cost as percentage per second while player is resting ("." => "Poses" => "Sit crossed/Sti straight/Lie back") or sitting in a vehicle.
 
 Characters load weight does not affect these costs.
 
@@ -295,7 +311,7 @@ General stamina cost as percentage per second while player is jogging.
 
 Value below zero means that stamina will gradually deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -307,7 +323,7 @@ General stamina cost as percentage per second while player is crouch sprinting.
 
 Value below zero means that stamina will gradually deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -319,7 +335,7 @@ General stamina cost as percentage per second while player is sprinting.
 
 Value below zero means that stamina will gradually deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -331,7 +347,7 @@ Cost of stamina as percentage, which will be spent at time after player performs
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -343,7 +359,7 @@ Cost of stamina as percentage, which will be spent at time after player performs
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -355,7 +371,7 @@ Cost of stamina as percentage, which will be spent at time after player performs
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -367,7 +383,7 @@ Cost of stamina as percentage, which will be spent at time after player hits wit
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -379,7 +395,7 @@ The percentage of general stamina that a player expends when pushing a vehicle d
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -397,7 +413,7 @@ Light action consumes only 30% of _StaminaGeneralOptions.CostPerMinePercent_.
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -409,7 +425,7 @@ Cost of stamina as percentage, which will be spent at time after player makes pl
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -421,7 +437,7 @@ Cost of stamina as percentage, which will be spent at time after player makes pl
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -433,7 +449,7 @@ Cost of stamina as percentage, which will be spent at time after player performs
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
-Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](#how-does-characters-load-weight-affect-stamina-consumption).
+Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
 
@@ -642,6 +658,8 @@ Parameter accepts percentage values from 0 to 100.
 ***
 
 ### StaminaSleepOptions.IsActive
+
+The parameter takes a boolean value, "0" or "1".
 
 Using this parameter, you can completely disable all functionality of sleep stamina, including the visual display of blue bar.
 
@@ -913,6 +931,36 @@ This parameter is similar to the same parameter for general stamina:
 
 ***
 
+### StaminaSleepOptions.SleepyAlertsWhenLessCriticalIsActive
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, when the player reaches a critical sleep level, they will periodically hear various auditory hallucinations with random intervals ranging from 2 to 6 minutes.
+
+The sound set includes various noises from infected, distant shots from pistols and rifles, and sounds of bullets hitting near the player.
+
+***
+
+### StaminaSleepOptions.LossOfConsciousnessWhenLessCriticalIsActive
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, when the player reaches a critical sleep level, there is a possibility for them to lose consciousness.
+
+Note that when the general stamina is completely disabled (parameter _StaminaGeneralOptions.IsActive_), the sleep stamina loses its purpose, and therefore, this parameter will be forcibly set to "1".
+
+***
+
+### StaminaSleepOptions.MovementSpeedReductionWhenLessLowIsActive
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, when the sleep level is below low, the player's movement speed will decrease. There will be a slight reduction at a low sleep level and a significant decrease at a critical sleep level.
+
+Note that when the general stamina is completely disabled (parameter _StaminaGeneralOptions.IsActive_), the sleep stamina loses its purpose, and therefore, this parameter will be forcibly set to "1".
+
+***
+
 ### StaminaSleepOptions.CriticalThresholdPercent
 
 If the character's sleep percentage is less than this value, their general stamina stops recovering.
@@ -1084,18 +1132,6 @@ Class name is not case-sensitive.
 
 ***
 
-# How does character's load weight affect stamina consumption?
-
-Percentage of stamina consumed is simply multiplied by the character's load weight multiplier.
-
-For example, if during a certain movement the character's stamina per second consumption value specified in config is -0.15%, and the character's load weight multiplier is 1.7, then the character will spend: -0.15% * 1.7 = -0.255% stamina per second
-
-Player's weight multiplier is determined by the formula:
-
-`1 + (CURRENT_WEIGHT_KG/25)^3`
-
-Where "CURRENT_WEIGHT_KG" is the character's current load weight, and ^3 means to third power.
-
 # Special versions for other modifications
 
 * Modification that correctly working with Syberia Project: [InediaStaminaSyberia](https://steamcommunity.com/sharedfiles/filedetails/?id=2992179239)
@@ -1116,10 +1152,18 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
 # Support the author
 
+Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
+* Bitcoin (BTC): bc1qnqvuagdarelv00wksm3wzp0e4apsphsuss9q4a
+* Ethereum (ETH) (ERC20): 0x641070fD9BAD05987159fF45994ba68eB3CE8D2F
+* Tether (USDT) (ERC20): 0x641070fD9BAD05987159fF45994ba68eB3CE8D2F
+
+Boosty:
 [boosty.to](https://boosty.to/johnkind/donate)
 
 [![support the author](https://github.com/ysaroka/InediaStamina/blob/main/johnkind-donate.png)](https://boosty.to/johnkind/donate)
 
-# You can use this mod on your server, but repack and re-uploading is not allowed. In case of violation, DMCA complaint will be filed without prior notice.
+***
+
+# You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).

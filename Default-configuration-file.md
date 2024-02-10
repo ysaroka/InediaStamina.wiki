@@ -1,10 +1,11 @@
 # InediaStaminaConfig.json
     {
-        "adminSteamId": "",
+        "AdminsSteamIds": [],
         "ShowStaminaWidgetInVehicle": 1,
         "StaminaGeneralOptions": {
             "IsActive": 1,
             "RespawnValuePercent": 100.0,
+            "WeightOverloadThresholdKg": 25.0,
             "CostPerSecondRestPercent": 0.5,
             "CostPerSecondNoMovementPercent": 0.30000001192092898,
             "CostPerSecondNormalWalkingPercent": 0.30000001192092898,
@@ -77,6 +78,9 @@
             "MorphineMultiplier": 50.0,
             "TremorLevelAtCritical": 0.0,
             "TremorLevelAtLow": 0.0,
+            "SleepyAlertsWhenLessCriticalIsActive": 1,
+            "LossOfConsciousnessWhenLessCriticalIsActive": 0,
+            "MovementSpeedReductionWhenLessLowIsActive": 0,
             "CriticalThresholdPercent": 5.0,
             "LowThresholdPercent": 20.0,
             "SleepinessThresholdPercent": 50.0
