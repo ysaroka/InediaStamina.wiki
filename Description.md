@@ -191,6 +191,16 @@ With this parameter, you can specify the SteamIDs of administrators for whom the
 * \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
 * \setplayerss \<playerName\> \<valuePercent\> - set sleep stamina for the specified player to \<valuePercent\>
 
+⚠️ It's important that the SteamID is a string, otherwise, the configuration file will be completely ignored.
+
+✅ Correct:
+
+    "AdminsSteamIds": ["77777777777777777", "78888888888888888"],
+
+❌ Incorrect:
+
+    "AdminsSteamIds": [77777777777777777, 78888888888888888],
+
 ***
 
 ### ShowStaminaWidgetInVehicle
