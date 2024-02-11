@@ -4,6 +4,6 @@ Welcome to the InediaStamina wiki!
 * [Configuration options](Description#configuration-options)
 * [FAQ](FAQ)
 * [Reporting bugs](Description#reporting-bugs)
-* [Support author](https://github.com/ysaroka/InediaInfectedAI/wiki/Support)
+* [Support author](https://github.com/ysaroka/InediaSupport/wiki/Support)
 
 [Default configuration file](Default-configuration-file)
