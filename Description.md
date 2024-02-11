@@ -1170,7 +1170,7 @@ Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
 Boosty:
 [boosty.to](https://boosty.to/johnkind/donate)
 
-[![support the author](https://github.com/ysaroka/InediaStamina/blob/main/johnkind-donate.png)](https://boosty.to/johnkind/donate)
+[![Donate QR Boosty](donate-qr-boosty.png)](https://boosty.to/johnkind/donate)
 
 ***
 
