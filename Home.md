@@ -1,3 +1,5 @@
 * [Description](Description)
+* [Configuration file](Description#configuration-file)
+* [Configuration options](Description#configuration-options)
 * [FAQ](FAQ)
 * [Default configuration file](Default-configuration-file)
