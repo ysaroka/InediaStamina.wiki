@@ -3,6 +3,6 @@
 * [Configuration options](Description#configuration-options)
 * [FAQ](FAQ)
 * [Reporting bugs](Description#reporting-bugs)
-* [Support author](Description#reporting-bugs)
+* [Support author](Description#support-the-author)
 
 [Default configuration file](Default-configuration-file)
