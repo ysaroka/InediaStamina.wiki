@@ -62,9 +62,18 @@ Character stamina is now divided into 3 types:
 ### Special stamina, or anaerobic stamina (white bar)
 It's the stamina we know as the game's vanilla stamina that has remained unchanged.
 
+The term "anaerobic" originates from the Greek language: "an" means "without," "αήρ" means "air," and "βίος" means "life." Thus, "anaerobic" translates to "without air."
+
+Anaerobic stamina is associated with energy production processes in muscles without the use of oxygen. This process can occur during high-intensity physical activity when the supply of oxygen to the muscles is insufficient to meet energy demands. Therefore, the term "anaerobic stamina" reflects the body's ability to perform high-intensity exercises without relying on oxygen as the primary source of energy.
+
+Accordingly, such stamina not only depletes rapidly but also quickly replenishes after the cessation of the load, as oxygen begins to flow back into the muscles.
+
 ### General stamina, or aerobic stamina (orange bar)
 
-Spent slowly, slowly restored.
+Aerobic stamina is the ability of the body to perform prolonged exercises of moderate intensity, such as running, swimming, or cycling, while using oxygen to produce energy. During aerobic activity, muscles receive sufficient oxygen to sustain extended activity without excessive fatigue.
+
+Such stamina is very slowly depleted (unless, of course, you're a fan of running with 30+ kg on your shoulders 😄), and it also recovers slowly.
+
 With the default settings, the following moves will always consume general stamina (per second):
 * Sprinting: \-0.5% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
 * Jogging: \-0.05%
@@ -120,7 +129,7 @@ When general stamina falls below 5%, the character receives a strong debuff to m
 
 ### Sleep stamina (blue bar)
 
-Sleep mechanics - not much different from other modifications of this type, but there are some differences and a relationship with general stamina.
+Sleep mechanics - not much different from other modifications of this type, but there are some differences and a relationship with general stamina (at a certain level of sleep, it begins to affect the rate of regeneration of general stamina).
 
 To go to sleep - you need to lie down through the in-game menu (button "." => "Poses" => "Lie down") and wait 10 seconds until the character falls asleep, or does not fall asleep, about which a corresponding message with the reason will be displayed.
 
