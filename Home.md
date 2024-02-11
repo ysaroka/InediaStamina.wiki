@@ -2,4 +2,7 @@
 * [Configuration file](Description#configuration-file)
 * [Configuration options](Description#configuration-options)
 * [FAQ](FAQ)
-* [Default configuration file](Default-configuration-file)
+* [Reporting bugs](Description#reporting-bugs)
+* [Support author](Description#reporting-bugs)
+
+[Default configuration file](Default-configuration-file)
