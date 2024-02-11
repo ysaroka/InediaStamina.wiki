@@ -110,7 +110,7 @@ For example, a character with a current loading weight of 0 kg, having spent 90%
 But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg \- 5 km, 25 kg \- 4 km, 30 kg \- 3 km, 40 kg \- 1.5 km.
 
 A plot of jogging distance versus character's current load weight:
-![JogDistance-CurrentWeight](https://github.com/ysaroka/InediaStamina/blob/main/JogDistance-CurrentWeight.jpg)
+![JogDistance-CurrentWeight](JogDistance-CurrentWeight.jpg)
 
 The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
 
@@ -158,7 +158,7 @@ Lack of sleep will never kill a character or render him unconscious, however, it
 If the sleep level is below 50%, then the character begins to receive a debuff to the speed of regeneration of general stamina (only regeneration, does not affect the speed of consumption).
 
 A graph of general stamina recovery multiplier versus current sleep state in percent:
-![GeneralStaminaRecoveryMultiplier-SleepStatePercent](https://github.com/ysaroka/InediaStamina/blob/main/GeneralStaminaRecoveryMultiplier-SleepStatePercent.jpg)
+![GeneralStaminaRecoveryMultiplier-SleepStatePercent](GeneralStaminaRecoveryMultiplier-SleepStatePercent.jpg)
 
 In a nutshell - a strong drop in the rate of regeneration of general stamina begins somewhere below 15% sleep, at 5% sleep - the restoration of general stamina is completely disabled, about which a warning is issued in the game. Thus, sleep deprivation may not kill you, but it will create big problems with movement, especially over long distances.
 
@@ -1162,15 +1162,21 @@ Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
 # Support the author
 
-Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
-* Bitcoin (BTC): bc1qnqvuagdarelv00wksm3wzp0e4apsphsuss9q4a
-* Ethereum (ETH) (ERC20): 0x641070fD9BAD05987159fF45994ba68eB3CE8D2F
-* Tether (USDT) (ERC20): 0x641070fD9BAD05987159fF45994ba68eB3CE8D2F
-
-Boosty:
-[boosty.to](https://boosty.to/johnkind/donate)
+Boosty: [boosty.to](https://boosty.to/johnkind/donate)
 
 [![Donate QR Boosty](donate-qr-boosty.png)](https://boosty.to/johnkind/donate)
+
+Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
+* Bitcoin (BTC):
+    bc1qnqvuagdarelv00wksm3wzp0e4apsphsuss9q4a
+
+    ![Donate QR BTC](donate-qr-BTC.png)
+* Ethereum (ETH) (ERC20): 0x641070fD9BAD05987159fF45994ba68eB3CE8D2F
+
+    ![Donate QR ETH](donate-qr-ETH.png)
+* Tether (USDT) (ERC20): 0x641070fD9BAD05987159fF45994ba68eB3CE8D2F
+
+    ![Donate QR USDT](donate-qr-USDT.png)
 
 ***
 
