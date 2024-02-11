@@ -1,3 +1,4 @@
+Welcome to the InediaStamina wiki!
 * [Description](Description)
 * [Configuration file](Description#configuration-file)
 * [Configuration options](Description#configuration-options)
