@@ -6,4 +6,4 @@ Welcome to the InediaStamina wiki!
 * [Reporting bugs](Description#reporting-bugs)
 * [Support author](https://github.com/ysaroka/InediaSupport/wiki/Support)
 
-[Default configuration file](Default-configuration-file)
+[Default configuration file](Default-configuration-file) (this file is updated after each modification update)
