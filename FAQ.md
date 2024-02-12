@@ -25,19 +25,19 @@ Also be sure to check the server crash report, as the online validator cannot de
 
 ### Problems after installation/Server FPS drop
 
-Usually, after installing new mods or game updates, admins wipe the server, because the game gets access to context variables on a sequential basis. When installing new mods, the sequence is broken and mods may either break or behave strangely.
+Usually, after **installing/removing** mods or **game updates**, admins <u>wipe the server</u>, because the game gets access to context variables on a sequential basis. When changing mods, the sequence is broken, and mods may either break or behave strangely.
 
 I also noticed that any variables in the code can change their values randomly.
 
 I don't know why this happens, perhaps there is again some saved access sequence, or maybe for some other reason. And these are only the known issues with variables. This is the architecture of the game, and nothing can be done about it.
 
-Naturally, due to such random changes in variables after installing a mod, something may break, something may start working slowly, and conflicts may arise.
+Naturally, due to such random changes in variables after changing a mods, something may break, something may start working slowly, and conflicts may arise, and as a result, the impression of the modification will be spoiled.
 
 At the moment, one thing is clear - <u>wiping the server</u> after **installing**, **removing**, or **changing the order of connecting** <u>any mod</u> solves all these potential problems.
 
-If you don't wipe server, then it's lottery. If you're lucky, nothing will break.
+If you don't wipe the server, then it's like a lottery. If you're lucky, nothing will break.
 
-So, if you have encountered any issue, asserting its existence can only be done if you wiped the server after installing the mod and subsequently did not install any other mods without wiping.
+So, if you have encountered any issues, asserting their existence can only be done if you wiped the server after changing mods and subsequently did not install or remove any mods without wiping.
 
 To wipe, you need to delete the directory:
 
