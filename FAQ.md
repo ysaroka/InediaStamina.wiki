@@ -27,11 +27,13 @@ Also be sure to check the server crash report, as the online validator cannot de
 
 Usually, after installing new mods or game updates, admins wipe the server, because the game gets access to context variables on a sequential basis. When installing new mods, the sequence is broken and mods may either break or behave strangely.
 
-I have also observed that variables marked for synchronization between the client and the server change their values randomly.
+I also noticed that any variables in the code can change their values randomly.
 
-I don't know why this happens, perhaps there is again some saved access sequence, or maybe for some other reason. And these are only the known issues with variables. This is the architecture of the game, and nothing can be done about it.  Naturally, due to such random changes in variables after installing a mod, something may break, something may start working slowly, and conflicts may arise.
+I don't know why this happens, perhaps there is again some saved access sequence, or maybe for some other reason. And these are only the known issues with variables. This is the architecture of the game, and nothing can be done about it.
 
-At the moment, one thing is clear - server wiping after installing a new mod solves all these potential problems.
+Naturally, due to such random changes in variables after installing a mod, something may break, something may start working slowly, and conflicts may arise.
+
+At the moment, one thing is clear - <u>wiping the server</u> after **installing**, **removing**, or **changing the order of connecting** <u>any mod</u> solves all these potential problems.
 
 If you don't wipe server, then it's lottery. If you're lucky, nothing will break.
 
