@@ -25,7 +25,7 @@ Also be sure to check the server crash report, as the online validator cannot de
 
 ### Problems after installation/Server FPS drop
 
-Usually, after **installing/removing** mods or **game updates**, admins <u>wipe the server</u>, because the game gets access to context variables on a sequential basis. When changing mods, the sequence is broken, and mods may either break or behave strangely.
+Usually, after **installing/removing** <u>any mods</u> or **game updates**, admins <u>wipe the server</u>, because the game gets access to context variables on a sequential basis. When changing mods, the sequence is broken, and mods may either break or behave strangely.
 
 I also noticed that any variables in the code can change their values randomly.
 
