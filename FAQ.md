@@ -35,7 +35,7 @@ Naturally, due to such random changes in variables after changing a mods, someth
 
 At the moment, one thing is clear - <u>wiping the server</u> after **installing**, **removing**, or **changing the order of connecting** <u>any mod</u> solves all these potential problems.
 
-If you don't wipe the server, then it's like a lottery. If you're lucky, nothing will break.
+If you don't wipe the server, then it's like a lottery. If you're lucky, nothing will break, but at any moment after a regular update of any mod, something could break.
 
 So, if you have encountered any issues, asserting their existence can only be done if you wiped the server after changing mods and subsequently did not install or remove any mods without wiping.
 
