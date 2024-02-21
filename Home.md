@@ -8,4 +8,4 @@ Welcome to the InediaStamina wiki!
 
 [Default configuration file](Default-configuration-file) (this file is updated after each modification update)
 
-[Default configuration file for the Syberia Project version:](Default-configuration-file-syberia) (this file is updated after each modification update)
+[Default configuration file for the Syberia Project version](Default-configuration-file-syberia) (this file is updated after each modification update)
