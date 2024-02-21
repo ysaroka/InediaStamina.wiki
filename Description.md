@@ -188,6 +188,8 @@ Also be sure to check the server crash report, as the online validator cannot de
 
 You don't need to update the configuration after the modification update. If certain parameters are not present, default values will be used. You should only add new parameters if you want to change the default value if it doesn't suit your needs. You can always check the default parameters [here](Default-configuration-file). This file is updated after each modification update.
 
+[Default configuration file](Default-configuration-file-syberia) for the Syberia Project version. This file is updated after each modification update.
+
 # Configuration options
 
 ***
