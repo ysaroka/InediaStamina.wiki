@@ -7,22 +7,6 @@
 
 ***
 
-### I set some parameters in configuration file, but server ignores them
-
-If there is an parse error in configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
-
-If for some reason server ignores parameters from configuration file - check content of the config file using:
-
-JSON validator: https://jsonlint.com
-
-Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
-
-Also be sure to check the server crash report, as the online validator cannot detect parameter type mismatch errors:
-
-`%DayZserverDir%/profiles/crash_*.log`
-
-***
-
 ### Problems after installation/Server FPS drop
 
 Usually, after **installing/removing** <u>any mods</u> or **game updates**, admins <u>wipe the server</u>, because the game gets access to context variables on a sequential basis. When changing mods, the sequence is broken, and mods may either break or behave strangely.
@@ -44,6 +28,22 @@ To wipe, you need to delete the directory:
 `%DayZserverDir%\mpmissions\map.name\storage_1`
 
 Naturally, for testing and issue identification, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
+
+***
+
+### I set some parameters in configuration file, but server ignores them
+
+If there is an parse error in configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
+
+If for some reason server ignores parameters from configuration file - check content of the config file using:
+
+JSON validator: https://jsonlint.com
+
+Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
+
+Also be sure to check the server crash report, as the online validator cannot detect parameter type mismatch errors:
+
+`%DayZserverDir%/profiles/crash_*.log`
 
 ***
 
