@@ -1,5 +1,5 @@
-* [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 * [Problems after installation/Server FPS drop](#problems-after-installationserver-fps-drop)
+* [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 * [Where can I view the default configuration file?](#where-can-i-view-the-default-configuration-file)
 * [How to make the impact of weight on stamina consumption more casual or hardcore?](#how-to-make-the-impact-of-weight-on-stamina-consumption-more-casual-or-hardcore)
 * [How does character's load weight affect stamina consumption?](#how-does-characters-load-weight-affect-stamina-consumption)
