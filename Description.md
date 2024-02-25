@@ -8,18 +8,6 @@ The vanilla stamina mechanic allows the character to run continuously for hundre
 
 In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
 
-⚠️⚠️⚠️ Before installation, be sure to read [this FAQ item](FAQ#problems-after-installationserver-fps-drop) ⚠️⚠️⚠️
-
-🎮 Modification page in steam workshop: [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
-
-❓ Frequently Asked Questions: [FAQ](FAQ)
-
-💬 Discord link: [Discord](https://discord.gg/y2kF9PjPts)
-
-Videos showcasing the description and features of the modification:
-* 🎬 [@InediaStamina - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=0BnwKqong8A)
-* 🎬 [@InediaStamina - Effect of terrain slope on general stamina consumption](https://www.youtube.com/watch?v=snjy6ojRAfc)
-
 Short list of what consumes or affects rate of consumption of general stamina:
 * Character movement type;
 * Slope of terrain;
