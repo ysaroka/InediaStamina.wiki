@@ -20,6 +20,8 @@ Short list of what consumes or affects rate of consumption of general stamina:
 * Character is hot;
 * Character sleep level;
 
+This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
+
 # Information for those who suffer
 
 With this modification, you will have to completely rethink your playing style, you need to experience the modification before making any conclusions.
