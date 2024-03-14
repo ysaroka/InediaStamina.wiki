@@ -244,6 +244,80 @@ If you don't want to bother with adjusting a multitude of parameters in the conf
 
 The default value is "25" kg and it is the closest to real life in terms of its impact.
 
+To make it easier for you to adjust this parameter, below are the dependencies of the character's load weight on the distance jogged (stamina consumption from 100% to 5%) for various values of this parameter:
+
+**For _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 25 kg:**
+| Load weight, kg | Jogging distance, km |
+|-----------------|----------------------|
+| 0 kg            | 8.0 km               |
+| 20 kg           | 5.2 km               |
+| 25 kg           | 4.0 km               |
+| 30 kg           | 2.9 km               |
+| 35 kg           | 2.1 km               |
+| 40 kg           | 1.5 km               |
+| 45 kg           | 1.2 km               |
+| 50 kg           | 0.9 km               |
+
+**For _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 30 kg:**
+| Load weight, kg | Jogging distance, km |
+|-----------------|----------------------|
+| 0 kg            | 8.0 km               |
+| 20 kg           | 6.1 km               |
+| 25 kg           | 5.0 km               |
+| 30 kg           | 4.0 km               |
+| 35 kg           | 3.1 km               |
+| 40 kg           | 2.3 km               |
+| 45 kg           | 1.8 km               |
+| 50 kg           | 1.4 km               |
+
+**For _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 35 kg:**
+| Load weight, kg | Jogging distance, km |
+|-----------------|----------------------|
+| 0 kg            | 8.0 km               |
+| 20 kg           | 6.7 km               |
+| 25 kg           | 5.8 km               |
+| 30 kg           | 4.9 km               |
+| 35 kg           | 4.0 km               |
+| 40 kg           | 3.2 km               |
+| 45 kg           | 2.5 km               |
+| 50 kg           | 2.0 km               |
+
+**For _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 40 kg:**
+| Load weight, kg | Jogging distance, km |
+|-----------------|----------------------|
+| 0 kg            | 8.0 km               |
+| 20 kg           | 7.0 km               |
+| 25 kg           | 6.4 km               |
+| 30 kg           | 5.6 km               |
+| 35 kg           | 4.7 km               |
+| 40 kg           | 4.0 km               |
+| 45 kg           | 3.3 km               |
+| 50 kg           | 2.7 km               |
+
+**For _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 45 kg:**
+| Load weight, kg | Jogging distance, km |
+|-----------------|----------------------|
+| 0 kg            | 8.0 km               |
+| 20 kg           | 7.3 km               |
+| 25 kg           | 6.8 km               |
+| 30 kg           | 6.1 km               |
+| 35 kg           | 5.4 km               |
+| 40 kg           | 4.7 km               |
+| 45 kg           | 4.0 km               |
+| 50 kg           | 3.3 km               |
+
+**For _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 50 kg:**
+| Load weight, kg | Jogging distance, km |
+|-----------------|----------------------|
+| 0 kg            | 8.0 km               |
+| 20 kg           | 7.4 km               |
+| 25 kg           | 7.0 km               |
+| 30 kg           | 6.5 km               |
+| 35 kg           | 5.9 km               |
+| 40 kg           | 5.2 km               |
+| 45 kg           | 4.6 km               |
+| 50 kg           | 4.0 km               |
+
 You can read more about how this parameter works and the weight system in general [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts float values from >0 to infinity.
