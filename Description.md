@@ -52,7 +52,7 @@ Character stamina is now divided into 3 types:
 ### Special stamina, or anaerobic stamina (white bar)
 It's the stamina we know as the game's vanilla stamina that has remained unchanged.
 
-The term "anaerobic" originates from the Greek language: "an" means "without," "αήρ" means "air," and "βίος" means "life." Thus, "anaerobic" translates to "without air."
+The term "anaerobic" originates from the Greek language: "an" means "without," "αήρ" means "air," and "βίος" means "life." Thus, "anaerobic" translates to "without air".
 
 Anaerobic stamina is associated with energy production processes in muscles without the use of oxygen. This process can occur during high-intensity physical activity when the supply of oxygen to the muscles is insufficient to meet energy demands. Therefore, the term "anaerobic stamina" reflects the body's ability to perform high-intensity exercises without relying on oxygen as the primary source of energy.
 
