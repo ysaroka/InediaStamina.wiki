@@ -13,4 +13,6 @@ Contents:
 * 💬 [Discord link](https://discord.gg/y2kF9PjPts)
 * 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 * 🐞 [Reporting bugs](Description#reporting-bugs)
+
+Support:
 * 🎁 [Support the author](https://github.com/ysaroka/InediaSupport/wiki/Support)
