@@ -35,6 +35,7 @@
             "SurfaceStoneMultiplier": 1.0,
             "SurfaceSandMultiplier": 1.5,
             "SurfaceWaterMultiplier": 2.0,
+            "AMSEnergyPillsMultiplier": 0.5,
             "HeatMultiplier": 2.0,
             "ShockPerSecondJogCritical": -1.0,
             "ShockPerSecondSprintCritical": -4.0,

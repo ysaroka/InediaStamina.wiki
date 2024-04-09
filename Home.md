@@ -1,6 +1,4 @@
-Welcome to the InediaStamina wiki!]
-
-⚠️ Before installation, be sure to read [this FAQ item](FAQ#problems-after-installationserver-fps-drop).
+Welcome to the InediaStamina wiki!
 
 Contents:
 * 📚 [Description of modification](Description)

@@ -630,7 +630,23 @@ Default multiplier is 0.2.
 
 This means that when consuming general stamina while running -0.15% per second, under the effect of epinephrine it will decrease to -0.15 * 0.2 = -0.03%
 
-Parameter accepts float values from 0 to infinity.
+Parameter accepts float values from 0 to 1.
+
+***
+
+### StaminaGeneralOptions.AMSEnergyPillsMultiplier
+
+This parameter only works if you are using the [AMS](https://steamcommunity.com/workshop/filedetails/?id=2579252958) modification.
+
+Energy pills from this modification slows down rate of consumption of general stamina.
+
+With this parameter you can change multiplier of effect of energy pills on stamina consumption.
+
+Default multiplier is 0.5.
+
+This means that when consuming general stamina while running -0.15% per second, under the effect of energy pills it will decrease to -0.15 * 0.5 = -0.075%
+
+Parameter accepts float values from 0 to 1.
 
 ***
 
@@ -1245,7 +1261,6 @@ Class name is not case-sensitive.
 
 Before reporting a bug, it is very important to read this:
 * [I set some parameters in configuration file, but server ignores them](FAQ#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
-* [Problems after installation/Server FPS drop](FAQ#problems-after-installationserver-fps-drop)
 
 When writing a report, please mention that you have read these points in the FAQ, otherwise you will be asked to review them.
 

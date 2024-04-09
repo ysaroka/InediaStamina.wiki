@@ -36,6 +36,7 @@
             "SurfaceSandMultiplier": 1.5,
             "SurfaceWaterMultiplier": 2.0,
             "EpinephrineMultiplier": 0.20000000298023225,
+            "AMSEnergyPillsMultiplier": 0.5,
             "MorphineMultiplier": 1.0,
             "HeatMultiplier": 2.0,
             "ShockPerSecondJogCritical": -1.0,

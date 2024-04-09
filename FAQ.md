@@ -1,33 +1,8 @@
-* [Problems after installation/Server FPS drop](#problems-after-installationserver-fps-drop)
 * [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 * [Where can I view the default configuration file?](#where-can-i-view-the-default-configuration-file)
 * [How to make the impact of weight on stamina consumption more casual or hardcore?](#how-to-make-the-impact-of-weight-on-stamina-consumption-more-casual-or-hardcore)
 * [How does character's load weight affect stamina consumption?](#how-does-characters-load-weight-affect-stamina-consumption)
 * [Can I disable the general stamina or sleep mechanics separately?](#can-i-disable-the-general-stamina-or-sleep-mechanics-separately)
-
-***
-
-### Problems after installation/Server FPS drop
-
-Usually, after **installing/removing** <u>any mods</u> or **game updates**, admins <u>wipe the server</u>, because the game gets access to context variables on a sequential basis. When changing mods, the sequence is broken, and mods may either break or behave strangely.
-
-I also noticed that any variables in the code can change their values randomly.
-
-I don't know why this happens, perhaps there is again some saved access sequence, or maybe for some other reason. And these are only the known issues with variables. This is the architecture of the game, and nothing can be done about it.
-
-Naturally, due to such random changes in variables after changing a mods, something may break, something may start working slowly, and conflicts may arise, and as a result, the impression of the modification will be spoiled.
-
-At the moment, one thing is clear - <u>wiping the server</u> after **installing**, **removing**, or **changing the order of connecting** <u>any mod</u> solves all these potential problems.
-
-If you don't wipe the server, then it's like a lottery. If you're lucky, nothing will break, but at any moment after a regular update of any mod, something could break.
-
-So, if you have encountered any issues, asserting their existence can only be done if you wiped the server after changing mods and subsequently did not install or remove any mods without wiping.
-
-To wipe, you need to delete the directory:
-
-`%DayZserverDir%\mpmissions\map.name\storage_1`
-
-Naturally, for testing and issue identification, the wipe must be done on test server, since this will **DESTROY ALL PLAYERS DATA**.
 
 ***
 
