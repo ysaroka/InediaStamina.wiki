@@ -354,9 +354,9 @@ General stamina cost as percentage per second while player is walking (not crouc
 
 Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_).
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_). But the load weight multiplier cannot decrease this recovery by more than 1.5 times.
 
-If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
+If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 10" per second.
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -368,9 +368,9 @@ General stamina cost as percentage per second while player is crouch walking.
 
 Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_).
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_). But the load weight multiplier cannot decrease this recovery by more than 1.5 times.
 
-If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
+If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 10" per second.
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -382,9 +382,9 @@ General stamina cost as percentage per second while player moves prone.
 
 Value above zero means that stamina will gradually recover. It is not recommended to set this value below zero.
 
-Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_).
+Characters load weight affect these costs. Stamina is restored less as the weight approaches 50 kg (by default, can be changed by parameter _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_). But the load weight multiplier cannot decrease this recovery by more than 1.5 times.
 
-If the character's load weight is more than 50 kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
+If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 10" per second.
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -558,7 +558,7 @@ When character walks, crawls, or crouches, his stamina is restored, but recovery
 
 The closer character's current weight is to _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ parameter, the less stamina is restored.
 
-If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 7" per second.
+If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 10" per second.
 
 Parameter accepts values (Kg) from 0 to infinity.
 
