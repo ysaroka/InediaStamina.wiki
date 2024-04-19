@@ -2,6 +2,7 @@
     {
         "AdminsSteamIds": [],
         "ShowStaminaWidgetInVehicle": 1,
+        "AllowOpenInventoryWhileResting": 1,
         "StaminaGeneralOptions": {
             "IsActive": 1,
             "RespawnValuePercent": 100.0,
