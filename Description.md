@@ -206,9 +206,23 @@ With this parameter, you can specify the SteamIDs of administrators for whom the
 
 ### ShowStaminaWidgetInVehicle
 
-If this parameter is active ("1"), the player will see the stamina widget while sitting in the driver's seat of a vehicle.
+The parameter takes a boolean value, "0" or "1".
 
-If the parameter is not active ("0"), the vanilla mechanics will apply, meaning the stamina widget will hide when the player sits in the driver's seat of the car.
+If this parameter is active, the player will see the stamina widget while sitting in the driver's seat of a vehicle.
+
+If the parameter is not active, the vanilla mechanics will apply, meaning the stamina widget will hide when the player sits in the driver's seat of the car.
+
+***
+
+### AllowOpenInventoryWhileResting
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, players will be able to view their inventory while in the resting pose ("." => "Poses" => "Sit crossed/Sit straight/Lie back").
+
+Unfortunately, in this case, the option to take an item in hand will not be available. I still haven't figured out why activating the inventory in resting poses blocks the hands. If you have any ideas on how to fix this, please contact me and let me know, and I will make the necessary adjustments.
+
+If the parameter is disabled, vanilla mechanics will be used.
 
 ***
 
@@ -326,7 +340,7 @@ Parameter accepts float values from >0 to infinity.
 
 ### StaminaGeneralOptions.CostPerSecondRestPercent
 
-General stamina cost as percentage per second while player is resting ("." => "Poses" => "Sit crossed/Sti straight/Lie back") or sitting in a vehicle.
+General stamina cost as percentage per second while player is resting ("." => "Poses" => "Sit crossed/Sit straight/Lie back") or sitting in a vehicle.
 
 Characters load weight does not affect these costs.
 
