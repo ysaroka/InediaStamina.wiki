@@ -220,7 +220,7 @@ The parameter takes a boolean value, "0" or "1".
 
 If this parameter is enabled, players will be able to view their inventory while in the resting pose ("." => "Poses" => "Sit crossed/Sit straight/Lie back").
 
-Unfortunately, in this case, the option to take an item in hand will not be available. I still haven't figured out why activating the inventory in resting poses blocks the hands. If you have any ideas on how to fix this, please contact me and let me know, and I will make the necessary adjustments.
+Unfortunately, when unlocking the inventory in resting poses, the option to take an item in hand will not be available. I still haven't figured out why activating the inventory in resting poses blocks the hands. If you have any ideas on how to fix this, please contact me and let me know, and I will make the necessary adjustments.
 
 If the parameter is disabled, vanilla mechanics will be used.
 
