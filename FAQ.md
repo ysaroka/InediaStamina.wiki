@@ -44,13 +44,15 @@ For example, if during a certain movement the character's stamina per second con
 
 Player's weight multiplier is determined by the formula:
 
-`1 + (CURRENT_WEIGHT_KG/OVERLOAD_THRESHOLD)^3`
+`WEIGHT_MULTIPLIER = 1 + (CURRENT_WEIGHT_KG/OVERLOAD_THRESHOLD)^3`
 
 Where **CURRENT_WEIGHT_KG** is the character's current load weight, and ^3 means to third power.
 
 As for **OVERLOAD_THRESHOLD**, it is a cornerstone in influencing the impact of weight on the consumption of general stamina. This is the player's weight overload threshold in kilograms, after which the player will start experiencing certain difficulties, i.e., stamina consumption will rapidly and exponentially increase. In simpler terms, the higher the value of this parameter, the easier it will be for the character to run with excess weight. Or the higher the value of the parameter - the more casual the mechanics of how the load weight affects stamina, the lower - the more hardcore it is. The default value is "25" kg and it is the closest to real life in terms of its impact.
 
 This parameter can be adjusted in the configuration through the option [StaminaGeneralOptions.WeightOverloadThresholdKg](Description#staminageneraloptionsweightoverloadthresholdkg). If you don't want to bother with adjusting a multitude of parameters in the configuration to decrease or increase the difficulty of this mod, this parameter is what you need. By default, its value is set to "25" kg.
+
+Please note that regardless of the character's weight `CURRENT_WEIGHT_KG`, the weight multiplier `WEIGHT_MULTIPLIER` cannot exceed the value of _StaminaGeneralOptions.WeightOverloadMultiplierMax_. By default, the value of this parameter is set to 10. This means that regardless of the current load weight of the character, the general stamina consumption will not increase by more than a factor of 10.
 
 ***
 

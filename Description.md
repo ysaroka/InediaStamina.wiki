@@ -338,6 +338,16 @@ Parameter accepts float values from >0 to infinity.
 
 ***
 
+### StaminaGeneralOptions.WeightOverloadMultiplierMax
+
+Using this parameter, you can set the maximum multiplier of weight influence on general stamina consumption.
+
+By default, the value of this parameter is set to 10. This means that regardless of the current load weight of the character, the general stamina consumption will not increase by more than a factor of 10.
+
+Parameter accepts float values from >0 to infinity.
+
+***
+
 ### StaminaGeneralOptions.CostPerSecondRestPercent
 
 General stamina cost as percentage per second while player is resting ("." => "Poses" => "Sit crossed/Sit straight/Lie back") or sitting in a vehicle.
