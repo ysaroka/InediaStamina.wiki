@@ -198,7 +198,7 @@ Using this parameter, you can specify SteamIDs for which certain admin test comm
 
     "AdminsSteamIds": [77777777777777777, 78888888888888888],
 
-After adding the SteamID, the following testing commands become available for this player:
+After adding the SteamID, the following testing commands become available for this SteamID:
 * **\setgs \<valuePercent\>** - set current player general stamina to \<valuePercent\>
 * **\setss \<valuePercent\>** - set current player sleep stamina to \<valuePercent\>
 * **\setplayergs \<playerName\> \<valuePercent\>** - set general stamina for the specified player to \<valuePercent\>
