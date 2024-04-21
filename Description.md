@@ -506,6 +506,8 @@ Cost of stamina as percentage, which will be spent at time after player hits wit
 
 Value below zero means that stamina will deplete. It is not recommended to set this value above zero.
 
+This multiplier is used for both light and heavy attacks, but it doubles for heavy attacks.
+
 Characters load weight affect these costs. You can read about the effect of a character’s load weight on stamina consumption [here](FAQ#how-does-characters-load-weight-affect-stamina-consumption).
 
 Parameter accepts percentage values from -100 to 0.
