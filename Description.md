@@ -186,11 +186,7 @@ There is a version of this modification for Syberia Project. The default configu
 
 ### AdminsSteamIds
 
-With this parameter, you can specify the SteamIDs of administrators for whom the following commands will be available:
-* \setgs \<valuePercent\> - set current player general stamina to \<valuePercent\>
-* \setss \<valuePercent\> - set current player sleep stamina to \<valuePercent\>
-* \setplayergs \<playerName\> \<valuePercent\> - set general stamina for the specified player to \<valuePercent\>
-* \setplayerss \<playerName\> \<valuePercent\> - set sleep stamina for the specified player to \<valuePercent\>
+Using this parameter, you can specify SteamIDs for which certain admin test commands will be available.
 
 ⚠️ It's important that the SteamID is a string, otherwise, the configuration file will be completely ignored.
 
@@ -201,6 +197,12 @@ With this parameter, you can specify the SteamIDs of administrators for whom the
 ❌ Incorrect:
 
     "AdminsSteamIds": [77777777777777777, 78888888888888888],
+
+After adding the SteamID, the following testing commands become available for this player:
+* **\setgs \<valuePercent\>** - set current player general stamina to \<valuePercent\>
+* **\setss \<valuePercent\>** - set current player sleep stamina to \<valuePercent\>
+* **\setplayergs \<playerName\> \<valuePercent\>** - set general stamina for the specified player to \<valuePercent\>
+* **\setplayerss \<playerName\> \<valuePercent\>** - set sleep stamina for the specified player to \<valuePercent\>
 
 ***
 
