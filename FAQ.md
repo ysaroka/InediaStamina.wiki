@@ -18,7 +18,7 @@ Just copy contents of the file, paste it into text area and click "Validate JSON
 
 Also be sure to check the server crash report, as the online validator cannot detect parameter type mismatch errors:
 
-`%DayZserverDir%/profiles/crash_*.log`
+    %DayZserverDir%/profiles/crash_*.log
 
 ***
 

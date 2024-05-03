@@ -20,6 +20,8 @@ Short list of what consumes or affects rate of consumption of general stamina:
 * Character is hot;
 * Character sleep level;
 
+This modification allows you to adjust numerous factors affecting general stamina and sleep. These factors include [comfortable places](#comfortableplaces), [stimulant items](#staminastimulants), [stimulant liquids](#staminaliquidstimulants), and [clothing](#clothes).
+
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
 
 # Information for those who suffer
@@ -62,7 +64,7 @@ Accordingly, such stamina not only depletes rapidly but also quickly replenishes
 
 Aerobic stamina is the ability of the body to perform prolonged exercises of moderate intensity, such as running, swimming, or cycling, while using oxygen to produce energy. During aerobic activity, muscles receive sufficient oxygen to sustain extended activity without excessive fatigue.
 
-Such stamina is very slowly depleted (unless, of course, you're a fan of running with 30+ kg on your shoulders 😄), and it also recovers slowly.
+Such stamina is very slowly depleted (unless, of course, you're a fan of running with 50+ kg on your shoulders 😄), and it also recovers slowly.
 
 With the default settings, the following moves will always consume general stamina (per second):
 * Sprinting: \-0.5% (this is very costly, can't be used often and therefore sprinting becomes a valuable resource)
@@ -74,7 +76,7 @@ The following moves restore general stamina (per second):
 * Crouched Walk: \+0.15% \*
 * Crawling: \+0.15% \*
 * No movement: \+0.3%
-* Sitting and lying poses via menu or if the character is sitting in a vehicle: \+0.5%
+* Sitting and lying poses via menu or if the character is sitting in a vehicle: \+0.6%
 
 \* Walking, crawling or crouching - only if weight does not exceed 50 kg (by default), otherwise it is reduced
 
@@ -113,9 +115,9 @@ A plot of jogging distance versus character's current load weight:
 
 The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
 
-When general stamina falls below 20%, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness.
+**When general stamina falls below 20%**, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness. Also, the character's hands start to tremble slightly when aiming, and the ability to perform combo attacks disappears.
 
-When general stamina falls below 5%, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. If the character's load weight exceeds _StaminaGeneralOptions.MovementRestrictionWeightLimitKg_ (default 100 kg) at this general stamina value, the character will not be able to move.
+**When general stamina falls below 5%**, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. If the character's load weight exceeds _StaminaGeneralOptions.MovementRestrictionWeightLimitKg_ (default 100 kg) at this general stamina value, the character will not be able to move. Additionally, the character's hands start to tremble heavily when aiming, and the ability to perform combos and heavy attacks disappears.
 
 ### Sleep stamina (blue bar)
 
@@ -166,43 +168,53 @@ Naturally, the character will start to yawn when the sleep level decreases.
 # Configuration file
 
 The configuration file is available here (created after server starts):
-`%DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json`
 
-If there is an parse error in the configuration file, the server will ignore all parameters from the configuration file and will use the default parameters.
+    %DayZserverDir%/profiles/Inedia/InediaStaminaConfig.json
 
-If for some reason server ignores parameters from configuration file - check content of the config file using : [JSON validator](https://jsonlint.com/).
-Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
+If an error is present in the configuration file, upon entering the game, the administrator will be issued a corresponding message, and the default configuration file will be used. However, to receive this message, it is necessary to add your SteamID to the admin config file (how to do this read [here](#admin-privileges-and-commands)). Also, administrators have access to the **\ireload** command, allowing them to reload the mod configuration without restarting the server.
+
+If you have received this error message, it means you need to check your configuration file for errors.
+
+First, check content of the config file using : [JSON validator](https://jsonlint.com/). Just copy contents of the file, paste it into text area and click "Validate JSON" button, the validator will output errors if there are any.
 
 Also be sure to check the server crash report, as the online validator cannot detect parameter type mismatch errors:
-`%DayZserverDir%/profiles/crash_*.log`
 
-You don't need to update the configuration after the modification update. If certain parameters are not present, default values will be used. You should only add new parameters if you want to change the default value if it doesn't suit your needs. You can always check the default parameters [here](Default-configuration-file). This file is updated after each modification update.
+    %DayZserverDir%/profiles/crash_*.log
+
+You don't need to update the configuration after the modification update. If certain parameters are not present, default values will be used. You should only add new parameters if you want to change the default value if it doesn't suit your needs.
+
+You can always check the default configuration file [here](Default-configuration-file). This file is updated after each modification update.
 
 There is a version of this modification for Syberia Project. The default configuration file for this version of the modification is always available [here](Default-configuration-file-syberia). This file is updated after each modification update.
 
-# Configuration options
+# Admin privileges and commands
 
-***
+To access admin commands and functions, you need to add your SteamID to the administrators configuration file. This file will be created upon the server's first launch:
 
-### AdminsSteamIds
-
-Using this parameter, you can specify SteamIDs for which certain admin test commands will be available.
+    %DayZserverDir%/profiles/Inedia/InediaAdminsConfig.json
 
 ⚠️ It's important that the SteamID is a string, otherwise, the configuration file will be completely ignored.
 
 ✅ Correct:
 
-    "AdminsSteamIds": ["77777777777777777", "78888888888888888"],
+    {
+        "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
+    }
 
 ❌ Incorrect:
 
-    "AdminsSteamIds": [77777777777777777, 78888888888888888],
+    {
+        "AdminsSteamIds": [77777777777777777, 78888888888888888]
+    }
 
 After adding the SteamID, the following testing commands become available for this player:
-* **\setgs \<valuePercent\>** - set current player general stamina to \<valuePercent\>
-* **\setss \<valuePercent\>** - set current player sleep stamina to \<valuePercent\>
-* **\setplayergs \<playerName\> \<valuePercent\>** - set general stamina for the specified player to \<valuePercent\>
-* **\setplayerss \<playerName\> \<valuePercent\>** - set sleep stamina for the specified player to \<valuePercent\>
+* **\ireload** - With this command, you can reload the game configuration file (InediaStaminaConfig.json) without restarting the server. That is, after making changes to the configuration file, it is not necessary to restart the server, it is sufficient to execute this command. If there are errors in the configuration file after reloading, the default configuration file will be used, and a corresponding warning will be displayed in the in-game chat;
+* **\igs [playerName|playerSteamID] [valuePercent]** - Set current or specified player general stamina to [valuePercent]. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. If you use this command without parameters, the general stamina value for the current user will be restored to 100%;
+* **\igsdebug** - Enables or disables debug messages regarding general stamina consumption in the chat for the current administrator;
+* **\iss [playerName|playerSteamID] [valuePercent]** - Set current player sleep stamina to [valuePercent]. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. If you use this command without parameters, the sleep stamina value for the current user will be restored to 100%;
+* **\ius [playerName|playerSteamID]** - Enable or disable unlimited stamina for the current or specified player. If [playerName|playerSteamID] is not specified, the command will be executed for the current player;
+
+# Configuration options
 
 ***
 
@@ -1152,7 +1164,7 @@ The decrease occurs until the level of _StaminaSleepOptions.CriticalThresholdPer
 
 ### StaminaStimulants
 
-There are certain items in the game (stimulants) that increase or decrease the level of general stamina and sleep.
+In this parameter, you can specify stimulant items that will affect general stamina and sleep when consumed.
 
 The default is:
 * Nota Cola: +20% general Stamina, +10% sleep
@@ -1182,6 +1194,42 @@ That is, if you need one tablet to reduce sleep by **5%**, you need to set _Stam
 The _ItemClass_ parameter can take either the exact name of the stimulant class or the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
+
+***
+
+### StaminaLiquidStimulants
+
+With this parameter, you can specify a list of liquid IDs that, when consumed, will affect general stamina or sleep.
+
+Example:
+
+    "StaminaLiquidStimulants": [
+        {
+            "LiquidId": 512,
+            "StaminaGeneralIncreasePerLiterPercent": 30,
+            "StaminaSleepIncreasePerLiterPercent": 0
+        },
+        {
+            "LiquidId": 2048,
+            "StaminaGeneralIncreasePerLiterPercent": 100.0,
+            "StaminaSleepIncreasePerLiterPercent": -50.0
+        }
+    ]
+
+Where:
+* "_LiquidId_"
+    * Integer liquid identifier.
+    * You can specify the ID of both vanilla and modded liquids.
+    * List of IDs of vanilla liquids that can be consumed:
+        * Water: 512
+        * Vodka: 2048
+        * Gasoline: 8192
+* "_StaminaGeneralIncreasePerLiterPercent_"
+    * In this parameter, you can specify the percentage by which the general stamina will be restored when consuming one liter of liquid.
+    * The parameter can take both positive and negative values, so the impact effects can be flexibly configured.
+* "_StaminaSleepIncreasePerLiterPercent_"
+    * In this parameter, you can specify the percentage by which the sleep stamina will be restored when consuming one liter of liquid.
+    * The parameter can take both positive and negative values, so the impact effects can be flexibly configured.
 
 ***
 

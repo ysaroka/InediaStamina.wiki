@@ -15,6 +15,7 @@ Welcome to the InediaStamina wiki!
 * 🐞 [Reporting bugs](Description#reporting-bugs)
 
 ### Links
+* 💬 [Telegram group link](https://t.me/inediadayzmods)
 * 💬 [Discord link](https://discord.gg/y2kF9PjPts)
 * 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173)
 

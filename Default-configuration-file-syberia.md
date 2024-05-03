@@ -1,6 +1,5 @@
 # InediaStaminaSyberiaConfig.json
     {
-        "AdminsSteamIds": [],
         "ShowStaminaWidgetInVehicle": 1,
         "AllowOpenInventoryWhileResting": 1,
         "StaminaGeneralOptions": {
@@ -8,7 +7,7 @@
             "RespawnValuePercent": 100.0,
             "WeightOverloadThresholdKg": 25.0,
             "WeightOverloadMultiplierMax": 10.0,
-            "CostPerSecondRestPercent": 0.5,
+            "CostPerSecondRestPercent": 0.6000000238418579,
             "CostPerSecondNoMovementPercent": 0.30000001192092898,
             "CostPerSecondNormalWalkingPercent": 0.30000001192092898,
             "CostPerSecondCrouchWalkingPercent": 0.15000000596046449,
@@ -20,7 +19,7 @@
             "CostPerJumpPercent": -1.0,
             "CostPerVaultPercent": -1.0,
             "CostPerClimbPercent": -2.0,
-            "CostPerMeleeAttackPercent": -0.25,
+            "CostPerMeleeAttackPercent": -0.30000001192092898,
             "CostPerPushCarApplyForcePercent": -0.05000000074505806,
             "CostPerMinePercent": -3.0,
             "CostPerMinePlanksFromPileOfWoodenPlanksPercent": -3.0,
@@ -67,6 +66,13 @@
                 "ItemClass": "SodaCan_Pipsi",
                 "StaminaGeneralIncreasePercent": 20.0,
                 "StaminaSleepIncreasePercent": 0.0
+            }
+        ],
+        "StaminaLiquidStimulants": [
+            {
+                "LiquidId": 2048,
+                "StaminaGeneralIncreasePerLiterPercent": 100.0,
+                "StaminaSleepIncreasePerLiterPercent": -50.0
             }
         ],
         "ComfortablePlaces": [
