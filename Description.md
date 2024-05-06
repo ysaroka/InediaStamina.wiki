@@ -1276,6 +1276,8 @@ For example, increase the consumption of general stamina by 2 times if sweater a
         }
     ]
 
+By setting the multiplier value to less than "1", it's possible to reduce the stamina costs when equipping an item. This way, you can create comfortable items that decrease the character's stamina consumption.
+
 The _ItemClass_ parameter can take either the exact name of the cloth class or the name of the base class from which it inherits.
 
 Class name is not case-sensitive.
