@@ -5,7 +5,6 @@ Welcome to the InediaStamina wiki!
     * 🛠️ [Configuration file info](Description#configuration-file)
         * [Configuration options info](Description#configuration-options)
         * [Default configuration file](Default-configuration-file) (this file is updated after each modification update)
-        * [Default configuration file for the Syberia Project version](Default-configuration-file-syberia) (this file is updated after each modification update)
     * Videos showcasing the description and features of the modification:
         * 🎬 [@InediaStamina - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=0BnwKqong8A)
 * ❓ [Frequently Asked Questions](FAQ)
