@@ -8,11 +8,11 @@ The vanilla stamina mechanic allows the character to run continuously for hundre
 
 In the new modified mechanics, sprinting is a valuable resource that must be used wisely in the right situations.
 
-Short list of what consumes or affects rate of consumption of general stamina:
+A brief list of factors affecting general stamina:
 * Character movement type;
-* Slope of terrain;
-* Type of surface (road, grass, forest, etc.);
-* Character load weight;
+* Slope of terrain (affects not only stamina consumption but also movement speed);
+* Type of surface, road, grass, forest, etc. (affects not only stamina consumption but also movement speed);
+* Character load weight (affects not only stamina consumption but also movement speed);
 * Character clothing;
 * Climbing, jumping, rolling;
 * Stone, planks mining, logging;
@@ -22,7 +22,11 @@ Short list of what consumes or affects rate of consumption of general stamina:
 
 This modification allows you to adjust numerous factors affecting general stamina and sleep. These factors include [comfortable places](#comfortableplaces), [stimulant items](#staminastimulants), [stimulant liquids](#staminaliquidstimulants), and [clothing](#clothes).
 
+This modification includes the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which introduces into the game realistic effects of various factors (such as the character's load weight, terrain slope, surface type, collisions with bushes) on the character's movement speed. Therefore, you do not need to install "InediaMovement" as it is already included there. If you connect both of these modifications together, "InediaMovement" will be completely ignored.
+
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
+
+This modification fully supports the [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) modification and includes [settings](#staminageneraloptionssyberiaprojectathleticsimpactfrom) for how Syberia skills affect the limitations of this mod. When using with "Syberia Project", the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" sleep indicator.
 
 # Information for those who suffer
 
@@ -92,7 +96,7 @@ Planks mining consume general stamina: \-15% per attempt when mining from wooden
 
 Building consume general stamina: \-3% per attempt (assembly and disassembly).
 
-Slope of terrain also affects the consumption of general stamina. Increases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decreases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down. [Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
+Slope of terrain also affects the consumption of general stamina. Increases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decreases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down.
 
 Type of surface (road, grass, forest, etc.) affects consumption of general stamina. Multipliers for each type of surface are set in configuration file, by default:
 
@@ -113,11 +117,13 @@ But, if the character has, for example, a load weight of 15 kg, this distance wi
 A plot of jogging distance versus character's current load weight:
 ![JogDistance-CurrentWeight](JogDistance-CurrentWeight.jpg)
 
-The weight of the character's load does not affect the rate of recovery of general stamina without movement in any way (the exception is stone mining and logging), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
+The weight of the character's load does not affect the rate of recovery of general stamina without movement (except for situations when the character is performing any physical work), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
 
 **When general stamina falls below 20%**, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness. Also, the character's hands start to tremble slightly when aiming, and the ability to perform combo attacks disappears.
 
-**When general stamina falls below 5%**, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. If the character's load weight exceeds _StaminaGeneralOptions.MovementRestrictionWeightLimitKg_ (default 100 kg) at this general stamina value, the character will not be able to move. Additionally, the character's hands start to tremble heavily when aiming, and the ability to perform combos and heavy attacks disappears.
+**When general stamina falls below 5%**, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. Additionally, the character's hands start to tremble heavily when aiming, and the ability to perform combos and heavy attacks disappears.
+
+This modification introduces a mechanic that adds the influence of the character's load weight/terrain's slope angle/surface type/collisions with bushes on their movement speed. These mechanics are introduced by the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which is fully integrated into "InediaStamina". [Short video](https://www.youtube.com/watch?v=N3yYEyJznUU)
 
 ### Sleep stamina (blue bar)
 
@@ -185,8 +191,6 @@ You don't need to update the configuration after the modification update. If cer
 
 You can always check the default configuration file [here](Default-configuration-file). This file is updated after each modification update.
 
-There is a version of this modification for Syberia Project. The default configuration file for this version of the modification is always available [here](Default-configuration-file-syberia). This file is updated after each modification update.
-
 # Admin privileges and commands
 
 To access admin commands and functions, you need to add your SteamID to the administrators configuration file. This file will be created upon the server's first launch:
@@ -210,9 +214,10 @@ To access admin commands and functions, you need to add your SteamID to the admi
 After adding the SteamID, the following testing commands become available for this player:
 * **\ireload** - With this command, you can reload the game configuration file (InediaStaminaConfig.json) without restarting the server. That is, after making changes to the configuration file, it is not necessary to restart the server, it is sufficient to execute this command. If there are errors in the configuration file after reloading, the default configuration file will be used, and a corresponding warning will be displayed in the in-game chat;
 * **\igs [playerName|playerSteamID] [valuePercent]** - Set current or specified player general stamina to [valuePercent]. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. If you use this command without parameters, the general stamina value for the current user will be restored to 100%;
-* **\igsdebug** - Enables or disables debug messages regarding general stamina consumption in the chat for the current administrator;
 * **\iss [playerName|playerSteamID] [valuePercent]** - Set current player sleep stamina to [valuePercent]. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. If you use this command without parameters, the sleep stamina value for the current user will be restored to 100%;
 * **\ius [playerName|playerSteamID]** - Enable or disable unlimited stamina for the current or specified player. If [playerName|playerSteamID] is not specified, the command will be executed for the current player;
+* **\igsdebug** - Enables or disables debug messages regarding general stamina consumption in the chat for the current administrator;
+* **\imdebug** - Enables or disables "InediaMovement" debug messages about factors affecting character movement speed (load weight, slope of terrain, surface type) in the chat for the current administrator;
 
 # Configuration options
 
@@ -600,32 +605,41 @@ The closer character's current weight is to _StaminaGeneralOptions.WalkingWeight
 
 If the character's load weight is more than _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ kg, then stamina begins to decrease at rate of "_StaminaGeneralOptions.CostPerSecondJogPercent_ / 10" per second.
 
-Parameter accepts values (Kg) from 0 to infinity.
+Parameter accepts float values (Kg) from 0 to infinity.
 
 ***
 
-### StaminaGeneralOptions.MovementRestrictionWeightLimitKg
+### InediaMovementOptions.WeightRestrictionsHandlerIsActive
+### InediaMovementOptions.WeakSlowdownIfLoadGreaterThanKg
+### InediaMovementOptions.MediumSlowdownIfLoadGreaterThanKg
+### InediaMovementOptions.StrongSlowdownIfLoadGreaterThanKg
+### InediaMovementOptions.ExtremeSlowdownIfLoadGreaterThanKg
+### InediaMovementOptions.ForcedWalkIfLoadGreaterThanKg
+### InediaMovementOptions.MovementRestrictionIfLoadGreaterThanKg
+### InediaMovementOptions.SlopeRestrictionsHandlerIsActive
+### InediaMovementOptions.WeakSlowdownIfSlopeGreaterThanDegree
+### InediaMovementOptions.MediumSlowdownIfSlopeGreaterThanDegree
+### InediaMovementOptions.StrongSlowdownIfSlopeGreaterThanDegree
+### InediaMovementOptions.ExtremeSlowdownIfSlopeGreaterThanDegree
+### InediaMovementOptions.SurfaceRestrictionsHandlerIsActive
+### InediaMovementOptions.SurfaceRoadSpeedReduction
+### InediaMovementOptions.SurfaceGrassSpeedReduction
+### InediaMovementOptions.SurfaceGrassTallSpeedReduction
+### InediaMovementOptions.SurfaceForestSpeedReduction
+### InediaMovementOptions.SurfaceStoneSpeedReduction
+### InediaMovementOptions.SurfaceSandSpeedReduction
+### InediaMovementOptions.SurfaceWaterSpeedReduction
+### InediaMovementOptions.ForcedWalkIfCharacterIsInBush
+### InediaMovementOptions.SyberiaProjectStrengthImpactFrom
+### InediaMovementOptions.SyberiaProjectStrengthImpactTo
 
-With this parmeter you can set the load weight of the character, when reaching which he will not be able to move at a critical value of general stamina.
+These parameters relate to the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which is integrated into "InediaStamina".
 
-Parameter accepts values (Kg) from 0 to infinity.
+You can view their description [here](https://github.com/ysaroka/InediaMovement/wiki/Description#configuration-options), in the "InediaMovement" wiki.
 
 ***
 
 ### StaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent
-
-Slope of terrain also affects the consumption of general stamina.
-
-Increases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent" percent per one degree up and decreases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent" percent per one degree down.
-
-Consumption cannot be increased by more than 400% up and decreased by more than 50% down.
-
-[Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
-
-Parameter accepts percentage values from 0 to 100.
-
-***
-
 ### StaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent
 
 Slope of terrain also affects the consumption of general stamina.
@@ -633,8 +647,6 @@ Slope of terrain also affects the consumption of general stamina.
 Increases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent" percent per one degree up and decreases consumption on "InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent" percent per one degree down.
 
 Consumption cannot be increased by more than 400% up and decreased by more than 50% down.
-
-[Short video](https://www.youtube.com/watch?v=snjy6ojRAfc).
 
 Parameter accepts percentage values from 0 to 100.
 
@@ -807,6 +819,60 @@ Parameter accepts percentage values from 0 to 100.
 Value of general stamina as percentage, after which the character begins to receive various weak debuffs (low speed slowdown, shock debuffs for various types of movement).
 
 Parameter accepts percentage values from 0 to 100.
+
+***
+
+### StaminaGeneralOptions.SyberiaProjectAthleticsImpactFrom
+### StaminaGeneralOptions.SyberiaProjectAthleticsImpactTo
+
+The parameters accept float values from "0" to infinity.
+
+These parameters will only work if you are using the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) mod.
+
+Using these parameters, you can set the multiplier for general stamina consumption based on the "Athletics" skill learned in "Syberia Project".
+
+Let's consider an example of a character who consumes "-0.15%" of their general stamina per second while running.
+
+If we set these multipliers to "0.9" for _SyberiaProjectAthleticsImpactFrom_ and "1.3" for _SyberiaProjectAthleticsImpactTo_, then at the "0" level of the "Athletics" skill, the consumption of general stamina will be:
+
+    GeneralStaminaConsumption = -0.15% / 0.9 = -0.166
+
+Thus, the consumption of general stamina will slightly increase.
+
+At the "100" level of the "Athletics" skill, the multiplier "1.3" will be used:
+
+    GeneralStaminaConsumption = -0.15% / 1.3 = -0.115
+
+Thus, the consumption of general stamina will be significantly reduced.
+
+The multiplier linearly changes from "0.9" to "1.3" depending on the level of the "Athletics" skill.
+
+***
+
+### StaminaGeneralOptions.SyberiaProjectStrengthImpactFrom
+### StaminaGeneralOptions.SyberiaProjectStrengthImpactTo
+
+The parameters accept float values from "0" to infinity.
+
+These parameters will only work if you are using the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) mod.
+
+Using these parameters, you can set a multiplier for the _StaminaGeneralOptions.WeightOverloadThresholdKg_ and _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ parameters, thus affecting them depending on the "Strength" skill learned in "Syberia Project".
+
+Let's break it down with an example using the parameter _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 28 kg.
+
+If we set these multipliers to "0.9" for _SyberiaProjectStrengthImpactFrom_ and "1.3" for _SyberiaProjectStrengthImpactTo_, then at the "0" level of the "Strength" skill, the value of the parameter _WeakSlowdownIfLoadGreaterThanKg_ will be:
+
+    WeakSlowdownIfLoadGreaterThanKg = 28 * 0.9 = 25.2
+
+Thus, we will achieve an increase in the influence of weight on general stamina consumption.
+
+At the "100" level of the "Strength" skill, the multiplier "1.3" will be used:
+
+    WeakSlowdownIfLoadGreaterThanKg = 28 * 1.3 = 36.6
+
+Thus, we will achieve a reduction in the impact of weight on general stamina consumption.
+
+The multiplier linearly changes from "0.9" to "1.3" depending on the level of the "Strength" skill.
 
 ***
 
@@ -1330,10 +1396,6 @@ You can specify not only the exact class name but also the name of the base clas
 Class name is not case-sensitive.
 
 ***
-
-# Special versions for other modifications
-
-* Modification that correctly working with Syberia Project: [InediaStaminaSyberia](https://steamcommunity.com/sharedfiles/filedetails/?id=2992179239)
 
 # Reporting bugs
 

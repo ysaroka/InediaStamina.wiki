@@ -7,6 +7,7 @@ Welcome to the InediaStamina wiki!
         * [Default configuration file](Default-configuration-file) (this file is updated after each modification update)
     * Videos showcasing the description and features of the modification:
         * 🎬 [@InediaStamina - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=0BnwKqong8A)
+        * 🎬 [@InediaMovement - Mod for DayZ Standalone game, this mod is integrated into "InediaStamina"](https://www.youtube.com/watch?v=N3yYEyJznUU)
 * ❓ [Frequently Asked Questions](FAQ)
 * 🐞 [Reporting bugs](Description#reporting-bugs)
 

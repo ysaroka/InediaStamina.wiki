@@ -5,7 +5,7 @@
         "StaminaGeneralOptions": {
             "IsActive": 1,
             "RespawnValuePercent": 100.0,
-            "WeightOverloadThresholdKg": 25.0,
+            "WeightOverloadThresholdKg": 28.0,
             "WeightOverloadMultiplierMax": 10.0,
             "CostPerSecondRestPercent": 0.6000000238418579,
             "CostPerSecondNoMovementPercent": 0.30000001192092898,
@@ -26,8 +26,7 @@
             "CostPerMinePlanksFromWoodenLogPercent": -15.0,
             "CostPerBuildPercent": -3.0,
             "WalkingWeightDebuffBorderKg": 50.0,
-            "MovementRestrictionWeightLimitKg": 100.0,
-            "OneDegreeOfSlopeUpMultiplierPercent": 10.0,
+            "OneDegreeOfSlopeUpMultiplierPercent": 5.0,
             "OneDegreeOfSlopeDownMultiplierPercent": 5.0,
             "SurfaceRoadMultiplier": 0.8999999761581421,
             "SurfaceGrassMultiplier": 1.0,
@@ -47,7 +46,11 @@
             "TremorLevelAtCritical": 1.0,
             "TremorLevelAtLow": 0.30000001192092898,
             "CriticalThresholdPercent": 5.0,
-            "LowThresholdPercent": 20.0
+            "LowThresholdPercent": 20.0,
+            "SyberiaProjectAthleticsImpactFrom": 0.8999999761581421,
+            "SyberiaProjectAthleticsImpactTo": 1.2999999523162842,
+            "SyberiaProjectStrengthImpactFrom": 0.8999999761581421,
+            "SyberiaProjectStrengthImpactTo": 1.2999999523162842
         },
         "StaminaSleepOptions": {
             "IsActive": 1,
@@ -88,6 +91,31 @@
             "CriticalThresholdPercent": 5.0,
             "LowThresholdPercent": 20.0,
             "SleepinessThresholdPercent": 50.0
+        },
+        "InediaMovementOptions": {
+            "WeightRestrictionsHandlerIsActive": 1,
+            "WeakSlowdownIfLoadGreaterThanKg": 20.0,
+            "MediumSlowdownIfLoadGreaterThanKg": 35.0,
+            "StrongSlowdownIfLoadGreaterThanKg": 50.0,
+            "ExtremeSlowdownIfLoadGreaterThanKg": 60.0,
+            "ForcedWalkIfLoadGreaterThanKg": 70.0,
+            "MovementRestrictionIfLoadGreaterThanKg": 100.0,
+            "SlopeRestrictionsHandlerIsActive": 1,
+            "WeakSlowdownIfSlopeGreaterThanDegree": 5.0,
+            "MediumSlowdownIfSlopeGreaterThanDegree": 15.0,
+            "StrongSlowdownIfSlopeGreaterThanDegree": 25.0,
+            "ExtremeSlowdownIfSlopeGreaterThanDegree": 35.0,
+            "SurfaceRestrictionsHandlerIsActive": 1,
+            "SurfaceRoadSpeedReduction": 0,
+            "SurfaceGrassSpeedReduction": 0,
+            "SurfaceGrassTallSpeedReduction": 1,
+            "SurfaceForestSpeedReduction": 1,
+            "SurfaceStoneSpeedReduction": 0,
+            "SurfaceSandSpeedReduction": 2,
+            "SurfaceWaterSpeedReduction": 2,
+            "ForcedWalkIfCharacterIsInBush": 1,
+            "SyberiaProjectStrengthImpactFrom": 0.8999999761581421,
+            "SyberiaProjectStrengthImpactTo": 1.2999999523162842
         },
         "StaminaStimulants": [
             {

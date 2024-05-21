@@ -3,6 +3,9 @@
 * [How to make the impact of weight on stamina consumption more casual or hardcore?](#how-to-make-the-impact-of-weight-on-stamina-consumption-more-casual-or-hardcore)
 * [How does character's load weight affect stamina consumption?](#how-does-characters-load-weight-affect-stamina-consumption)
 * [Can I disable the general stamina or sleep mechanics separately?](#can-i-disable-the-general-stamina-or-sleep-mechanics-separately)
+* [How to adjust the influence of various factors on the character's movement speed?](#how-to-adjust-the-influence-of-various-factors-on-the-characters-movement-speed)
+* [How can I disable speed restrictions under certain conditions?](#how-can-i-disable-speed-restrictions-under-certain-conditions)
+* [How can I disable general stamina consumption under certain conditions?](#how-can-i-disable-general-stamina-consumption-under-certain-conditions)
 
 ***
 
@@ -67,5 +70,65 @@ If the functionality of the general stamina is disabled, the lack of sleep loses
 Therefore, in case of disabling the functionality of the general stamina - lack of sleep imposes the following debuffs:
 * Affects the speed of movement depending on the critical or low level of sleep (parameter _StaminaSleepOptions.MovementSpeedReductionWhenLessLowIsActive_ will be forcibly enabled);
 * Adds a chance to lose consciousness when the level of sleep is below the critical (parameter _StaminaSleepOptions.LossOfConsciousnessWhenLessCriticalIsActive_ will be forcibly enabled);
+
+***
+
+### How to adjust the influence of various factors on the character's movement speed?
+
+This modification integrates another modification, [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824), which adds realistic effects of various factors (such as the character's load weight, terrain slope, surface type, collisions with bushes) on the character's movement speed.
+
+The settings for this modification are available in the "InediaStamina" configuration, parameters [InediaMovementOptions.\*](https://github.com/ysaroka/InediaStamina/wiki/Description#inediamovementoptionssyberiaprojectstrengthimpactto).
+
+Descriptions of all these parameters can be found in the "InediaMovement" wiki, [here](https://github.com/ysaroka/InediaMovement/wiki/Description#configuration-options).
+
+***
+
+### How can I disable speed restrictions under certain conditions?
+
+Sometimes, under certain conditions, it is necessary to disable the influence of load weight, terrain slope, etc., on the character's speed.
+
+For example, this might be needed in situations where the character equips a modded exoskeleton or activates a certain medical status.
+
+To disable speed restrictions, simply override the _InediaMovement_Restrictions.AllRestrictionsAreActive(...)_ method in your modification, returning "false" when specific conditions are met:
+
+    modded class InediaMovement_Restrictions
+    {
+        override static bool AllRestrictionsAreActive(PlayerBase player)
+        {
+            if ( #your conditions# ) {
+                // If the method returns false, all handlers affecting the character's speed will cease to do so.
+                return false;
+            }
+
+            return true;
+        }
+    }
+
+The check is performed once per second, so keep this in mind and avoid placing heavy functions there.
+
+***
+
+### How can I disable general stamina consumption under certain conditions?
+
+Sometimes, under certain conditions, it is necessary to disable general stamina consumption.
+
+For example, this might be needed in situations where the character equips a modded exoskeleton or activates a certain medical status.
+
+To disable consumption, simply override the _InediaStamina_Restrictions.GeneralStaminaConsumptionIsActive(...)_ method in your modification, returning "false" when specific conditions are met:
+
+    modded class InediaStamina_Restrictions
+    {
+        override static bool GeneralStaminaConsumptionIsActive(PlayerBase player)
+        {
+            if ( #your conditions# ) {
+                // If the method returns false, stamina consumption will be disabled, and stamina will only regenerate as if the character is not moving.
+                return false;
+            }
+
+            return true;
+        }
+    }
+
+The check is performed once per second, so keep this in mind and avoid placing heavy functions there.
 
 ***
