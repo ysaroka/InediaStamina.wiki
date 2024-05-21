@@ -26,7 +26,7 @@ This modification includes the [InediaMovement](https://steamcommunity.com/share
 
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
 
-This modification fully supports the [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) modification and includes [settings](#staminageneraloptionssyberiaprojectathleticsimpactfrom) for how Syberia skills affect the limitations of this mod. When using with "Syberia Project", the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" sleep indicator.
+This modification fully supports the [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) modification and includes [settings](#staminageneraloptionssyberiaprojectathleticsimpactfrom) for how Syberia skills affect the limitations of this mod. When using with "Syberia Project", the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" sleep indicator. Also, all _StaminaSleepOptions.*_ configuration parameters become irrelevant, as they only affect the Inedia sleeping system.
 
 # Information for those who suffer
 
