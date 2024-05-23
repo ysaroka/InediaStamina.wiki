@@ -77,7 +77,7 @@ Therefore, in case of disabling the functionality of the general stamina - lack 
 
 This modification integrates another modification, [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824), which adds realistic effects of various factors (such as the character's load weight, terrain slope, surface type, collisions with bushes) on the character's movement speed.
 
-The settings for this modification are available in the "InediaStamina" configuration, parameters [InediaMovementOptions.\*](https://github.com/ysaroka/InediaStamina/wiki/Description#inediamovementoptionssyberiaprojectstrengthimpactto).
+The settings for this modification are available in the "InediaStamina" configuration, parameters [InediaMovementOptions.\*](https://github.com/ysaroka/InediaStamina/wiki/Description#inediamovementoptionsweightrestrictionshandlerisactive).
 
 Descriptions of all these parameters can be found in the "InediaMovement" wiki, [here](https://github.com/ysaroka/InediaMovement/wiki/Description#configuration-options).
 
