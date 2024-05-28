@@ -24,6 +24,10 @@ This modification allows you to adjust numerous factors affecting general stamin
 
 This modification includes the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which introduces into the game realistic effects of various factors (such as the character's load weight, terrain slope, surface type, collisions with bushes) on the character's movement speed. Therefore, you do not need to install "InediaMovement" as it is already included there. If you connect both of these modifications together, "InediaMovement" will be completely ignored.
 
+The "InediaMovement" settings are located in the configuration parameters [InediaMovementOptions.*](#inediamovementoptionsweightrestrictionshandlerisactive).
+
+If the default "InediaMovement" settings seem too hardcore, this mod has a parameter [InediaMovementOptions.CumulativeSpeedReductionIsActive](#inediamovementoptionscumulativespeedreductionisactive), which, when disabled, will stop speed debuffs from stacking and will instead just select the maximum debuff. This significantly reduces the impact on speed for a more casual experience, though at the expense of realism.
+
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
 
 This modification fully supports the [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) modification and includes [settings](#staminageneraloptionssyberiaprojectathleticsimpactfrom) for how Syberia skills affect the limitations of this mod. When using with "Syberia Project", the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" sleep indicator. Also, all _StaminaSleepOptions.*_ configuration parameters become irrelevant, as they only affect the Inedia sleeping system.
@@ -629,7 +633,10 @@ Parameter accepts float values (Kg) from 0 to infinity.
 ### InediaMovementOptions.SurfaceStoneSpeedReduction
 ### InediaMovementOptions.SurfaceSandSpeedReduction
 ### InediaMovementOptions.SurfaceWaterSpeedReduction
+### InediaMovementOptions.SurfaceFootwearSpeedImpact
 ### InediaMovementOptions.ForcedWalkIfCharacterIsInBush
+### InediaMovementOptions.BushClasses
+### InediaMovementOptions.CumulativeSpeedReductionIsActive
 ### InediaMovementOptions.SyberiaProjectStrengthImpactFrom
 ### InediaMovementOptions.SyberiaProjectStrengthImpactTo
 
