@@ -93,6 +93,7 @@
             "SleepinessThresholdPercent": 50.0
         },
         "InediaMovementOptions": {
+            "IsActive": 1,
             "WeightRestrictionsHandlerIsActive": 1,
             "WeakSlowdownIfLoadGreaterThanKg": 20.0,
             "MediumSlowdownIfLoadGreaterThanKg": 35.0,

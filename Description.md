@@ -27,6 +27,7 @@ This modification includes the [InediaMovement](https://steamcommunity.com/share
 The "InediaMovement" settings are located in the configuration parameters [InediaMovementOptions.*](#inediamovementoptionsweightrestrictionshandlerisactive).
 
 If the default "InediaMovement" settings seem too hardcore, this mod has a parameter [InediaMovementOptions.CumulativeSpeedReductionIsActive](#inediamovementoptionscumulativespeedreductionisactive), which, when disabled, will stop speed debuffs from stacking and will instead just select the maximum debuff. This significantly reduces the impact on speed for a more casual experience, though at the expense of realism.
+Additionally, you can completely disable the "InediaMovement" modification by setting the "InediaMovementOptions.IsActive" parameter to "0".
 
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
 
@@ -215,7 +216,9 @@ To access admin commands and functions, you need to add your SteamID to the admi
         "AdminsSteamIds": [77777777777777777, 78888888888888888]
     }
 
-After adding the SteamID, the following testing commands become available for this player:
+After adding your SteamID, you will become an administrator, and if there are any errors in the configuration file, you will receive a notification about them in the game chat when joining the server as an administrator.
+
+Also after adding the SteamID, the following testing commands become available for this player:
 * **\ireload** - With this command, you can reload the game configuration file (InediaStaminaConfig.json) without restarting the server. That is, after making changes to the configuration file, it is not necessary to restart the server, it is sufficient to execute this command. If there are errors in the configuration file after reloading, the default configuration file will be used, and a corresponding warning will be displayed in the in-game chat;
 * **\igs [playerName|playerSteamID] [valuePercent]** - Set current or specified player general stamina to [valuePercent]. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. If you use this command without parameters, the general stamina value for the current user will be restored to 100%;
 * **\iss [playerName|playerSteamID] [valuePercent]** - Set current player sleep stamina to [valuePercent]. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. If you use this command without parameters, the sleep stamina value for the current user will be restored to 100%;
@@ -613,6 +616,12 @@ Parameter accepts float values (Kg) from 0 to infinity.
 
 ***
 
+### InediaMovementOptions.IsActive
+
+With this parameter, you can completely disable the integrated [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification.
+
+***
+
 ### InediaMovementOptions.WeightRestrictionsHandlerIsActive
 ### InediaMovementOptions.WeakSlowdownIfLoadGreaterThanKg
 ### InediaMovementOptions.MediumSlowdownIfLoadGreaterThanKg
@@ -643,6 +652,8 @@ Parameter accepts float values (Kg) from 0 to infinity.
 These parameters relate to the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which is integrated into "InediaStamina".
 
 You can view their description [here](https://github.com/ysaroka/InediaMovement/wiki/Description#configuration-options), in the "InediaMovement" wiki.
+
+These parameters will not work if the _InediaMovementOptions.IsActive_ parameter is disabled.
 
 ***
 
