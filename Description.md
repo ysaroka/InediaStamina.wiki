@@ -878,15 +878,15 @@ Using these parameters, you can set a multiplier for the _StaminaGeneralOptions.
 
 Let's break it down with an example using the parameter _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 28 kg.
 
-If we set these multipliers to "0.9" for _SyberiaProjectStrengthImpactFrom_ and "1.3" for _SyberiaProjectStrengthImpactTo_, then at the "0" level of the "Strength" skill, the value of the parameter _WeakSlowdownIfLoadGreaterThanKg_ will be:
+If we set these multipliers to "0.9" for _SyberiaProjectStrengthImpactFrom_ and "1.3" for _SyberiaProjectStrengthImpactTo_, then at the "0" level of the "Strength" skill, the value of the parameter _WeightOverloadThresholdKg_ will be:
 
-    WeakSlowdownIfLoadGreaterThanKg = 28 * 0.9 = 25.2
+    WeightOverloadThresholdKg = 28 * 0.9 = 25.2
 
 Thus, we will achieve an increase in the influence of weight on general stamina consumption.
 
 At the "100" level of the "Strength" skill, the multiplier "1.3" will be used:
 
-    WeakSlowdownIfLoadGreaterThanKg = 28 * 1.3 = 36.6
+    WeightOverloadThresholdKg = 28 * 1.3 = 36.6
 
 Thus, we will achieve a reduction in the impact of weight on general stamina consumption.
 
