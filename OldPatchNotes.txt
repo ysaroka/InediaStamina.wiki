@@ -1,0 +1,274 @@
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 28.06.2024 13:55
+    InediaStamina v1.14
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) Added parameter "InediaMovementOptions.IsActive", allowing the complete disabling of the "InediaMovement" modification.
+☑️ 2) InediaMovement: Spruces from the Namalsk map have been added to the default list of bushes that slow down the character.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 08.06.2024 13:30
+    InediaStamina v1.13
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) Now movement speed debuffs due to low general stamina level, terrain slope, weight, surface type, etc. affect the movement speed of "DayZ-Expansion-AI" modification bots, but with some limitations. For example, loss of consciousness due to low general stamina level is disabled for bots, as they love to sprint, and during sprinting, shock wears off very quickly, causing them to lose consciousness very often. The sleep mechanic is also disabled for them.
+☑️ 2) InediaMovement: Now, if a character cannot move due to load weight, they will be forced to crouch.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 28.05.2024 13:58
+    InediaStamina v1.12
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) The changes in this update only affect the built-in modification "InediaMovement", which can be reviewed in the changelog "InediaMovement":
+⁠📢news⁠
+https://steamcommunity.com/sharedfiles/filedetails/changelog/3249445824
+
+You can always check what has changed in the default configuration file, which is updated after each modification update:
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 21.05.2024 14:16
+    InediaStamina v1.11
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) The vanilla Object.IsKindOf() method turned out to be rather slow, so it has been wrapped in a caching wrapper, which should improve performance.
+☑️ 2) What a player could run without any debuffs with a weight of 50, 80 or even 100 kg until their stamina runs out looked quite strange, in real life, a person would not be able to run with such weight.
+Therefore, a modification "InediaMovement" was developed, which introduces into the game realistic effects of various factors (such as the character's load weight, terrain slope, surface type, collisions with bushes) on the character's movement speed.
+This modification has been fully integrated into "InediaStamina" and is a part of it, so if you are using "InediaStamina", there is no need to install "InediaMovement" separately.
+The modification settings can be found in the InediaMovementOptions config parameter:
+https://github.com/ysaroka/InediaStamina/wiki/Description#inediamovementoptionssyberiaprojectstrengthimpactto
+
+⚠️ Due to this, the parameter "StaminaGeneralOptions.MovementRestrictionWeightLimitKg" has been deprecated and is no longer used.
+
+Also, the consumption of general stamina during movement uphill ("StaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent") has been reduced from "10% per one degree" to "5% per one degree".
+☑️ 3) The default value of the parameter "StaminaGeneralOptions.WeightOverloadThresholdKg" has been changed from "25" to "28".
+Thus, the impact of weight on stamina consumption has slightly decreased.
+This change is made with a future update in mind, which will introduce an athletics leveling mechanic - a character with a parameter of "25" will be the weakest, "28" - average, and "31" - strong.
+☑️ 4) Now the modification fully supports energy tablets from "AdditionalMedicSupplies".
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsamsenergypillsmultiplier
+☑️ 5) Painkillers/Morphine no longer affects speed debuffs from low and critical general stamina.
+☑️ 6) Methods have been added that, when overridden, allow disabling general stamina consumption or disabling the influence of various factors on the character's speed:
+Method InediaStamina_Restrictions.GeneralStaminaConsumptionIsActive(...) for disabling general stamina consumption.
+Method InediaMovement_Restrictions.AllRestrictionsAreActive(...) for disabling the influence of various factors on the character's speed.
+More details on why this is needed can be found here:
+https://github.com/ysaroka/InediaStamina/wiki/FAQ#how-can-i-disable-speed-restrictions-under-certain-conditions
+https://github.com/ysaroka/InediaStamina/wiki/FAQ#how-can-i-disable-general-stamina-consumption-under-certain-conditions
+☑️ 7) The support for "SyberiaProject" modification has been integrated into "InediaStamina".
+⚠️ Consequently, all the aforementioned updates will not be included in "InediaStaminaSyberia". The "InediaStaminaSyberia" modification is outdated and will no longer receive updates. It will remain available on the workshop but will be labeled as deprecated. Also, there are no guarantees that it won't be removed after some time (with prior notice).
+Changes for SyberiaProject:
+The "Strength" skill no longer directly affects the consumption of general stamina. Instead, it affects the parameter "StaminaGeneralOptions.WeightOverload ThresholdKg", thereby indirectly reducing the consumption of general stamina by decreasing the weight's impact on its consumption.
+The "Athletics" skill now only affects the general stamina consumption and does not influence the "StaminaGeneralOptions.WeightOverloadThresholdKg" parameter.
+The configuration of the Syberia skills impact has been slightly simplified, more details can be found in the parameter descriptions:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionssyberiaprojectathleticsimpactfrom
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionssyberiaprojectstrengthimpactfrom
+You can always check what has changed in the default configuration file, which is updated after each modification update:
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 03.05.2024 13:17
+    InediaStamina v1.10
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) Added admin command \ireload
+With this command, you can reload the game configuration file (InediaStaminaConfig.json) without restarting the server.
+That is, after making changes to the configuration file, it is not necessary to restart the server, it is sufficient to execute this command.
+If there are errors in the configuration file after reloading, the default configuration file will be used, and a corresponding warning will be displayed in the in-game chat.
+Also, now if an error is present in the configuration file, upon entering the game, the administrator will be issued a corresponding message.
+The modification configuration will now become much easier!
+
+Due to this change, the parameter "AdminsSteamIds" has been removed from the mod configuration and moved to a separate configuration file that will be used by all Inedia mods.
+Here you can read where this file is located and how to obtain administrator privileges:
+https://github.com/ysaroka/InediaStamina/wiki/Description#admin-privileges-and-commands
+☑️ 2) Added the command \igsdebug, which allows enabling or disabling the output of debug information to the administrator in the chat regarding the current consumption of general stamina.
+☑️ 3) Added the ability to specify game liquids (both vanilla and modded) as stimulants.
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminaliquidstimulants
+
+You can see how this is configured either in the parameter description or in the default configuration files, which are updated after each update:
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file-syberia
+☑️ 4) Now, if the character's general stamina is at a low level, the character won't be able to use combo attacks.
+If the character's general stamina is at a critical level, they also won't be able to use heavy attacks.
+☑️ 5) The admin commands \setgs and \setss have been renamed to shorter forms \igs and \iss.
+The commands \setplayergs and \setplayerss have been removed and merged with \igs and \iss.
+The command \ius has been added, allowing for unlimited stamina activation.
+https://github.com/ysaroka/InediaStamina/wiki/Description#admin-privileges-and-commands
+☑️ 6) Rebalance default config parameters:
+General stamina recovery speed in resting poses, the value of parameter "StaminaGeneralOptions.CostPerSecondRestPercent" has been changed from 0.5% to 0.6% per second, meaning the regeneration is slightly increased.
+The consumption of general stamina for melee attacks is slightly increased, the value of parameter "StaminaGeneralOptions.CostPerMeleeAttackPercent" has been changed from -0.25% to -0.3%.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 20.04.2024 13:10
+    InediaStamina v1.9
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) Now, the load weight during walking or crouch walking cannot reduce stamina recovery by more than 1.5 times.
+Thus, it's much easier to restore stamina while walking.
+Walking with overload has also become much easier now, as the stamina consumption for this type of movement has been adjusted.
+☑️ 2) Added parameter "AllowOpenInventoryWhileResting", allowing players to view their inventory in resting poses ("." => "Poses" => "Sit crossed/Sit straight/Lie back").
+By default, it is enabled.
+https://github.com/ysaroka/InediaStamina/wiki/Description#allowopeninventorywhileresting
+
+Unfortunately, when unlocking the inventory in resting poses, the option to take an item in hand will not be available. I still haven't figured out why activating the inventory in resting poses blocks the hands. If you have any ideas on how to fix this, please contact me and let me know, and I will make the necessary adjustments.
+☑️ 3) Added parameter "StaminaGeneralOptions.WeightOverloadMultiplierMax", allowing to set the maximum multiplier of weight influence on stamina consumption.
+By default, the value of this parameter is set to 10. This means that regardless of the current load weight of the character, the general stamina consumption will not increase by more than a factor of 10.
+The limitation was added because with heavy weights, stamina could be depleted in as little as 50 steps, which is quite realistic for anaerobic stamina but extremely unrealistic for aerobic stamina.
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsweightoverloadmultipliermax
+☑️ 4) Rebalancing of parameter "StaminaGeneralOptions.CostPerMeleeAttackPercent". Stamina consumption during melee attacks has been halved, from "-0.5" to "-0.25".
+Additionally, the multiplier for this parameter for heavy attacks has been reduced from "3" to "2".
+Thus, close combat now consumes significantly less stamina.
+
+You can always check what has changed in the default configuration file, which is updated after each modification update:
+InediaStamina:
+    https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+InediaStaminaSyberia:
+    https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file-syberia
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 09.04.2024 12:24
+    InediaStamina v1.8
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) Important change in the way player context variables are saved.
+Now, for storing user variables associated with this mod, a custom storage located in the server's "#mission#/storage_*/inedia/" directory is used.
+Thus, mandatory server wipe after mod installation are no longer required, and consequently, all related issues are likely to be resolved.
+Due to this change, current users may experience a reset of sleep and stamina stats.
+Also due to the abandonment of storing user data in the global context, there will be a shift in variables within this context, potentially causing some issues with mods that utilize this global context, such as Syberia. However, all such problems can be resolved with a server wipe, and thereafter, they will never occur again.
+Nothing can be done about this, and this fix was necessary sooner or later.
+☑️ 2) Added support for modification "AdditionalMedicSupplies".
+Now the effect of energy tablets of this modification affects the general stamina.
+Added a parameter allowing to adjust the multiplier affecting general stamina:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsamsenergypillsmultiplier
+
+However, this functionality is only implemented on the side of "InediaInfectedAI" and will not work without changes on the side of "AMS".
+For some reason, the preloaded constant "AMS_AdditionalMedicSupplies" is not visible in "InediaInfectedAI", presumably due to the way it is initialized in "AMS".
+If the initialization method is changed to CfgMods -> * -> defines[], everything works correctly.
+Therefore, to make this functionality work, changes in the initialization method of the preload constant from the side of "AMS" are necessary, but I have been unable to contact the mod author to discuss this issue.
+☑️ 3) The flaw has been corrected. The hand tremors the character experiences due to fatigue did not disappear when the character was lying down. In the corrected functionality, when the character is lying down, they should not experience any hand tremors at all.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 20.03.2024 16:15
+    InediaStamina v1.7
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ Fixes:
+The handshake didn't function with the "sGunplay" modification as it fully intercepted the DayZPlayerImplementAiming.ProcessAimFilters() method. Thus, some workarounds had to be employed to make the hand shake work with this modification.
+The bug has been fixed, which caused the drowsiness effect vignette to persist after the character's death.
+Minor fixes, prevention of RPC calls without a user identifier (to prevent RPCs from being broadcast sent from NPCs), etc.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 21.02.2024 19:29
+    InediaStamina v1.6
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) For general stamina and sleep, parameter *.CostPerVaultPercent has been added to specify stamina consumption during low climbs.
+Accordingly, the value of parameter *.CostPerClimbPercent for high climbs has been doubled.
+The file with the updated default configuration is always available here:
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+☑️ 2) The pain system from InediaInfectedAI now affects the general stamina recovery rate.
+It is reduced by 60% for maximum torso pain, 40% for medium torso pain and 20% for weak torso pain.
+☑️ 3) The context variable storage has been increased for the future implementation of the Athletics mechanic. Hopefully, this won't break anything in the modification. Additionally, it's possible that all players' stamina will reset after the update.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 10.02.2024 12:48
+    InediaStamina v1.5
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) The new parameter "StaminaGeneralOptions.WeightOverloadThresholdKg" has been added.
+It is a cornerstone in influencing the impact of weight on the consumption of general stamina. This is the player's weight overload threshold in kilograms, after which the player will start experiencing certain difficulties, i.e., stamina consumption will rapidly and exponentially increase. In simpler terms, the higher the value of this parameter, the easier it will be for the character to run with excess weight. Or the higher the value of the parameter - the more casual the mechanics of how the load weight affects stamina, the lower - the more hardcore it is.
+If you don't want to bother with adjusting a multitude of parameters in the configuration to decrease or increase the difficulty of this mod, this parameter is what you need.
+The default value is "25" kg and it is the closest to real life in terms of its impact.
+More details about the parameter and its impact can be found here:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsweightoverloadthresholdkg
+https://github.com/ysaroka/InediaStamina/wiki/FAQ#how-does-characters-load-weight-affect-stamina-consumption
+☑️ 2) Now, when reaching a critical level of sleep, the player experiences various auditory hallucinations with random intervals ranging from 2 to 6 minutes.
+By default, this feature is enabled, but it can be disabled using the new "StaminaSleepOptions.SleepyAlertsWhenLessCriticalIsActive" parameter:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionssleepyalertswhenlesscriticalisactive
+☑️ 3) Added parameters StaminaSleepOptions.LossOfConsciousnessWhenLessCriticalIsActive and StaminaSleepOptions.MovementSpeedReductionWhenLessLowIsActive, allowing to enable the mechanic of losing consciousness and slowing down the player's movement speed at low sleep levels.
+By default, both parameters are disabled, but they are forcibly activated if the general stamina mechanic is completely turned off (StaminaGeneralOptions.IsActive => 0), as with disabled general stamina, sleep stamina loses its meaning.
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionslossofconsciousnesswhenlesscriticalisactive
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsmovementspeedreductionwhenlesslowisactive
+☑️ 4) Added new array-parameter "AdminsSteamIds" allowing to specify multiple admins. The old string-parameter "adminSteamId" is deprecated and no longer used, there is no backward compatibility.
+https://github.com/ysaroka/InediaStamina/wiki/Description#adminssteamids
+☑️ 5) Fixes:
+The hand shake mechanics didn't work correctly, the weapon would only shift up and to the right instead of shifting in all directions.
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 03.02.2024 12:15
+    InediaStamina v1.4
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+☑️ 1) Added parameters "StaminaGeneralOptions.TremorLevelAtCritical" and "StaminaGeneralOptions.TremorLevelAtLow", allowing to specify the level of tremor a player experiences when their general stamina falls below the critical and low levels, respectively.
+Similar parameters have been introduced for sleep, but they are disabled by default.
+More details:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionstremorlevelatcritical
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionstremorlevelatlow
+
+
+---------------- 🕓 🕗 🕛 ----------------
+    johnkind — 19.01.2024 12:51
+    InediaStamina v1.3
+    The mod has been updated.
+---------------- 🕓 🕗 🕛 ----------------
+*) The new parameter "Houses" has been added. By using this parameter, you can add objects under which players will not receive debuff to maximum sleep, meaning that the player will be considered as sleeping inside house rather than outdoors.
+https://github.com/ysaroka/InediaStamina/wiki/Description#houses
+
+---------------------------------
+    johnkind — 03.01.2024 12:10
+    InediaStamina v1.2
+    The mod has been updated.
+---------------------------------
+1) Now, when a player pushes a car, the general stamina is being consumed.
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionscostperpushcarapplyforcepercent
+2) Added the ability to customize the general stamina consumption for vehicles powered by the player's muscular strength, such as bicycles.
+More details:
+https://github.com/ysaroka/InediaStamina/wiki/Description#humanpoweredvehicles
+
+Bicycles from the "DayZ-Bicycle" extension have been added to the default configuration, however, this will not be automatically added to existing configurations. You can either recreate the configuration or copy the "HumanPoweredVehicles" parameter settings from the default configuration file:
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+3) Now stimulants, comfortable places, and clothes can accept not only exact class names but also base classes from which they are inherited.
+
+---------------------------------
+    johnkind — 17.11.2023 11:16
+    InediaStamina v1.1
+    The mod has been updated.
+---------------------------------
+1) Now, when the character is sitting in a vehicle, their stamina regenerates faster, as if they were resting.
+In other words, it now regenerates at the rate of "StaminaGeneralOptions.CostPerSecondRestPercent", which is set to 0.5% per second by default, whereas previously, it regenerated at the rate of "StaminaGeneralOptions.CostPerSecondNoMovementPercent", which was set to 0.3% per second by default.
+2) Added a configuration parameter "ShowStaminaWidgetInVehicle" that allows enabling the display of the stamina widget when the player is in the driver's seat of a vehicle. By default, the parameter is enabled, meaning the widget will always be displayed:
+https://github.com/ysaroka/InediaStamina/wiki/Description#showstaminawidgetinvehicle
+3) Added "StaminaGeneralOptions.MovementRestrictionWeightLimitKg" parameter, which allows you to specify the load weight, when reached - the character will not be able to move at a critical value of general stamina, the default is 100 kg:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsmovementrestrictionweightlimitkg
+4) Added translation to all languages supported by the game.
+Translation was done by ChatGPT, so please don't judge too harshly 🙂
+
+---------------------------------
+    johnkind — 23.10.2023 11:23
+    InediaStamina v1.0
+    The mod has been updated.
+---------------------------------
+1) The default value of the "StaminaGeneralOptions.CostPerSecondSprintPercent" parameter has been changed from "-0.7" to "-0.5" because, based on numerous tests and feedback, I've come to the conclusion that a stamina consumption value of "-0.7" for sprinting was too hardcore and unrealistic.
+You can change it manually in the config, or leave it as it is if you are satisfied with the value of "-0.7".
+
+Now the current default configuration file will always be available here:
+https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
+2) Fixed issue: when using the "Namalsk Survival" mod, stimulants do not work:
+https://github.com/ysaroka/InediaStamina/issues/2
+
+---------------------------------
+    johnkind — 02.10.2023 23:27
+    InediaStamina
+    The mod has been updated.
+---------------------------------
+1) Added "StaminaGeneralOptions.RespawnValuePercent" and "StaminaSleepOptions.RespawnValuePercent" parameters.
+More details here:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsrespawnvaluepercent
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsrespawnvaluepercent
+2) Now maximum sleep level under various conditions can be specified in the configuration, parameters:
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsreductionofmaximumsleepwhendaytimepercent
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsreductionofmaximumsleepwhenoutdoorspercent
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsreductionofmaximumsleepwhenwetpercent
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsreductionofmaximumsleepwhencoldpercent
+https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsreductionofmaximumsleepwhenhotpercent
+3) The system now recognizes player buildings as houses, so sleep bonuses that a player receives in a house can also be received inside various player buildings. This should also work with BBP mod.
+4) Added description of all configuration parameters:
+https://github.com/ysaroka/InediaStamina/wiki/Description#configuration-options
