@@ -1,1 +1,11 @@
-x
+* 🏠 [Home](Home)
+* 📚 [Description](Description)
+  * 🛠️ [Configuration file](Description#configuration-file)
+  * 🔐 [Admin privileges and commands](Description#admin-privileges-and-commands)
+  * 📄 [Configuration options](Description#configuration-options)
+* ❓ [FAQ](FAQ)
+* 🔗 [Compatibility with other mods](Compatibility-with-other-mods)
+* 🐞 [Reporting bugs](Reporting-bugs)
+* 📄 [Default configuration file](Default-configuration-file)
+* 📝 [Patch notes](PatchNotes)
+* 🎁 [Support the author](https://github.com/ysaroka/InediaSupport/wiki/Support)
