@@ -634,6 +634,8 @@ With this parameter, you can completely disable the integrated [InediaMovement](
 ### InediaMovementOptions.MediumSlowdownIfSlopeGreaterThanDegree
 ### InediaMovementOptions.StrongSlowdownIfSlopeGreaterThanDegree
 ### InediaMovementOptions.ExtremeSlowdownIfSlopeGreaterThanDegree
+### InediaMovementOptions.ForcedWalkIfSlopeGreaterThanDegree
+### InediaMovementOptions.MovementRestrictionIfSlopeGreaterThanDegree
 ### InediaMovementOptions.SurfaceRestrictionsHandlerIsActive
 ### InediaMovementOptions.SurfaceRoadSpeedReduction
 ### InediaMovementOptions.SurfaceGrassSpeedReduction
@@ -642,6 +644,7 @@ With this parameter, you can completely disable the integrated [InediaMovement](
 ### InediaMovementOptions.SurfaceStoneSpeedReduction
 ### InediaMovementOptions.SurfaceSandSpeedReduction
 ### InediaMovementOptions.SurfaceWaterSpeedReduction
+### InediaMovementOptions.SurfaceSnowSpeedReduction
 ### InediaMovementOptions.SurfaceFootwearSpeedImpact
 ### InediaMovementOptions.ForcedWalkIfCharacterIsInBush
 ### InediaMovementOptions.BushClasses
