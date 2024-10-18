@@ -4,6 +4,7 @@
         "AllowOpenInventoryWhileResting": 1,
         "StaminaGeneralOptions": {
             "IsActive": 1,
+            "NotificationsType": 2.0,
             "RespawnValuePercent": 100.0,
             "WeightOverloadThresholdKg": 28.0,
             "WeightOverloadMultiplierMax": 10.0,
@@ -54,6 +55,7 @@
         },
         "StaminaSleepOptions": {
             "IsActive": 1,
+            "NotificationsType": 2.0,
             "RespawnValuePercent": 100.0,
             "ReductionOfMaximumSleepWhenDaytimePercent": 20.0,
             "ReductionOfMaximumSleepWhenOutdoorsPercent": 20.0,
@@ -94,6 +96,7 @@
         },
         "InediaMovementOptions": {
             "IsActive": 1,
+            "NotificationsType": 2.0,
             "WeightRestrictionsHandlerIsActive": 1,
             "WeakSlowdownIfLoadGreaterThanKg": 20.0,
             "MediumSlowdownIfLoadGreaterThanKg": 35.0,

@@ -266,6 +266,17 @@ Therefore, in case of disabling the functionality of the general stamina - lack 
 
 ***
 
+### StaminaGeneralOptions.NotificationsType
+
+The parameter takes a integer values from "0" to "2".
+
+With this parameter, you can change the type of informational messages related to general stamina or disable them entirely:
+* **0** - all informational messages will be disabled;
+* **1** - informational messages will be displayed in the game chat;
+* **2** - informational messages will be displayed in a pop-up notification;
+
+***
+
 ### StaminaGeneralOptions.RespawnValuePercent
 
 Initial value of general stamina with which players will respawn.
@@ -622,6 +633,7 @@ With this parameter, you can completely disable the integrated [InediaMovement](
 
 ***
 
+### InediaMovementOptions.NotificationsType
 ### InediaMovementOptions.WeightRestrictionsHandlerIsActive
 ### InediaMovementOptions.WeakSlowdownIfLoadGreaterThanKg
 ### InediaMovementOptions.MediumSlowdownIfLoadGreaterThanKg
@@ -904,6 +916,17 @@ The parameter takes a boolean value, "0" or "1".
 Using this parameter, you can completely disable all functionality of sleep stamina, including the visual display of blue bar.
 
 If the sleep stamina functionality is disabled, the sleepiness multiplier for the general stamina will always be "1".
+
+***
+
+### StaminaSleepOptions.NotificationsType
+
+The parameter takes a integer values from "0" to "2".
+
+With this parameter, you can change the type of informational messages related to sleep stamina or disable them entirely:
+* **0** - all informational messages will be disabled;
+* **1** - informational messages will be displayed in the game chat;
+* **2** - informational messages will be displayed in a pop-up notification;
 
 ***
 
