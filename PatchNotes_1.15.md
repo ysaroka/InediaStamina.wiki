@@ -10,10 +10,12 @@ https://github.com/ysaroka/InediaStamina/wiki/Description#staminageneraloptionsn
 https://github.com/ysaroka/InediaStamina/wiki/Description#staminasleepoptionsnotificationstype
 https://github.com/ysaroka/InediaStamina/wiki/Description#inediamovementoptionsnotificationstype
 
-### ☑️ 5) Changes in the "InediaMovement" modification:
+### ☑️ 5) The method of synchronizing the stamina value with the client has been changed, significantly improving performance and reducing network traffic.
+
+### ☑️ 6) Changes in the "InediaMovement" modification:
 https://github.com/ysaroka/InediaMovement/wiki/PatchNotes_1.4
 
-### ☑️ 6) Fixes:
+### ☑️ 7) Fixes:
 - The activation time of modifiers has been fixed, which previously caused stamina not to deplete for 10 seconds after player login. Now, it starts depleting a couple of seconds after login.
 - Probably fixed synchronization issues with the active status of the sleep bar, which sometimes appeared even when it was disabled, for example, when using Syberia Project.
 - Fixed the issue with stamina bars display when the character enters a vehicle, caused by the DayZ 1.26 update.
