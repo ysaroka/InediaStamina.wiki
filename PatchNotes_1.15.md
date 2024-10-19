@@ -19,6 +19,7 @@ https://github.com/ysaroka/InediaMovement/wiki/PatchNotes_1.4
 - The activation time of modifiers has been fixed, which previously caused stamina not to deplete for 10 seconds after player login. Now, it starts depleting a couple of seconds after login.
 - Probably fixed synchronization issues with the active status of the sleep bar, which sometimes appeared even when it was disabled, for example, when using Syberia Project.
 - Fixed the issue with stamina bars display when the character enters a vehicle, caused by the DayZ 1.26 update.
+- Fixed the issue where the stamina interface would not disappear when holding the tilde key (hiding the entire DayZ interface).
 
 You can always check what has changed in the default configuration file, which is updated after each modification update:
 https://github.com/ysaroka/InediaStamina/wiki/Default-configuration-file
