@@ -9,7 +9,7 @@ However, if you discover any issues or bugs in the existing mechanics, or if you
 * Through GitHub Issues [here](https://github.com/ysaroka/InediaStamina/issues)
 * By emailing me at: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
-When writing a report, it is advisable to provide a test case (a set of actions) for reproducing the bug in the context of using "InediaMovement" without any other mods, except for administration mods.
+When writing a report, it is advisable to provide a test case (a set of actions) for reproducing the bug in the context of using "InediaStamina" without any other mods, except for administration mods.
 
 ### Update policy
 
