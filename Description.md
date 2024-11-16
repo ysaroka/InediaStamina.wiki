@@ -31,7 +31,7 @@ Additionally, you can completely disable the "InediaMovement" modification by se
 
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
 
-This modification fully supports the [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) modification and includes [settings](#staminageneraloptionssyberiaprojectathleticsimpactfrom) for how Syberia skills affect the limitations of this mod. When using with "Syberia Project", the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" sleep indicator. Also, all _StaminaSleepOptions.*_ configuration parameters become irrelevant, as they only affect the Inedia sleeping system.
+This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. When using with "Syberia Project" or TerjeMods, the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" or TerjeMods sleep indicator. Also, all _StaminaSleepOptions.*_ configuration parameters become irrelevant, as they only affect the Inedia sleeping system. The Syberia player Strength and Athletics skill levels, along with adrenaline, reduce the consumption of general stamina, while Syberia perks have no effect on the "InediaStamina" mechanics.
 
 If you need to disable the consumption of general stamina in your scripts under certain conditions, use the specially created method for this purpose. Read how to do this [here](FAQ#how-can-i-disable-general-stamina-consumption-under-certain-conditions).
 
@@ -663,8 +663,6 @@ With this parameter, you can completely disable the integrated [InediaMovement](
 ### InediaMovementOptions.ForcedWalkIfCharacterIsInBush
 ### InediaMovementOptions.BushClasses
 ### InediaMovementOptions.CumulativeSpeedReductionIsActive
-### InediaMovementOptions.SyberiaProjectStrengthImpactFrom
-### InediaMovementOptions.SyberiaProjectStrengthImpactTo
 
 These parameters relate to the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which is integrated into "InediaStamina".
 
@@ -854,60 +852,6 @@ Parameter accepts percentage values from 0 to 100.
 Value of general stamina as percentage, after which the character begins to receive various weak debuffs (low speed slowdown, shock debuffs for various types of movement).
 
 Parameter accepts percentage values from 0 to 100.
-
-***
-
-### StaminaGeneralOptions.SyberiaProjectAthleticsImpactFrom
-### StaminaGeneralOptions.SyberiaProjectAthleticsImpactTo
-
-The parameters accept float values from "0" to infinity.
-
-These parameters will only work if you are using the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) mod.
-
-Using these parameters, you can set the multiplier for general stamina consumption based on the "Athletics" skill learned in "Syberia Project".
-
-Let's consider an example of a character who consumes "-0.15%" of their general stamina per second while running.
-
-If we set these multipliers to "0.9" for _SyberiaProjectAthleticsImpactFrom_ and "1.3" for _SyberiaProjectAthleticsImpactTo_, then at the "0" level of the "Athletics" skill, the consumption of general stamina will be:
-
-    GeneralStaminaConsumption = -0.15% / 0.9 = -0.166
-
-Thus, the consumption of general stamina will slightly increase.
-
-At the "100" level of the "Athletics" skill, the multiplier "1.3" will be used:
-
-    GeneralStaminaConsumption = -0.15% / 1.3 = -0.115
-
-Thus, the consumption of general stamina will be significantly reduced.
-
-The multiplier linearly changes from "0.9" to "1.3" depending on the level of the "Athletics" skill.
-
-***
-
-### StaminaGeneralOptions.SyberiaProjectStrengthImpactFrom
-### StaminaGeneralOptions.SyberiaProjectStrengthImpactTo
-
-The parameters accept float values from "0" to infinity.
-
-These parameters will only work if you are using the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) mod.
-
-Using these parameters, you can set a multiplier for the _StaminaGeneralOptions.WeightOverloadThresholdKg_ and _StaminaGeneralOptions.WalkingWeightDebuffBorderKg_ parameters, thus affecting them depending on the "Strength" skill learned in "Syberia Project".
-
-Let's break it down with an example using the parameter _StaminaGeneralOptions.WeightOverloadThresholdKg_ = 28 kg.
-
-If we set these multipliers to "0.9" for _SyberiaProjectStrengthImpactFrom_ and "1.3" for _SyberiaProjectStrengthImpactTo_, then at the "0" level of the "Strength" skill, the value of the parameter _WeightOverloadThresholdKg_ will be:
-
-    WeightOverloadThresholdKg = 28 * 0.9 = 25.2
-
-Thus, we will achieve an increase in the influence of weight on general stamina consumption.
-
-At the "100" level of the "Strength" skill, the multiplier "1.3" will be used:
-
-    WeightOverloadThresholdKg = 28 * 1.3 = 36.6
-
-Thus, we will achieve a reduction in the impact of weight on general stamina consumption.
-
-The multiplier linearly changes from "0.9" to "1.3" depending on the level of the "Strength" skill.
 
 ***
 

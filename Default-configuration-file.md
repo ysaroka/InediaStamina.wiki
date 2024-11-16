@@ -47,11 +47,7 @@
             "TremorLevelAtCritical": 1.0,
             "TremorLevelAtLow": 0.30000001192092898,
             "CriticalThresholdPercent": 5.0,
-            "LowThresholdPercent": 20.0,
-            "SyberiaProjectAthleticsImpactFrom": 0.8999999761581421,
-            "SyberiaProjectAthleticsImpactTo": 1.2999999523162842,
-            "SyberiaProjectStrengthImpactFrom": 0.8999999761581421,
-            "SyberiaProjectStrengthImpactTo": 1.2999999523162842
+            "LowThresholdPercent": 20.0
         },
         "StaminaSleepOptions": {
             "IsActive": 1,
@@ -125,9 +121,7 @@
             },
             "ForcedWalkIfCharacterIsInBush": 1,
             "BushClasses": {},
-            "CumulativeSpeedReductionIsActive": 1,
-            "SyberiaProjectStrengthImpactFrom": 0.8999999761581421,
-            "SyberiaProjectStrengthImpactTo": 1.2999999523162842
+            "CumulativeSpeedReductionIsActive": 1
         },
         "StaminaStimulants": [
             {
