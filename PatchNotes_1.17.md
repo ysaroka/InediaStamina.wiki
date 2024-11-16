@@ -7,7 +7,7 @@ I also removed the influence of the Strength skill on the multiplier for how the
 
 Over time, after testing, it will become clear what value of _StaminaGeneralOptions.WeightOverloadThresholdKg_ will be optimal for use with "TerjeSkills", and this will be added to the compatibility recommendations.
 
-This also applies to the "InediaMovement" mechanics, more details in the [InediaMovement PatchNotes](https://github.com/ysaroka/InediaMovement/wiki/PatchNotes_1.6#%EF%B8%8F-1-added-support-for-terjemods-syberia-20):
+This also applies to the "InediaMovement" mechanics, more details in the [InediaMovement PatchNotes](https://github.com/ysaroka/InediaMovement/wiki/PatchNotes_1.6#%EF%B8%8F-1-added-support-for-terjemods-syberia-20).
 
 The configuration parameters _StaminaGeneralOptions.SyberiaProjectAthleticsImpactFrom/To_, _StaminaGeneralOptions.SyberiaProjectStrengthImpactFrom/To_ and _InediaMovementOptions.SyberiaProjectStrengthImpactFrom/To_ have been removed, their values are now hardcoded in the code and cannot be changed.
 
