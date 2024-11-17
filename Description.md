@@ -117,9 +117,9 @@ Type of surface (road, grass, forest, etc.) affects consumption of general stami
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
-For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of 7.5 km.
+For example, a character with a current loading weight of 0 kg, having spent 90% of general stamina, can jog: 90% / 0.05% = 1800 seconds (half an hour), which, given the jogging speed in the game of 15 km/h, will give us a distance of ~8 km.
 
-But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to 6.5 km, 20 kg \- 5 km, 25 kg \- 4 km, 30 kg \- 3 km, 40 kg \- 1.5 km.
+But, if the character has, for example, a load weight of 15 kg, this distance will be reduced to ~7 km, 20 kg \- ~6 km, 25 kg \- ~4.5 km, 30 kg \- ~3.5 km, 40 kg \- ~2 km.
 
 A plot of jogging distance versus character's current load weight:
 ![JogDistance-CurrentWeight](JogDistance-CurrentWeight.jpg)
