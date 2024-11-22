@@ -36,6 +36,8 @@
             "SurfaceStoneMultiplier": 1.0,
             "SurfaceSandMultiplier": 1.5,
             "SurfaceWaterMultiplier": 2.0,
+            "SurfaceSnowMultiplier": 1.2000000476837159,
+            "SurfaceOtherMultiplier": 1.0,
             "EpinephrineMultiplier": 0.20000000298023225,
             "AMSEnergyPillsMultiplier": 0.5,
             "MorphineMultiplier": 1.0,

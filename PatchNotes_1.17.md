@@ -11,6 +11,10 @@ This also applies to the "InediaMovement" mechanics, more details in the [Inedia
 
 The configuration parameters _StaminaGeneralOptions.SyberiaProjectAthleticsImpactFrom/To_, _StaminaGeneralOptions.SyberiaProjectStrengthImpactFrom/To_ and _InediaMovementOptions.SyberiaProjectStrengthImpactFrom/To_ have been removed, their values are now hardcoded in the code and cannot be changed.
 
+### ☑️ 2) A general stamina consumption multiplier for the "snow" surface has been added, parameter _StaminaGeneralOptions.SurfaceSnowMultiplier_.
+Additionally, a multiplier _StaminaGeneralOptions.SurfaceOtherMultiplier_ has been added, which is applied when the surface could not be identified.
+
 ### ☑️ *) Fixes:
 - The "Cant find variable m_sybstats" issue causing the server crash has been fixed.
+- Fixed an issue where vanilla speed buffs from morphine and codeine did not affect vanilla speed debuffs, such as those triggered by low health levels.
 - Fixed an issue where the Chinese Simplified language was not activated.

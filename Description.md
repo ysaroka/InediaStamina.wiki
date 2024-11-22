@@ -31,7 +31,7 @@ Additionally, you can completely disable the "InediaMovement" modification by se
 
 This modification supports the [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303) modification. Therefore, cycling will consume general stamina similarly to other activities.
 
-This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. When using with "Syberia Project" or TerjeMods, the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" or TerjeMods sleep indicator. Also, all _StaminaSleepOptions.*_ configuration parameters become irrelevant, as they only affect the Inedia sleeping system. The Syberia player Strength and Athletics skill levels, along with adrenaline, reduce the consumption of general stamina, while Syberia perks have no effect on the "InediaStamina" mechanics.
+This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. When using with "Syberia Project" or TerjeMods, the "InediaStamina" sleep indicator will be replaced with the "Syberia Project" or TerjeMods sleep indicator. Also, all _StaminaSleepOptions.*_ configuration parameters become irrelevant, as they only affect the Inedia sleeping system. The Syberia player Strength and Athletics skill levels, along with adrenaline, reduce the consumption of general stamina, while Syberia perks have no effect on the "InediaStamina" mechanics. Athletics perks do not affect general stamina because the existing Athletics perks were designed and intended for anaerobic (white vanilla) stamina, and logically, they don’t align with the orange stamina. Some perks do align, but if we try to integrate them with aerobic stamina, it will likely become useless, as these perks by default provide excessively large percentage bonuses (again, because they were designed for the white vanilla stamina).
 
 If you need to disable the consumption of general stamina in your scripts under certain conditions, use the specially created method for this purpose. Read how to do this [here](FAQ#how-can-i-disable-general-stamina-consumption-under-certain-conditions).
 
@@ -114,6 +114,8 @@ Type of surface (road, grass, forest, etc.) affects consumption of general stami
     InediaStaminaGeneralOptions.SurfaceStoneMultiplier = 1;
     InediaStaminaGeneralOptions.SurfaceSandMultiplier = 1.5;
     InediaStaminaGeneralOptions.SurfaceWaterMultiplier = 2;
+    InediaStaminaGeneralOptions.SurfaceSnowMultiplier = 1.2;
+    InediaStaminaGeneralOptions.SurfaceOtherMultiplier = 1;
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
@@ -692,8 +694,10 @@ Parameter accepts percentage values from 0 to 100.
 ### StaminaGeneralOptions.SurfaceStoneMultiplier
 ### StaminaGeneralOptions.SurfaceSandMultiplier
 ### StaminaGeneralOptions.SurfaceWaterMultiplier
+### StaminaGeneralOptions.SurfaceSnowMultiplier
+### StaminaGeneralOptions.SurfaceOtherMultiplier
 
-Type of surface (road, grass, forest, etc.) affects consumption of general stamina.
+Type of surface (road, grass, forest, snow, etc.) affects consumption of general stamina.
 
 Using these parameters, you can set multiplier for any surface type.
 
@@ -701,7 +705,9 @@ This means, for example, that if the default stamina consumption is -0.15%, then
 
 That is, it will be easier for the character to run along the road. But if you set the multiplier greater than "1", it will be more difficult.
 
-Parameter accepts float values from 0 to infinity.
+If the surface could not be identified, the multiplier _StaminaGeneralOptions.SurfaceOtherMultiplier_ will be applied, which defaults to "1", meaning no changes.
+
+Parameters accepts float values from 0 to infinity.
 
 ***
 
