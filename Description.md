@@ -106,16 +106,17 @@ Building consume general stamina: \-3% per attempt (assembly and disassembly).
 Slope of terrain also affects the consumption of general stamina. Increases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeUpMultiplierPercent_ percent per one degree up and decreases consumption on _InediaStaminaGeneralOptions.OneDegreeOfSlopeDownMultiplierPercent_ percent per one degree down. Consumption cannot be increased by more than 400% up and decreased by more than 50% down.
 
 Type of surface (road, grass, forest, etc.) affects consumption of general stamina. Multipliers for each type of surface are set in configuration file, by default:
-
-    InediaStaminaGeneralOptions.SurfaceRoadMultiplier = 0.9;
-    InediaStaminaGeneralOptions.SurfaceGrassMultiplier = 1;
-    InediaStaminaGeneralOptions.SurfaceGrassTallMultiplier = 1.1;
-    InediaStaminaGeneralOptions.SurfaceForestMultiplier = 1.1;
-    InediaStaminaGeneralOptions.SurfaceStoneMultiplier = 1;
-    InediaStaminaGeneralOptions.SurfaceSandMultiplier = 1.5;
-    InediaStaminaGeneralOptions.SurfaceWaterMultiplier = 2;
-    InediaStaminaGeneralOptions.SurfaceSnowMultiplier = 1.2;
-    InediaStaminaGeneralOptions.SurfaceOtherMultiplier = 1;
+```cpp
+InediaStaminaGeneralOptions.SurfaceRoadMultiplier = 0.9;
+InediaStaminaGeneralOptions.SurfaceGrassMultiplier = 1;
+InediaStaminaGeneralOptions.SurfaceGrassTallMultiplier = 1.1;
+InediaStaminaGeneralOptions.SurfaceForestMultiplier = 1.1;
+InediaStaminaGeneralOptions.SurfaceStoneMultiplier = 1;
+InediaStaminaGeneralOptions.SurfaceSandMultiplier = 1.5;
+InediaStaminaGeneralOptions.SurfaceWaterMultiplier = 2;
+InediaStaminaGeneralOptions.SurfaceSnowMultiplier = 1.2;
+InediaStaminaGeneralOptions.SurfaceOtherMultiplier = 1;
+```
 
 Naturally, the current loading weight of the character affects the rate of consumption of general stamina.
 
@@ -212,16 +213,18 @@ To access admin commands and functions, you need to add your SteamID to the admi
 ⚠️ It's important that the SteamID is a string, otherwise, the configuration file will be completely ignored.
 
 ✅ Correct:
-
-    {
-        "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
-    }
+```json
+{
+    "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
+}
+```
 
 ❌ Incorrect:
-
-    {
-        "AdminsSteamIds": [77777777777777777, 78888888888888888]
-    }
+```json
+{
+    "AdminsSteamIds": [77777777777777777, 78888888888888888]
+}
+```
 
 After adding your SteamID, you will become an administrator, and if there are any errors in the configuration file, you will receive a notification about them in the game chat when joining the server as an administrator.
 
@@ -1236,19 +1239,20 @@ The default is:
 * Pipsi Cola: +20% general stamina, +10% sleep
 
 Example:
-
-    "StaminaStimulants": [
-        {
-            "ItemClass": "SodaCan_Cola",
-            "StaminaGeneralIncreasePercent": 20.0,
-            "StaminaSleepIncreasePercent": 10.0
-        },
-        {
-            "ItemClass": "SodaCan_Pipsi",
-            "StaminaGeneralIncreasePercent": 20.0,
-            "StaminaSleepIncreasePercent": 10.0
-        }
-    ]
+```json
+"StaminaStimulants": [
+    {
+        "ItemClass": "SodaCan_Cola",
+        "StaminaGeneralIncreasePercent": 20.0,
+        "StaminaSleepIncreasePercent": 10.0
+    },
+    {
+        "ItemClass": "SodaCan_Pipsi",
+        "StaminaGeneralIncreasePercent": 20.0,
+        "StaminaSleepIncreasePercent": 10.0
+    }
+]
+```
 
 The _StaminaStimulants.\*IncreasePercent_ parameters can take both positive and negative values, so the impact effects can be flexibly configured.
 
@@ -1267,19 +1271,20 @@ Class name is not case-sensitive.
 With this parameter, you can specify a list of liquid IDs that, when consumed, will affect general stamina or sleep.
 
 Example:
-
-    "StaminaLiquidStimulants": [
-        {
-            "LiquidId": 512,
-            "StaminaGeneralIncreasePerLiterPercent": 30,
-            "StaminaSleepIncreasePerLiterPercent": 0
-        },
-        {
-            "LiquidId": 2048,
-            "StaminaGeneralIncreasePerLiterPercent": 100.0,
-            "StaminaSleepIncreasePerLiterPercent": -50.0
-        }
-    ]
+```json
+"StaminaLiquidStimulants": [
+    {
+        "LiquidId": 512,
+        "StaminaGeneralIncreasePerLiterPercent": 30,
+        "StaminaSleepIncreasePerLiterPercent": 0
+    },
+    {
+        "LiquidId": 2048,
+        "StaminaGeneralIncreasePerLiterPercent": 100.0,
+        "StaminaSleepIncreasePerLiterPercent": -50.0
+    }
+]
+```
 
 Where:
 * "_LiquidId_"
@@ -1303,19 +1308,20 @@ Where:
 This is places where general stamina or sleep is restored faster (or slower, configurable).
 
 By default - only two tents are set, large and medium:
-
-    "ComfortablePlaces": [
-        {
-            "ItemClass": "MediumTentClutterCutter",
-            "StaminaGeneralMultiplier": 1.0,
-            "StaminaSleepMultiplier": 2.0
-        },
-        {
-            "ItemClass": "LargeTentClutterCutter",
-            "StaminaGeneralMultiplier": 1.0,
-            "StaminaSleepMultiplier": 2.0
-        }
-    ]
+```json
+"ComfortablePlaces": [
+    {
+        "ItemClass": "MediumTentClutterCutter",
+        "StaminaGeneralMultiplier": 1.0,
+        "StaminaSleepMultiplier": 2.0
+    },
+    {
+        "ItemClass": "LargeTentClutterCutter",
+        "StaminaGeneralMultiplier": 1.0,
+        "StaminaSleepMultiplier": 2.0
+    }
+]
+```
 
 Multiplier - is the value by which the current regeneration value will be multiplied when player is near an object.
 
@@ -1332,14 +1338,15 @@ You can set stamina consumption multipliers depending on the clothes the charact
 This works for any clothing, including shoes.
 
 For example, increase the consumption of general stamina by 2 times if sweater are worn:
-
-    "Clothes": [
-        {
-            "ItemClass": "Sweater_ColorBase",
-            "StaminaGeneralMultiplier": 2.0,
-            "StaminaSleepMultiplier": 1.0
-        }
-    ]
+```json
+"Clothes": [
+    {
+        "ItemClass": "Sweater_ColorBase",
+        "StaminaGeneralMultiplier": 2.0,
+        "StaminaSleepMultiplier": 1.0
+    }
+]
+```
 
 By setting the multiplier value to less than "1", it's possible to reduce the stamina costs when equipping an item. This way, you can create comfortable items that decrease the character's stamina consumption.
 
@@ -1358,14 +1365,15 @@ When moving on such a vehicle, the same multipliers apply as for jogging (surfac
 If the general stamina value falls below a critical level, the vehicle will start to decelerate, and continuing movement may result in the character losing consciousness, similar to the effects of running.
 
 For example, here's how we can add all bicycles from the "DayZ-Bicycle" extension:
-
-    "HumanPoweredVehicles": [
-        {
-            "ItemClass": "Bicycle_Base",
-            "StaminaGeneralCostPerSecondPercent": -0.1,
-            "StaminaGeneralCostPerSecondAccelerationPercent": -0.5
-        }
-    ]
+```json
+"HumanPoweredVehicles": [
+    {
+        "ItemClass": "Bicycle_Base",
+        "StaminaGeneralCostPerSecondPercent": -0.1,
+        "StaminaGeneralCostPerSecondAccelerationPercent": -0.5
+    }
+]
+```
 
 The parameters "StaminaGeneralCostPerSecondPercent" and "StaminaGeneralCostPerSecondAccelerationPercent" specify the general stamina consumption in percentage per second when the player applies force for normal movement and for acceleration (with the Shift key pressed), respectively.
 
@@ -1380,11 +1388,12 @@ Class name is not case-sensitive.
 By using this parameter, you can add objects under which players will not receive debuff to maximum sleep, meaning that the player will be considered as sleeping inside house rather than outdoors.
 
 For example, here's how you can add a mobile home and a custom tent for a truck:
-
-    "Houses": [
-        "MotorHome",
-        "CustomTentClassName"
-    ]
+```json
+"Houses": [
+    "MotorHome",
+    "CustomTentClassName"
+]
+```
 
 In this case, if the player tries to sleep inside a mobile home or under the custom truck tent specified in the configuration, they will not receive a debuff to the maximum sleep, i.e., it will be considered that they are sleeping indoors.
 
