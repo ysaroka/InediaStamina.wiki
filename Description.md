@@ -1352,7 +1352,7 @@ For example, increase the consumption of general stamina by 2 times if sweater a
 
 By setting the multiplier value to less than "1", it's possible to reduce the stamina costs when equipping an item. This way, you can create comfortable items that decrease the character's stamina consumption.
 
-If a player equips two items that affect stamina consumption at the same time, their multipliers will stack multiplicatively. For example, if a hat has a `1.5` multiplier and a sweater has a `1.2` multiplier, wearing both will result in a total multiplier of `1.5 × 1.2 = 1.8`.
+If a player equips two or more items that affect stamina consumption at the same time, their multipliers will stack multiplicatively. For example, if a hat has a `1.5` multiplier and a sweater has a `1.2` multiplier, wearing both will result in a total multiplier of `1.5 × 1.2 = 1.8`.
 
 If you are using exoskeletons or other items that should disable stamina consumption and the effect of weight on movement speed depending on certain conditions, please review [this](FAQ#how-can-i-disable-general-stamina-consumption-under-certain-conditions) and [this](FAQ#how-can-i-disable-speed-restrictions-under-certain-conditions) FAQ points.
 
