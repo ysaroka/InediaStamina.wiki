@@ -825,7 +825,7 @@ Parameter accepts percentage values from -100 to 0.
 
 ### StaminaGeneralOptions.TremorLevelAtCritical
 
-The level of tremor (hand shaking) that a player experiences when their general stamina drops below a critical value (_StaminaGeneralOptions.CriticalThresholdPercent_).
+The level of tremor (weapon sway) that a player experiences when their general stamina drops below a critical value (_StaminaGeneralOptions.CriticalThresholdPercent_).
 
 I do not recommend setting this value above "1", as in this case, it will be nearly impossible for the player to hit the target when shooting.
 
@@ -839,7 +839,7 @@ Parameter accepts float values from 0 to infinity.
 
 ### StaminaGeneralOptions.TremorLevelAtLow
 
-The level of tremor (hand shaking) that a player experiences when their general stamina drops below a low value (_StaminaGeneralOptions.LowThresholdPercent_).
+The level of tremor (weapon sway) that a player experiences when their general stamina drops below a low value (_StaminaGeneralOptions.LowThresholdPercent_).
 
 I do not recommend setting this value above "1", as in this case, it will be nearly impossible for the player to hit the target when shooting.
 
