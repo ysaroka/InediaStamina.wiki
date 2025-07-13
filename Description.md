@@ -129,9 +129,9 @@ A plot of jogging distance versus character's current load weight:
 
 The weight of the character's load does not affect the rate of recovery of general stamina without movement (except for situations when the character is performing any physical work), but it affects the rate of recovery of general stamina when walking, crouching or crawling, and if loading weight exceeds 50 kg, these types of movements start to consume general stamina.
 
-**When general stamina falls below 20%**, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness. Also, the character's hands start to tremble slightly when aiming, and the ability to perform combo attacks disappears.
+**When general stamina falls below 20%**, the character receives a small debuff to movement speed, while jogging stops recovering shock, and when sprinting, the character receives a decrease in shock level and at some point may lose consciousness. Also, the character’s hands now sway slightly when aiming, and the ability to perform combo attacks disappears.
 
-**When general stamina falls below 5%**, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. Additionally, the character's hands start to tremble heavily when aiming, and the ability to perform combos and heavy attacks disappears.
+**When general stamina falls below 5%**, the character receives a strong debuff to movement speed, when jogging, he receives a decrease in shock level, and when sprinting, a strong decrease in shock level and may pass out. Additionally, the character’s hands now sway heavily when aiming, and the ability to perform combos and heavy attacks disappears.
 
 This modification introduces a mechanic that adds the influence of the character's load weight/terrain's slope angle/surface type/collisions with bushes on their movement speed. These mechanics are introduced by the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which is fully integrated into "InediaStamina". [Short video](https://www.youtube.com/watch?v=N3yYEyJznUU)
 
