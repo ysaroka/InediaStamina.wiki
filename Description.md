@@ -303,7 +303,7 @@ This is the player's weight overload threshold in kilograms, after which the pla
 
 If you don't want to bother with adjusting a multitude of parameters in the configuration to decrease or increase the difficulty of this mod, this parameter is what you need.
 
-The default value is "25" kg and it is the closest to real life in terms of its impact.
+The default value is "28" kg and it is the closest to real life in terms of its impact.
 
 To make it easier for you to adjust this parameter, below are the dependencies of the character's load weight on the distance jogged (stamina consumption from 100% to 5%) for various values of this parameter:
 
