@@ -669,7 +669,6 @@ With this parameter, you can completely disable the integrated [InediaMovement](
 ### InediaMovementOptions.SurfaceSnowSpeedReduction
 ### InediaMovementOptions.SurfaceFootwearSpeedImpact
 ### InediaMovementOptions.ForcedWalkIfCharacterIsInBush
-### InediaMovementOptions.BushClasses
 ### InediaMovementOptions.CumulativeSpeedReductionIsActive
 
 These parameters relate to the [InediaMovement](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824) modification, which is integrated into "InediaStamina".

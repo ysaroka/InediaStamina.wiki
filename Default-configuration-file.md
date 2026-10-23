@@ -43,10 +43,10 @@
         "AMSEnergyPillsMultiplier": 0.5,
         "MorphineMultiplier": 1.0,
         "HeatMultiplier": 2.0,
-        "ShockPerSecondJogCritical": -1.0,
-        "ShockPerSecondSprintCritical": -4.0,
+        "ShockPerSecondJogCritical": -0.5,
+        "ShockPerSecondSprintCritical": -2.0,
         "ShockPerSecondJogLow": 0.0,
-        "ShockPerSecondSprintLow": -2.0,
+        "ShockPerSecondSprintLow": -1.0,
         "TremorLevelAtCritical": 1.0,
         "TremorLevelAtLow": 0.30000001192092898,
         "CriticalThresholdPercent": 5.0,
@@ -123,7 +123,6 @@
             "Barefoot": -1
         },
         "ForcedWalkIfCharacterIsInBush": 1,
-        "BushClasses": {},
         "CumulativeSpeedReductionIsActive": 1
     },
     "StaminaStimulants": [
