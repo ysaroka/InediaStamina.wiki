@@ -23,6 +23,9 @@
 
 The _InediaMovementOptions.BushClasses_ parameter has been removed, as it didn't serve much purpose (the same objects in the game could have different sizes).
 
+### ☑️ *) Fixes:
+- `DayZ 1.30`: In the paths to the JSON configuration files in the scripts, backslashes were replaced with forward slashes (just to be on the safe side).
+
 ---
 
 You can always check what has changed in the [Default configuration file](Default-configuration-file), which is updated after each modification update. You can also view the configuration file DIFF between the latest versions [here](https://www.diffchecker.com/qeqeVkyJ/).
